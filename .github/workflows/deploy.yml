@@ -49,7 +49,7 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment: historiaurbana-vps
+    environment: historiaurbana
     permissions:
       packages: read
     steps:
