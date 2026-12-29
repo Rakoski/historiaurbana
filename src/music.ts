@@ -56,6 +56,12 @@ export class Music {
   private readonly pieces = new Map<TuneName, HTMLAudioElement>()
   private cue: CityEvent | null = null
   private theme: TuneName | null = null
+  /** The piece that the event on show asks for in its year. */
+  private asked: TuneName | null = null
+  /** How loud each piece is now. Phones of Apple do not let a page set the volume of a player, nor read it back, so it is kept here and goes through a gain. */
+  private readonly levels = new Map<TuneName, number>()
+  private readonly gains = new Map<TuneName, GainNode>()
+  private readonly settable = (() => { const p = new Audio(); p.volume = .5; return p.volume === .5 })()
   /** The time before which the background stays silent, and that of the last picture, in seconds. */
   private calm = 0
   private last = 0
@@ -82,21 +88,21 @@ export class Music {
   }
 
   /** What sounds now, for checks. */
-  get playing() { return this.clip ? 'clip' : [...this.pieces].find(([, p]) => !p.paused && p.volume > .02)?.[0] ?? null }
+  get playing() { return this.clip ? 'clip' : [...this.pieces].find(([name, p]) => !p.paused && (this.levels.get(name) ?? 0) > .02)?.[0] ?? null }
   get fighting() { return !!this.fight?.out }
 
-  /** Called for every picture: the event on show, whether one has got there, and whether a time-lapse wants the sound for itself. */
-  tick(event: CityEvent | null, there: boolean, quiet: boolean) {
+  /** Called for every picture: the event on show, whether this is its own year, whether one has got there, and whether a time-lapse wants the sound for itself. */
+  tick(event: CityEvent | null, own: boolean, there: boolean, quiet: boolean) {
     const now = performance.now() / 1000, passed = Math.min(.25, now - this.last)
     this.last = now
     if (event !== this.cue) {
       this.cue = event
       this.endFight()
-      const next = event?.music ?? null
-      // Two events in a row can share a piece; it then goes on.
-      if (next !== this.theme) { this.theme = next; if (next) { const p = this.piece(next); if (p) p.currentTime = 0 } }
       if (event?.sound) for (const [name] of fights[event.sound]) this.fetch(file(name))
     }
+    const next = own && event?.music || null
+    // Two events in a row can share a piece; it then goes on.
+    if (next !== this.asked) { this.asked = this.theme = next; if (next) { const p = this.piece(next); if (p) p.currentTime = 0 } }
     if (event?.sound && there && !quiet && this.fight?.event !== event) this.begin(event, now)
     if (this.theme) { const p = this.piece(this.theme); if (!p || p.ended || p.error) { this.theme = null; this.calm = now + 1 } }
     if (quiet || this.clip) this.calm = now + 2
@@ -105,17 +111,33 @@ export class Music {
     for (const [name, p] of this.pieces) {
       // Under a fight the music steps back.
       const to = name === wanted ? loudness(name) * (this.fight && now < this.fight.until ? .3 : 1) : 0
-      if (to && p.paused) { p.volume = 0; p.play().catch(() => {}) }
+      if (to && p.paused) { if (!this.level(name, p, 0)) continue; p.play().catch(() => {}) }
       if (p.paused) continue
-      p.volume = Math.min(1, Math.max(0, p.volume + Math.min(passed * .9, Math.max(-passed * .9, to - p.volume))))
-      if (!to && (p.volume === 0 || !this.on)) p.pause()
+      const old = this.levels.get(name) ?? 0, level = Math.min(1, Math.max(0, old + Math.min(passed * .9, Math.max(-passed * 2.7, to - old))))
+      this.level(name, p, level)
+      if (!to && (level === 0 || !this.on)) p.pause()
     }
+  }
+  /** Sets how loud a piece is; false while the page may not sound yet. */
+  private level(name: TuneName, p: HTMLAudioElement, level: number) {
+    this.levels.set(name, level)
+    if (this.settable) { p.volume = level; return true }
+    let gain = this.gains.get(name)
+    if (!gain) {
+      const ctx = this.wake()
+      if (!ctx) return false
+      gain = ctx.createGain(); gain.connect(ctx.destination)
+      ctx.createMediaElementSource(p).connect(gain)
+      this.gains.set(name, gain)
+    }
+    gain.gain.value = level
+    return true
   }
   private piece(name: TuneName) {
     const old = this.pieces.get(name), url = address(name)
     if (old || !url) return old
     const p = new Audio(url)
-    p.preload = 'auto'; p.volume = 0; p.loop = name === 'brejeiro'
+    p.preload = 'auto'; p.loop = name === 'brejeiro'
     this.pieces.set(name, p)
     return p
   }
@@ -168,7 +190,7 @@ export class Music {
     if (this.clip && this.ctx && !finished) { const { source, gain } = this.clip, now = this.ctx.currentTime; gain.gain.cancelScheduledValues(now); gain.gain.setTargetAtTime(0, now, .08); source.stop(now + .5); this.clip = null }
   }
   /** Silence at once, when the sound is switched off. */
-  hush() { this.stop(); this.endFight(); for (const p of this.pieces.values()) { p.pause(); p.volume = 0 } }
+  hush() { this.stop(); this.endFight(); for (const [name, p] of this.pieces) { p.pause(); if (this.levels.has(name)) this.level(name, p, 0) } }
 
   private load(url: string) {
     let bytes = this.bytes.get(url)

@@ -194,14 +194,15 @@ async function open() {
     renderer.shadowMap.needsUpdate = true
   }
 
-  setYear(Number(query.get('year')) || def.start)
+  // Without a year in the address, a city opens where its story begins.
+  setYear(Number(query.get('year')) || def.span[0])
   const asked = query.get('view')?.split(',').map(Number)
   // Of two events in one year, the one nearest to the time asked for.
   const event = def.events.filter(e => Math.floor(e.year) === Math.floor(year)).sort((a, b) => Math.abs(a.year - year) - Math.abs(b.year - year))[0]
   if (event) setYear(event.year)
   if (asked?.length === 5 && asked.every(Number.isFinite)) fly(asked, true)
-  else if (event?.region && query.has('year')) await enter(event.region, event.view, () => {}, true)
-  else fly(event && query.has('year') ? event.view : home, true)
+  else if (event?.region) await enter(event.region, event.view, () => {}, true)
+  else fly(event ? event.view : home, true)
   if (event) { dark = !!event.night; feast = event.lamps; ui.show(event) }
 
   opened = true
@@ -226,7 +227,9 @@ async function open() {
       if (t === 1) { journey = null; if (j.tune) music.stop(true); j.then() }
     }
     // Silence before and during a time-lapse that has music of its own.
-    music.tick(ui.current, !journey, !!journey && !!ui.current?.timelapse?.tune)
+    // An event has its music only in its own year, and not while the years run past it.
+    const own = !!ui.current && !ui.running && Math.floor(year + .001) === Math.floor(ui.current.year + .001)
+    music.tick(ui.current, own, !journey, !!journey && !!ui.current?.timelapse?.tune)
     if (region) { if (region.update(step, year, camera.position.distanceTo(controls.target), still)) dirty = true }
     else {
       if (effects.update(step, year, still)) dirty = true

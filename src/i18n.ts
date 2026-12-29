@@ -24,6 +24,8 @@ const words = {
   story: { en: 'By event', pt: 'Por evento' },
   years: { en: 'By year', pt: 'Por ano' },
   showEvents: { en: 'Show events', pt: 'Mostrar eventos' },
+  showCard: { en: 'Show event card', pt: 'Mostrar cartão' },
+  menu: { en: 'More', pt: 'Mais' },
   music: { en: 'Sound', pt: 'Som' },
   heard: { en: 'Music and sounds (cut, faded and brought to one loudness)', pt: 'Música e sons (cortados, suavizados nas pontas e com volume igualado)' },
   mode: { en: 'How to move through time', pt: 'Como avançar no tempo' },

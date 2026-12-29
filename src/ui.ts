@@ -26,8 +26,8 @@ export const kept = (name: string, usual: boolean) => { try { return (localStora
 const keep = (name: string, value: boolean) => { try { localStorage.setItem(name, String(value)) } catch { /* private window */ } }
 
 const speeds = [.25, .5, 1, 2, 3, 4]
-/** Years that pass in a second at normal speed, and the seconds that the running years stop at an event. */
-const pace = 3, halt = 5
+/** Years that pass in a second at normal speed. */
+const pace = 1
 
 export class Interface {
   playing = false
@@ -35,6 +35,8 @@ export class Interface {
   private gear = 2
   /** Without events the years run on by themselves, with no cards and no stops. */
   private told = true
+  /** Whether the events have their card. Without it they are still visited. */
+  private cards = kept('card', true)
   /** `name` holds the text; `info` is the icon that opens the place's card, and `extra` the room it takes beside the text. */
   private readonly labels: { node: HTMLElement; name: HTMLElement; info?: HTMLButtonElement; extra: number; placed: Sign }[]
   private signs: { node: HTMLElement; name: HTMLElement; extra: number; placed: Sign }[] | null = null
@@ -43,7 +45,6 @@ export class Interface {
   private readonly ticks: HTMLButtonElement[]
   private shown: CityEvent | null = null
   private year = 0
-  private held = 0
 
   constructor(private readonly city: City, placed: Placed[], private readonly act: Actions, cities: { id: string; name: string }[]) {
     const { def } = city, [a, b] = def.span
@@ -62,11 +63,27 @@ export class Interface {
     $('slower').onclick = () => this.shift(-1)
     $('faster').onclick = () => this.shift(1)
     for (const mode of ['story', 'years'] as const) $(mode).onclick = () => {
-      const running = this.playing
-      this.stop(); if (mode === 'story') this.tell(true); this.mode = mode; this.controls()
-      // From the running years, the story takes up the event on screen.
-      if (running && mode === 'story' && this.shown) { this.playing = true; this.controls(); this.visit(this.shown, true) } else if (running) this.play()
+      if (mode === this.mode) return
+      this.stop(); this.mode = mode
+      if (mode === 'years') {
+        // The years begin to run at once, over the city.
+        this.play()
+        if (this.region) this.act.region()
+      } else {
+        // The story takes up the event on screen, or the last one before this year.
+        this.tell(true)
+        this.go(this.shown ?? this.events.findLast(e => e.year <= this.year + .001) ?? this.events[0])
+      }
     }
+    const card = $<HTMLInputElement>('show-card'), menu = (open: boolean) => { document.body.classList.toggle('menu', open); $('menu').setAttribute('aria-expanded', String(open)) }
+    card.checked = this.cards
+    card.onchange = () => { keep('card', this.cards = card.checked); if (this.shown) $('card').hidden = !this.cards }
+    // On a small screen the other buttons wait behind one.
+    $('menu').onclick = () => menu(!document.body.classList.contains('menu'))
+    $('more').addEventListener('click', e => { if (e.target instanceof HTMLButtonElement) menu(false) })
+    $('scene').addEventListener('pointerdown', () => menu(false))
+    // The card and the list stand on the controls, however high these are.
+    new ResizeObserver(() => document.body.style.setProperty('--foot', `${$('time').offsetHeight}px`)).observe($('time'))
     const events = $<HTMLInputElement>('show-events'), music = $<HTMLInputElement>('music')
     events.onchange = () => { this.tell(events.checked) }
     music.checked = kept('music', true)
@@ -114,6 +131,7 @@ export class Interface {
     for (const { node } of this.signs ?? []) node.remove()
     for (const { node } of this.labels) node.style.display = 'none'
     this.region = region
+    document.body.classList.toggle('away', !!region)
     this.signs = region && region.signs.map(placed => { const node = element('span', say(placed.mark.name), placed.major ? 'major' : ''); $('labels').append(node); return { node, name: node, extra: 0, placed } })
     this.translate()
   }
@@ -126,14 +144,14 @@ export class Interface {
       // The city itself is the subject now, so leave the place of the last event.
       const running = this.playing, near = !!this.shown || !!this.region
       this.stop(); this.hide(); this.mode = 'years'
-      if (this.region) this.act.region(); else if (near) this.act.home()
       if (running) this.play()
+      if (this.region) this.act.region(); else if (near) this.act.home()
     }
     this.controls()
   }
 
   /** The years run on by themselves. */
-  get running() { return this.playing && this.mode === 'years' && this.held <= 0 }
+  get running() { return this.playing && this.mode === 'years' }
   get speed() { return speeds[this.gear] }
   private get events() { return this.city.def.events }
 
@@ -171,6 +189,7 @@ export class Interface {
     for (const mode of ['story', 'years']) $(mode).setAttribute('aria-pressed', String(this.mode === mode))
     $<HTMLInputElement>('show-events').checked = this.told
     $('ticks').hidden = !this.told
+    $<HTMLInputElement>('show-card').disabled = !this.told
     for (const id of ['previous', 'next']) $<HTMLButtonElement>(id).disabled = !this.told
     $('events-open').setAttribute('aria-expanded', String(!$('events').hidden))
   }
@@ -189,7 +208,6 @@ export class Interface {
   }
   stop() {
     this.playing = false
-    this.held = 0
     this.controls()
     this.act.stop()
   }
@@ -212,12 +230,7 @@ export class Interface {
 
   /** Called for every frame; returns the years to move on. */
   tick(seconds: number) {
-    if (!this.playing || this.mode === 'story') return 0
-    if (this.held > 0) { this.held -= seconds * this.speed; return 0 }
-    const on = seconds * pace * this.speed, next = this.told && this.events.find(e => e.year > this.year + 1e-6)
-    if (!next || this.year + on < next.year) return on
-    this.held = halt
-    return next.year - this.year
+    return this.running ? seconds * pace * this.speed : 0
   }
 
   /** The event on the card, if there is one. */
@@ -242,7 +255,8 @@ export class Interface {
       }
       card.append(element('p', word('sources'), 'review'), list)
     }
-    card.hidden = false
+    card.scrollTop = 0
+    card.hidden = !this.cards
     this.mark()
   }
   private mark() {

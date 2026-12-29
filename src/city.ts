@@ -71,7 +71,7 @@ export interface Effect {
   away?: number
 }
 export interface Definition {
-  id: string; name: Text; span: [number, number]; start: number
+  id: string; name: Text; span: [number, number]
   /** Year of the first streets; no invented house is older. */
   founded: number
   regions?: { id: string; name: Text }[]
@@ -106,7 +106,7 @@ export class City {
   ) {
     this.current = new Float32Array(base.length)
     this.bumps = def.hills.map(h => this.bump(h))
-    this.setYear(def.start)
+    this.setYear(def.span[0])
   }
 
   /** `widest` is the largest picture the graphics card takes; the surface is made smaller for it if need be. */

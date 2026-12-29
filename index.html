@@ -15,11 +15,14 @@
 <nav id="tools">
   <select id="cities" data-name="cities"></select>
   <button id="events-open" data-say="events" aria-controls="events"></button>
+  <button id="menu" data-name="menu" aria-expanded="false" aria-controls="more">☰</button>
+  <div id="more">
   <button id="region"></button>
   <button id="home" data-say="home"></button>
   <button id="north" data-say="north"></button>
   <button id="about-open" data-say="about"></button>
   <select id="language" data-name="language"></select>
+  </div>
 </nav>
 <ol id="events" hidden></ol>
 <article id="card" hidden></article>
@@ -28,7 +31,7 @@
   <output id="year"></output>
   <div id="track"><div id="ticks"></div><input id="slider" type="range" step="0.1" data-name="year"></div>
   <div class="group" id="modes" role="group" data-name="mode"><button id="story" data-say="story"></button><button id="years" data-say="years"></button></div>
-  <div id="choices"><label><input type="checkbox" id="show-events"><span data-say="showEvents"></span></label><label><input type="checkbox" id="music"><span data-say="music"></span></label></div>
+  <div id="choices"><label><input type="checkbox" id="show-events"><span data-say="showEvents"></span></label><label><input type="checkbox" id="show-card"><span data-say="showCard"></span></label><label><input type="checkbox" id="music"><span data-say="music"></span></label></div>
   <div class="group" id="pace" role="group" data-name="speed"><button id="slower" data-name="slower">−</button><output id="speed"></output><button id="faster" data-name="faster">+</button></div>
 </footer>
 <dialog id="about"></dialog>

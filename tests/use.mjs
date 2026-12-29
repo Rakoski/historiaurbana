@@ -1,4 +1,4 @@
-// Uses the running page like a visitor: node tests/use.mjs OUT [story|map|small|region|lapse|plain|cities]
+// Uses the running page like a visitor: node tests/use.mjs OUT [story|map|small|region|lapse|plain|cities|sound]
 import { chromium } from 'playwright-core'
 import { readFileSync } from 'node:fs'
 const events = JSON.parse(readFileSync(new URL('../cities/rio/events.json', import.meta.url))).filter(e => e.show !== false).length
@@ -38,9 +38,14 @@ check('next event', await year() === '1811' && await page.locator('#card h2').te
 await page.click('#previous'); await page.waitForTimeout(9000)
 check('previous event', await year() === '1808' && /Botanical/.test(await page.locator('#card h2').textContent()), await year())
 await page.fill('#slider', '1600'); check('slider', await year() === '1600' && await page.locator('#card').isHidden(), await year())
-await page.click('#years'); await page.click('#play'); await page.waitForTimeout(3000); await page.click('#play')
-const stopped = await year(); await page.waitForTimeout(400)
-check('by year, about 3 years a second', Number(stopped) >= 1604 && Number(stopped) <= 1611 && stopped === await year(), stopped)
+// A year a second at 1×, four at 4×, also past the event of 1648 (a second of leeway for a slow computer).
+await page.fill('#slider', '1638'); await page.click('#years'); check('by year the years run at once', await page.locator('#play').textContent() === 'Pause' && await page.locator('#years').getAttribute('aria-pressed') === 'true')
+const first = Number(await year()); await page.waitForTimeout(5000); const fifth = Number(await year()) - first; check('one year a second at 1×', fifth >= 4 && fifth <= 6, fifth)
+for (let i = 0; i < 3; i++) await page.click('#faster')
+const fast = Number(await year()); await page.waitForTimeout(4000); const far = Number(await year()) - fast; check('four years a second at 4×', far >= 13 && far <= 18, far)
+await page.click('#play'); const stopped = await year(); await page.waitForTimeout(400); check('by year it can be paused', stopped === await year(), stopped)
+await page.click('#story'); await page.waitForFunction(() => document.querySelector('#play').textContent === 'Play', null, { timeout: 15000 }).catch(() => {})
+check('by event goes to the last event before', await page.locator('#card').isVisible() && await page.locator('#card .when').evaluate(p => parseInt(p.firstChild.textContent)) === Number(await year()) && Number(await year()) <= Number(stopped), `${stopped} to ${await year()}`)
 await page.click('#about-open'); check('about opens', await page.locator('#about').isVisible()); await page.screenshot({ path: `${out}/about.png` }); await page.keyboard.press('Escape')
 const before = await page.evaluate(() => window.atlas?.pose()); await page.mouse.move(700, 350); await page.mouse.wheel(0, -600); await page.waitForTimeout(900)
 if (before) check('wheel zooms in', (await page.evaluate(() => window.atlas.pose()))[2] < before[2])
@@ -62,7 +67,7 @@ const plain = async () => {
   await page.click('#show-events'); check('without events the card goes', !await card() && await page.locator('#ticks').isHidden() && await page.locator('#next').isDisabled())
   await page.click('#play'); const began = await year(), seen = []
   for (let i = 0; i < 10; i++) { await page.waitForTimeout(500); seen.push([await year(), await card()]) }
-  check('the years run on without a stop', seen.every(([y, c], i) => !c && (!i || y > seen[i - 1][0])) && seen.at(-1)[0] - began > 40, seen.map(s => s[0]).join(' '))
+  check('the years run on without a stop', seen.every(([y, c], i) => !c && (!i || y >= seen[i - 1][0])) && seen.at(-1)[0] - began >= 16, seen.map(s => s[0]).join(' '))
   await page.screenshot({ path: `${out}/plain.png` })
   await page.reload(); await page.waitForSelector('html[data-ready]'); check('the choice is remembered', !await page.locator('#show-events').isChecked() && !await card())
   await page.click('#story'); check('By event brings them back', await page.locator('#show-events').isChecked())
@@ -96,11 +101,18 @@ const region = async () => {
 const small = async () => {
 const phone = await open('year=1922&lang=pt', { width: 390, height: 844 }); await phone.waitForTimeout(700); await phone.screenshot({ path: `${out}/phone.png` })
 check('no sideways scroll on a phone', await phone.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
-for (const id of ['play', 'slower', 'faster', 'story', 'years', 'language', 'show-events', 'music', 'cities']) check(`${id} is within reach on a phone`, await phone.evaluate(id => { const r = document.getElementById(id).getBoundingClientRect(); return r.width > 14 && r.left >= 0 && r.right <= innerWidth && r.bottom <= innerHeight }, id))
+const card = await phone.locator('#card').boundingBox(), foot = await phone.locator('#time').boundingBox()
+check('a small card low on the left of a phone', card.x < 20 && card.width < 250 && card.height < 160 && foot.y - card.y - card.height < 20, JSON.stringify(card))
+check('the card can be scrolled', await phone.locator('#card').evaluate(c => { c.scrollTop = 60; const x = c.querySelector('.close').getBoundingClientRect(), r = c.getBoundingClientRect(); return c.scrollTop > 0 && x.top >= r.top - 1 && x.bottom <= r.bottom }))
+await phone.click('#menu'); check('the other buttons are behind one', await phone.locator('#language').isVisible() && await phone.locator('#home').isVisible())
+await phone.screenshot({ path: `${out}/phone-menu.png` })
+for (const id of ['play', 'slower', 'faster', 'story', 'years', 'language', 'show-events', 'show-card', 'music', 'cities']) check(`${id} is within reach on a phone`, await phone.evaluate(id => { const r = document.getElementById(id).getBoundingClientRect(); return r.width > 14 && r.left >= 0 && r.right <= innerWidth && r.bottom <= innerHeight }, id))
 }
 const cities = async () => {
   const page = await open('year=1711&lang=en', { width: 1280, height: 800 }), text = id => page.locator(id).textContent(), ready = () => page.waitForSelector('html[data-ready]')
   const other = async id => { await Promise.all([page.waitForURL(u => u.searchParams.get('city') === id), page.selectOption('#cities', id)]); await ready(); await page.waitForTimeout(500) }
+  for (const id of ['rio', 'saopaulo']) { await page.goto(`${url}/?city=${id}&lang=en`); await ready(); check(`${id} opens in 1530`, await text('#year') === '1530' && await page.locator('#card').isVisible(), await text('#year')) }
+  await page.goto(`${url}/?year=1711&lang=en`); await ready()
   check('two cities to choose from', await page.locator('#cities option').count() === 2 && await page.locator('#cities').inputValue() === 'rio')
   await page.fill('#slider', '1903'); await other('saopaulo')
   check('the other city opens in the same year', await text('#city') === 'São Paulo' && await text('#year') === '1903' && await page.locator('#cities').inputValue() === 'saopaulo', `${await text('#city')} ${await text('#year')}`)
@@ -113,7 +125,31 @@ const cities = async () => {
   await page.selectOption('#language', 'pt'); await other('rio'); check('the language comes along', await page.evaluate(() => document.documentElement.lang) === 'pt-BR')
   await page.close()
 }
+const sound = async () => {
+  // Apple's phones do not let a page set the volume of a player: it always reads 1.
+  for (const fixed of [false, true]) {
+    const page = await browser.newPage({ viewport: { width: 1000, height: 700 } }), kind = fixed ? 'with a fixed volume' : 'on a computer'
+    page.on('pageerror', e => errors.push(e.message))
+    await page.addInitScript(fixed => {
+      const Own = window.Audio; window.players = []; window.Audio = function (...a) { const p = new Own(...a); window.players.push(p); return p }
+      if (fixed) Object.defineProperty(HTMLMediaElement.prototype, 'volume', { get: () => 1, set() {} })
+    }, fixed)
+    const plays = () => page.evaluate(() => window.players.filter(p => p.src && !p.paused).map(p => p.src.split('/').pop().split(/[-.]/)[0]).sort().join()), until = (want, ms) => page.waitForFunction(w => window.players.filter(p => p.src && !p.paused).map(p => p.src.split('/').pop().split(/[-.]/)[0]).sort().join() === w, want, { timeout: ms }).then(() => true, () => false)
+    await page.goto(`${url}/?year=1808.19&lang=en`); await page.waitForSelector('html[data-ready]'); await page.mouse.click(700, 300)
+    check(`the march of 1808 plays in 1808, ${kind}`, await until('imperial', 6000), await plays())
+    await page.fill('#slider', '1530'); check('and stops in 1530', await until('', 1500) || !/imperial/.test(await plays()), await plays())
+    check('only the background is left', await until('brejeiro', 5000), await plays())
+    await page.fill('#slider', '1807'); await page.click('#years'); const heard = new Set(); for (let i = 0; i < 12; i++) { await page.waitForTimeout(250); for (const p of (await plays()).split(',')) heard.add(p) }
+    check('no march while the years run past', !heard.has('imperial'), [...heard].join())
+    await page.close()
+  }
+  const page = await open('year=1808.19&lang=en', { width: 1280, height: 800 }), card = () => page.locator('#card').isVisible()
+  await page.click('#show-card'); check('the event card can be switched off', !await card())
+  await page.click('#next'); await page.waitForTimeout(3500); check('and stays off at the next event', !await card() && await page.locator('#ticks').isVisible())
+  await page.reload(); await page.waitForSelector('html[data-ready]'); check('and after a reload', !await card() && !await page.locator('#show-card').isChecked())
+  await page.click('#show-card'); check('and comes back', await card()); await page.close()
+}
 // Parts can be run apart: node tests/use.mjs OUT story
-for (const part of { story: [story], map: [map], small: [small], region: [region], lapse: [lapse], plain: [plain], cities: [cities] }[process.argv[3]] ?? [story, map, small, region, lapse, plain, cities]) await part()
+for (const part of { story: [story], map: [map], small: [small], region: [region], lapse: [lapse], plain: [plain], cities: [cities], sound: [sound] }[process.argv[3]] ?? [story, map, small, region, lapse, plain, cities, sound]) await part()
 check('no errors', !errors.length, errors.join(' | ').slice(0, 400))
 await browser.close()

@@ -4,7 +4,6 @@
   "bounds": {"west": -43.31, "south": -23.005, "east": -43.1, "north": -22.775},
   "extract": "https://download.bbbike.org/osm/bbbike/RiodeJaneiro/RiodeJaneiro.osm.gz",
   "span": [1530, 2026],
-  "start": 1808,
   "vegetation": "tropical",
   "home": {"at": [-43.1775, -22.9085], "distance": 4300, "bearing": -62, "pitch": 34},
   "sea": [

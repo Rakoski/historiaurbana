@@ -4,7 +4,6 @@
   "source": "geosampa",
   "bounds": {"west": -46.715, "south": -23.62, "east": -46.595, "north": -23.5},
   "span": [1530, 2026],
-  "start": 1554,
   "vegetation": "tropical",
   "home": {"at": [-46.6345, -23.5475], "distance": 3600, "bearing": -25, "pitch": 36},
   "_datum": "[lon, lat, metres above the sea] of the rivers. Heights are drawn above that level, so that the rivers lie at 0. `high` is how many times too high the ground is drawn.",

@@ -9,14 +9,20 @@ npm test           # checks on the built data
 npm run build      # static site in dist/
 ```
 
+Without a year in the address, a city opens in 1530, where its `span` begins.
+
+Every push to `main` is tested, built and put on GitHub Pages by `.github/workflows/deploy.yml`. This needs **Settings → Pages → Source: GitHub Actions** once.
+
 The built data of both cities is in `public/cities`, so the steps below are only needed after changing a definition.
 
 ## Moving through time
 
 - **By event** (the default) flies to an event and stays there until you move on, with Play, › or the list.
-- **By year** runs three years a second and stops for five seconds at each event.
+- **By year** starts the years running, one a second at 1× and four at 4×, without a stop. The cards of the events pass by; Pause keeps one. **By event** then goes to the event on screen, or the last one before that year.
 - **− / +** (also on the keyboard) go from ¼× to 4×. `[` and `]` step through the events; the Events button lists them.
 
+- **Show event card** switches the card off for good, or on again; the events themselves go on. On a phone the card is small and scrolls, and ☰ holds the other buttons.
+- An event's own music plays only in the year of that event.
 - **City** (the first list at the top) opens another city in the year on screen. The year is kept in the address, so a reload, a copied link and the Back button open in it too.
 
 ## How it works
