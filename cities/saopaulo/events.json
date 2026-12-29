@@ -1,0 +1,649 @@
+[
+  {
+    "show": true,
+    "year": 1530,
+    "title": {"en": "The plateau before the city", "pt": "O planalto antes da cidade"},
+    "text": {"en": "Tupiniquim villages stand on the plateau of Piratininga, 720 metres above the sea. Between the Tamanduateí and the Anhangabaú streams rises a hill with steep sides. North of it the Tietê winds through a wide plain that floods every summer.", "pt": "Aldeias tupiniquins ocupam o planalto de Piratininga, a 720 metros de altitude. Entre o Tamanduateí e o ribeirão Anhangabaú ergue-se uma colina de encostas íngremes. Ao norte, o Tietê serpenteia por uma várzea larga que alaga todo verão."},
+    "view": [-46.634, -23.539, 5200, -15, 34],
+    "sources": [{"title": "História da cidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cidade_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "The beds of the rivers follow plans of the 19th century; the bends of the Pinheiros are invented. Village and forest are illustrations.", "pt": "Os leitos dos rios seguem plantas do século XIX; os meandros do Pinheiros são inventados. Aldeia e mata são ilustrativas."}
+  },
+  {
+    "show": true,
+    "year": 1532.06,
+    "title": {"en": "São Vicente, down on the coast", "pt": "São Vicente, no litoral"},
+    "text": {"en": "Martim Afonso de Sousa founds São Vicente, the first Portuguese town in Brazil. An Indian path climbs from there through the wet forest of the Serra do Mar to the plateau, where the Portuguese João Ramalho already lives among the Tupiniquim.", "pt": "Martim Afonso de Sousa funda São Vicente, a primeira vila portuguesa do Brasil. De lá uma trilha indígena sobe pela mata úmida da Serra do Mar até o planalto, onde o português João Ramalho já vive entre os tupiniquins."},
+    "since": 1530.3,
+    "region": "coast",
+    "view": [-46.45, -23.85, 110, -20, 45],
+    "sources": [{"title": "História da cidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cidade_de_S%C3%A3o_Paulo"}, {"title": "Santo André da Borda do Campo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Santo_Andr%C3%A9_da_Borda_do_Campo"}],
+    "review": {"en": "The map is a symbol: the route is approximate, and people, animals and boats are illustrations.", "pt": "O mapa é simbólico: o traçado é aproximado, e pessoas, animais e barcos são ilustrativos."}
+  },
+  {
+    "show": true,
+    "year": 1554.07,
+    "title": {"en": "A college on the hill", "pt": "Um colégio na colina"},
+    "text": {"en": "On 25 January 1554, the day of the conversion of Saint Paul, Father Manuel de Paiva says mass in a hut on the hill. With him is the novice José de Anchieta, 19 years old. The Jesuits have come up from the coast to teach and convert the Indians, and name the place after the saint.", "pt": "Em 25 de janeiro de 1554, dia da conversão de São Paulo, o padre Manuel de Paiva reza missa numa cabana na colina. Com ele está o noviço José de Anchieta, de 19 anos. Os jesuítas subiram do litoral para ensinar e converter os indígenas, e dão ao lugar o nome do santo."},
+    "view": [-46.6327, -23.548, 330, -35, 30],
+    "sources": [{"title": "R. D. Kalman on the college of 1554, Notícia Bibliográfica e Histórica, PUC-Campinas (PDF)", "url": "https://puccampinas.emnuvens.com.br/noticiabibliohist/article/download/16779/13026/60868"}, {"title": "História da cidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cidade_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "The form of the first buildings is inferred.", "pt": "A forma das primeiras construções é deduzida."}
+  },
+  {
+    "show": true,
+    "year": 1560.5,
+    "title": {"en": "Santo André moves in", "pt": "Santo André muda-se para cá"},
+    "text": {"en": "Governor Mem de Sá closes Santo André da Borda do Campo, João Ramalho’s town at the edge of the forest, because it is attacked again and again. Its people move next to the college, and São Paulo becomes a town with a council.", "pt": "O governador Mem de Sá extingue Santo André da Borda do Campo, a vila de João Ramalho à beira da mata, atacada sem parar. Os moradores mudam-se para junto do colégio, e São Paulo passa a ser vila, com câmara."},
+    "view": [-46.6325, -23.5492, 620, -20, 32],
+    "sources": [{"title": "History of the city council, Câmara Municipal de São Paulo", "url": "https://www.saopaulo.sp.leg.br/institucional/publicacoes/historico-da-camara"}, {"title": "Santo André da Borda do Campo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Santo_Andr%C3%A9_da_Borda_do_Campo"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1562.52,
+    "title": {"en": "The siege of Piratininga", "pt": "O cerco de Piratininga"},
+    "sound": "swords",
+    "text": {"en": "On 9 July 1562 a league of Indian peoples attacks the town at dawn. Tibiriçá, chief of the Tupiniquim and ally of the Jesuits, fights against some of his own relatives, and João Ramalho leads the defence. The attackers withdraw the next day.", "pt": "Em 9 de julho de 1562 uma liga de povos indígenas ataca a vila ao amanhecer. Tibiriçá, chefe tupiniquim e aliado dos jesuítas, luta contra gente da própria família, e João Ramalho comanda a defesa. Os atacantes recuam no dia seguinte."},
+    "view": [-46.633, -23.547, 560, -60, 30],
+    "sources": [{"title": "The attack of 1562, Assembleia Legislativa de São Paulo", "url": "https://www.al.sp.gov.br/noticia/?id=354940"}, {"title": "Cerco de Piratininga, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Cerco_de_Piratininga"}],
+    "review": {"en": "Sources disagree on which peoples attacked. The scene is an illustration.", "pt": "As fontes divergem sobre quais povos atacaram. A cena é ilustrativa."}
+  },
+  {
+    "show": true,
+    "year": 1576.3,
+    "title": {"en": "A house for the council", "pt": "Uma casa para a Câmara"},
+    "text": {"en": "The council gets its first building, begun in 1575 and opened unfinished in 1576. The town it governs is a few streets of rammed-earth houses on the hill. In 1770 the building, by then a ruin, is pulled down.", "pt": "A Câmara ganha a primeira sede, começada em 1575 e aberta inacabada em 1576. A vila que ela governa são poucas ruas de casas de taipa na colina. Em 1770 o prédio, já em ruínas, é demolido."},
+    "since": 1575,
+    "view": [-46.6334, -23.5492, 330, -20, 32],
+    "sources": [{"title": "History of the city council, Câmara Municipal de São Paulo", "url": "https://www.saopaulo.sp.leg.br/institucional/publicacoes/historico-da-camara"}],
+    "review": {"en": "Place and form of the building are approximate.", "pt": "O lugar e a forma do prédio são aproximados."}
+  },
+  {
+    "show": true,
+    "year": 1590.5,
+    "title": {"en": "Fear of another attack", "pt": "Medo de novo ataque"},
+    "text": {"en": "In 1590 the town again expects an attack and works on its defences. It is poor and far from the sea; what the settlers want most from the backlands is people to enslave.", "pt": "Em 1590 a vila espera de novo um ataque e faz obras de defesa. É pobre e fica longe do mar; o que os colonos mais buscam no sertão é gente para escravizar."},
+    "view": [-46.633, -23.547, 900, 25, 32],
+    "sources": [{"title": "História da cidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cidade_de_S%C3%A3o_Paulo"}, {"title": "Bandeirantes, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Bandeirantes"}],
+    "review": {"en": "The course of the defences is not known; the works are drawn at an invented place.", "pt": "O traçado das defesas não é conhecido; as obras aparecem num lugar inventado."}
+  },
+  {
+    "show": true,
+    "year": 1598.54,
+    "title": {"en": "The Benedictines arrive", "pt": "Chegam os beneditinos"},
+    "text": {"en": "In 1598 Friar Mauro Teixeira raises a modest church at the northern tip of the hill, where the chief Tibiriçá had lived. With São Bento, the Carmelites and the Jesuits, the corners of the triangle that is still the old centre begin to take shape.", "pt": "Em 1598 frei Mauro Teixeira ergue uma igreja modesta na ponta norte da colina, onde vivera o cacique Tibiriçá. Com São Bento, os carmelitas e os jesuítas, começam a se desenhar os cantos do triângulo que ainda é o centro velho."},
+    "since": 1597.6,
+    "view": [-46.6338, -23.5436, 480, 20, 30],
+    "sources": [{"title": "Mosteiro de São Bento (São Paulo), Wikipédia", "url": "https://pt.wikipedia.org/wiki/Mosteiro_de_S%C3%A3o_Bento_%28S%C3%A3o_Paulo%29"}, {"title": "História da cidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cidade_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "The first church is drawn at the place of the present one, in an inferred form.", "pt": "A primeira igreja aparece no lugar da atual, em forma deduzida."}
+  },
+  {
+    "show": true,
+    "year": 1616.5,
+    "title": {"en": "The parish church", "pt": "A igreja matriz"},
+    "text": {"en": "The main church, decided on in 1589, is finished around 1616. It stands on what is now Praça da Sé.", "pt": "A igreja matriz, decidida em 1589, fica pronta por volta de 1616. Ergue-se onde hoje é a Praça da Sé."},
+    "since": 1612,
+    "view": [-46.6336, -23.5498, 380, -10, 32],
+    "sources": [{"title": "Catedral Metropolitana de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Catedral_Metropolitana_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "Place and form of the building are approximate.", "pt": "O lugar e a forma do prédio são aproximados."}
+  },
+  {
+    "show": true,
+    "year": 1629.6,
+    "title": {"en": "The raids on Guairá", "pt": "Os ataques ao Guairá"},
+    "text": {"en": "In 1628 Antônio Raposo Tavares leaves São Paulo with several hundred settlers and about 2,000 Indians. They destroy the Jesuit missions of Guairá, today in Paraná, and drive the Guaraní to the farms of São Paulo as slaves. One reference work says at least 30,000 people; other counts are much lower.", "pt": "Em 1628 Antônio Raposo Tavares sai de São Paulo com algumas centenas de colonos e cerca de 2 mil indígenas. Destroem as missões jesuíticas do Guairá, hoje no Paraná, e levam os guaranis como escravos para as fazendas de São Paulo. Uma obra de referência fala em ao menos 30 mil pessoas; outras contas são bem menores."},
+    "since": 1628.6,
+    "region": "sertao",
+    "view": [-50.3, -23.5, 760, 0, 50],
+    "sources": [{"title": "Raposo Tavares, Encyclopedia.com", "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tavares-antonio-raposo-1598-1658"}, {"title": "Bandeirantes, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Bandeirantes"}],
+    "review": {"en": "The map is a symbol: the route is approximate, and people, animals and boats are illustrations.", "pt": "O mapa é simbólico: o traçado é aproximado, e pessoas, animais e barcos são ilustrativos."}
+  },
+  {
+    "show": true,
+    "year": 1640.53,
+    "title": {"en": "The town expels the Jesuits", "pt": "A vila expulsa os jesuítas"},
+    "text": {"en": "The Jesuits publish a papal bull that forbids enslaving Indians. On 13 July 1640 the council and the settlers throw them out of the town. They are allowed back in 1653.", "pt": "Os jesuítas divulgam uma bula papal que proíbe escravizar os indígenas. Em 13 de julho de 1640 a Câmara e os colonos os expulsam da vila. Eles só podem voltar em 1653."},
+    "view": [-46.6324, -23.5483, 330, -50, 30],
+    "sources": [{"title": "S. C. S. Lima on the expulsion of the Jesuits, dissertation, UFF, 2006 (PDF)", "url": "https://www.historia.uff.br/stricto/teses/Dissert-2006_LIMA_Sheila_Conceicao_Silva-S.pdf"}, {"title": "Botada dos padres fora, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Botada_dos_padres_fora"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1641.25,
+    "title": {"en": "A king for São Paulo?", "pt": "Um rei para São Paulo?"},
+    "text": {"en": "Portugal has left the Spanish crown. In São Paulo, the story goes, a crowd hails the rich settler Amador Bueno as king; he refuses, sword in hand, and takes shelter with the monks of São Bento. Historians call the episode “supposed”.", "pt": "Portugal separou-se da coroa espanhola. Em São Paulo, conta-se, uma multidão aclama rei o rico colono Amador Bueno; ele recusa, de espada na mão, e abriga-se com os monges de São Bento. Historiadores tratam o episódio como “suposto”."},
+    "view": [-46.6338, -23.5437, 360, 15, 28],
+    "sources": [{"title": "Aclamação de Amador Bueno, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Aclama%C3%A7%C3%A3o_de_Amador_Bueno"}, {"title": "Mosteiro de São Bento (São Paulo), Wikipédia", "url": "https://pt.wikipedia.org/wiki/Mosteiro_de_S%C3%A3o_Bento_%28S%C3%A3o_Paulo%29"}],
+    "review": {"en": "It is uncertain whether this happened as told.", "pt": "Não é certo que tenha acontecido assim."}
+  },
+  {
+    "show": true,
+    "year": 1647.5,
+    "title": {"en": "The Franciscans", "pt": "Os franciscanos"},
+    "text": {"en": "The Franciscans settle in their convent above the Anhangabaú. Like the other big buildings of the town it has walls of rammed earth. In 1828 its rooms will become a law school.", "pt": "Os franciscanos instalam-se em seu convento, acima do Anhangabaú. Como os outros grandes prédios da vila, tem paredes de taipa. Em 1828 suas salas virarão uma faculdade de direito."},
+    "since": 1643,
+    "view": [-46.6369, -23.55, 420, 35, 30],
+    "sources": [{"title": "Faculdade de Direito da Universidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Faculdade_de_Direito_da_Universidade_de_S%C3%A3o_Paulo"}, {"title": "History of the Law School, USP", "url": "https://direito.usp.br/historia"}],
+    "review": {"en": "The date and form of the convent are approximate.", "pt": "A data e a forma do convento são aproximadas."}
+  },
+  {
+    "show": true,
+    "year": 1653.4,
+    "title": {"en": "The Jesuits return", "pt": "A volta dos jesuítas"},
+    "text": {"en": "After thirteen years of quarrels between the families of the town, the Jesuits come back to their college. Around 1650 Fernão Dias Pais pays for a larger São Bento; the monks promise him a grave in its main chapel.", "pt": "Depois de treze anos de brigas entre as famílias da vila, os jesuítas voltam ao colégio. Por volta de 1650 Fernão Dias Pais paga a ampliação de São Bento; os monges lhe prometem sepultura na capela-mor."},
+    "view": [-46.633, -23.547, 520, -30, 34],
+    "sources": [{"title": "S. C. S. Lima on the expulsion of the Jesuits, dissertation, UFF, 2006 (PDF)", "url": "https://www.historia.uff.br/stricto/teses/Dissert-2006_LIMA_Sheila_Conceicao_Silva-S.pdf"}, {"title": "Mosteiro de São Bento (São Paulo), Wikipédia", "url": "https://pt.wikipedia.org/wiki/Mosteiro_de_S%C3%A3o_Bento_%28S%C3%A3o_Paulo%29"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1677.9,
+    "title": {"en": "Fernão Dias looks for emeralds", "pt": "Fernão Dias busca esmeraldas"},
+    "text": {"en": "On 21 July 1674 Fernão Dias, 66 years old, leaves São Paulo with a large expedition to look for silver and emeralds. He is away for seven years and dies in 1681 near the Rio das Velhas. His green stones are not emeralds, but his trail leads into the later gold country.", "pt": "Em 21 de julho de 1674 Fernão Dias, aos 66 anos, deixa São Paulo com uma grande expedição em busca de prata e esmeraldas. Passa sete anos fora e morre em 1681, perto do Rio das Velhas. Suas pedras verdes não são esmeraldas, mas a trilha leva à futura região do ouro."},
+    "since": 1674.5,
+    "region": "sertao",
+    "view": [-45.1, -21.6, 620, 0, 48],
+    "sources": [{"title": "Fernão Dias Pais Leme, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Fern%C3%A3o_Dias_Pais_Leme"}],
+    "review": {"en": "The map is a symbol: the route is approximate, and people, animals and boats are illustrations.", "pt": "O mapa é simbólico: o traçado é aproximado, e pessoas, animais e barcos são ilustrativos."}
+  },
+  {
+    "show": true,
+    "year": 1695.5,
+    "title": {"en": "Paulistas find gold", "pt": "Paulistas encontram ouro"},
+    "text": {"en": "In the 1690s men from São Paulo find rich gold in the hills beyond the Mantiqueira. Thousands leave for the mines, with their Indian and African slaves. The town itself gains little: it loses people, and food grows dear.", "pt": "Nos anos 1690 homens de São Paulo encontram muito ouro nas serras além da Mantiqueira. Milhares partem para as minas, com seus escravos indígenas e africanos. A vila ganha pouco: perde gente, e a comida encarece."},
+    "since": 1692,
+    "region": "sertao",
+    "view": [-45.0, -21.9, 560, -5, 48],
+    "sources": [{"title": "A. J. R. Russell-Wood, O ciclo do ouro, c. 1690–1750 (PDF)", "url": "https://docs.ufpr.br/~lgeraldo/textosbrasila/russelwood.pdf"}, {"title": "História da cidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cidade_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "The map is a symbol: the route is approximate, and people, animals and boats are illustrations.", "pt": "O mapa é simbólico: o traçado é aproximado, e pessoas, animais e barcos são ilustrativos."}
+  },
+  {
+    "show": true,
+    "year": 1711.53,
+    "title": {"en": "São Paulo becomes a city", "pt": "São Paulo vira cidade"},
+    "text": {"en": "In July 1711 the king raises São Paulo from town to city. The capital of the captaincy has moved here from São Vicente. About 9,000 people live in the district, most of them on farms.", "pt": "Em julho de 1711 o rei eleva São Paulo de vila a cidade. A capital da capitania já se mudou de São Vicente para cá. Cerca de 9 mil pessoas vivem na região, a maioria em sítios."},
+    "view": [-46.6336, -23.5478, 1150, -20, 36],
+    "sources": [{"title": "How the town became a city, Câmara Municipal de São Paulo", "url": "https://www.saopaulo.sp.leg.br/blog/sao-paulo-recebeu-status-de-cidade-no-seculo-xviii/"}, {"title": "A city for 300 years, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/cidade-h%c3%a1-300-anos/"}, {"title": "História da cidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cidade_de_S%C3%A3o_Paulo"}]
+  },
+  {
+    "show": true,
+    "year": 1720.5,
+    "title": {"en": "By canoe to Cuiabá", "pt": "De canoa a Cuiabá"},
+    "text": {"en": "Gold is found at Cuiabá in 1719, and there is no road. Convoys of 50 to 300 canoes leave Porto Feliz: down the Tietê and the Paraná, up the Pardo, 14 km over land at Camapuã, then by the Coxim, Taquari, Paraguay and Cuiabá. That is some 3,500 km and five to seven months. The Paiaguá, whose rivers these are, often attack them.", "pt": "Em 1719 acha-se ouro em Cuiabá, e não há estrada. Comboios de 50 a 300 canoas partem de Porto Feliz: descem o Tietê e o Paraná, sobem o Pardo, vencem 14 km por terra em Camapuã e seguem pelo Coxim, Taquari, Paraguai e Cuiabá. São uns 3.500 km e de cinco a sete meses. Os paiaguás, donos desses rios, os atacam com frequência."},
+    "since": 1719.2,
+    "region": "sertao",
+    "view": [-52.0, -19.9, 1620, 0, 58],
+    "sources": [{"title": "On the convoys and their route, MONÇÕES, UFMS, 2014", "url": "https://periodicos.ufms.br/index.php/moncx/article/view/143/52"}, {"title": "On the river convoys to Cuiabá, Redalyc (PDF)", "url": "https://www.redalyc.org/journal/273/27362795036/27362795036.pdf"}, {"title": "Monções, Encyclopedia.com", "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/moncoes"}],
+    "review": {"en": "The rivers follow their present courses, dams included; the upper Sanguessuga is drawn by hand. The canoes are symbols.", "pt": "Os rios seguem o curso atual, com as represas; o alto Sanguessuga foi traçado à mão. As canoas são símbolos."}
+  },
+  {
+    "show": true,
+    "year": 1745.95,
+    "title": {"en": "A bishop for São Paulo", "pt": "Um bispo para São Paulo"},
+    "text": {"en": "In 1745 São Paulo gets a diocese of its own, separate from Rio. The old main church is torn down, and a baroque cathedral takes its place, finished around 1764.", "pt": "Em 1745 São Paulo ganha diocese própria, separada da do Rio. A velha matriz é derrubada, e uma catedral barroca toma seu lugar, concluída por volta de 1764."},
+    "view": [-46.6336, -23.5498, 400, -10, 32],
+    "sources": [{"title": "Catedral Metropolitana de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Catedral_Metropolitana_de_S%C3%A3o_Paulo"}, {"title": "História da cidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cidade_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "Place and form of the churches are approximate.", "pt": "O lugar e a forma das igrejas são aproximados."}
+  },
+  {
+    "show": true,
+    "year": 1765.4,
+    "title": {"en": "A captaincy again", "pt": "De novo uma capitania"},
+    "text": {"en": "São Paulo had been put under Rio in 1748. In 1765 it gets its own government back, and the Morgado de Mateus arrives to rule it. He founds towns and orders maps, roads and crops. The Jesuits have been expelled from the empire, and the governors live in their old college.", "pt": "São Paulo fora submetida ao Rio em 1748. Em 1765 recupera governo próprio, e o Morgado de Mateus chega para administrá-la. Funda vilas e manda fazer mapas, estradas e lavouras. Os jesuítas foram expulsos do império, e os governadores moram no antigo colégio."},
+    "view": [-46.6327, -23.5482, 340, -45, 30],
+    "sources": [{"title": "H. L. Bellotto on the governor Morgado de Mateus, USP (PDF)", "url": "https://revistas.usp.br/ee/article/download/215481/197562/644882"}, {"title": "Pateo do Collegio, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Pateo_do_Collegio"}]
+  },
+  {
+    "show": true,
+    "year": 1774.1,
+    "title": {"en": "The convent of Luz", "pt": "O convento da Luz"},
+    "text": {"en": "Sister Helena Maria do Espírito Santo has visions that ask for a convent. Friar Galvão designs it and works on it for decades, and it opens in 1774 among fields on the road north. Its walls are of rammed earth, and it still stands. Galvão was later made a saint.", "pt": "A irmã Helena Maria do Espírito Santo tem visões que pedem um convento. Frei Galvão o projeta e trabalha nele por décadas, e a casa abre em 1774, entre campos, no caminho do norte. As paredes são de taipa, e ele ainda está de pé. Galvão foi depois declarado santo."},
+    "since": 1772,
+    "view": [-46.6326, -23.5296, 420, -25, 30],
+    "sources": [{"title": "A. Torrão Filho on the Luz convent, Boletín Americanista, 2015 (PDF)", "url": "https://revistes.ub.edu/index.php/BoletinAmericanista/article/download/13785/17105/25168"}, {"title": "Mosteiro da Luz, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Mosteiro_da_Luz"}],
+    "review": {"en": "It is shown complete; the works went on into the 19th century.", "pt": "Aparece completo; as obras seguiram até o século XIX."}
+  },
+  {
+    "show": true,
+    "year": 1792.12,
+    "title": {"en": "A stone road to the sea", "pt": "Uma estrada de pedra até o mar"},
+    "text": {"en": "Governor Lorena reports on 15 February 1792 that the road down to Cubatão is finished. Army engineers have paved it with stone and laid it out in zigzags, so that mule trains can carry sugar to the port of Santos even in the rain.", "pt": "O governador Lorena informa em 15 de fevereiro de 1792 que o caminho até Cubatão está pronto. Engenheiros militares o calçaram com pedra e o traçaram em zigue-zague, para que as tropas de mulas levem açúcar ao porto de Santos mesmo com chuva."},
+    "since": 1790,
+    "region": "coast",
+    "view": [-46.47, -23.82, 75, -25, 42],
+    "sources": [{"title": "B. L. de Toledo on the roads over the Serra do Mar, FAU-USP (PDF)", "url": "https://revistas.usp.br/posfau/article/download/137331/133053/265166"}],
+    "review": {"en": "The map is a symbol: the route is approximate, and people, animals and boats are illustrations.", "pt": "O mapa é simbólico: o traçado é aproximado, e pessoas, animais e barcos são ilustrativos."}
+  },
+  {
+    "show": true,
+    "year": 1810.5,
+    "title": {"en": "The first exact plan", "pt": "A primeira planta exata"},
+    "text": {"en": "The plan of 1810 shows a small town: the triangle of streets on the hill, Santa Ifigênia across the Anhangabaú, and houses along the roads to Luz, Brás and Pinheiros. The Tamanduateí still bends below the backyards.", "pt": "A planta de 1810 mostra uma cidade pequena: o triângulo de ruas na colina, Santa Ifigênia do outro lado do Anhangabaú e casas ao longo dos caminhos para a Luz, o Brás e Pinheiros. O Tamanduateí ainda faz curvas ao pé dos quintais."},
+    "view": [-46.6345, -23.5465, 1900, -10, 46],
+    "sources": [{"title": "Plan of the city, 1810, Arquiamigos", "url": "http://www.arquiamigos.org.br/info/info20/i-1810.htm"}],
+    "review": {"en": "Extent and river bed were traced from this plan by hand.", "pt": "A extensão da cidade e o leito do rio foram traçados à mão sobre essa planta."}
+  },
+  {
+    "show": true,
+    "year": 1822.68,
+    "title": {"en": "Independence at the Ipiranga", "pt": "A Independência no Ipiranga"},
+    "text": {"en": "On 7 September 1822, at about half past four in the afternoon, Prince Pedro is on his way up from Santos. On a hill by the Ipiranga stream two messengers bring him letters from Leopoldina and the ministers. He declares Brazil separate from Portugal.", "pt": "Em 7 de setembro de 1822, por volta das quatro e meia da tarde, o príncipe Pedro volta de Santos. Numa colina junto ao riacho Ipiranga dois mensageiros lhe entregam cartas de Leopoldina e dos ministros. Ele declara o Brasil separado de Portugal."},
+    "view": [-46.6103, -23.58, 420, 150, 28],
+    "sources": [{"title": "Errors and accuracies on the path to independence, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/en/errors-and-accuracies-on-the-path-to-independence/"}, {"title": "Independência do Brasil, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Independ%C3%AAncia_do_Brasil"}],
+    "review": {"en": "The exact spot is disputed. The number of riders is illustrative.", "pt": "O local exato é controverso. O número de cavaleiros é ilustrativo."}
+  },
+  {
+    "show": true,
+    "year": 1828.17,
+    "title": {"en": "The law school", "pt": "A faculdade de direito"},
+    "text": {"en": "A law of 1827 creates the first two law schools of Brazil, in Olinda and São Paulo. Classes start in 1828 in the Franciscan convent. The students bring newspapers, theatre and politics to the quiet town.", "pt": "Uma lei de 1827 cria as duas primeiras faculdades de direito do Brasil, em Olinda e em São Paulo. As aulas começam em 1828 no convento dos franciscanos. Os estudantes trazem jornais, teatro e política à cidade pacata."},
+    "view": [-46.6369, -23.55, 380, 35, 30],
+    "sources": [{"title": "History of the Law School, USP", "url": "https://direito.usp.br/historia"}, {"title": "Faculdade de Direito da Universidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Faculdade_de_Direito_da_Universidade_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1830.89,
+    "title": {"en": "The murder of Libero Badaró", "pt": "O assassinato de Libero Badaró"},
+    "text": {"en": "The Italian doctor Libero Badaró has founded a liberal newspaper, O Observador Constitucional, in October 1829. On the night of 20 November 1830 he is shot at the door of his house in Rua São José. The street now bears his name. Five months later Emperor Pedro I abdicates.", "pt": "O médico italiano Libero Badaró fundou em outubro de 1829 um jornal liberal, O Observador Constitucional. Na noite de 20 de novembro de 1830 é baleado à porta de casa, na rua de São José. A rua hoje tem seu nome. Cinco meses depois dom Pedro I abdica."},
+    "view": [-46.6352, -23.5458, 330, -55, 30],
+    "sources": [{"title": "On Libero Badaró, Notícia Bibliográfica e Histórica, PUC-Campinas (PDF)", "url": "https://periodicos.puc-campinas.edu.br/noticiabibliohist/article/download/16710/12968/60421"}],
+    "review": {"en": "The exact place of the house is approximate. The crowd stands for the public mourning.", "pt": "O lugar exato da casa é aproximado. A multidão representa o luto público."}
+  },
+  {
+    "show": true,
+    "year": 1850.5,
+    "title": {"en": "Straightening the Tamanduateí", "pt": "O Tamanduateí endireitado"},
+    "text": {"en": "Around the middle of the century the lower Tamanduateí is led into a straight channel and part of the wet meadow of the Carmo is filled. Seven bends disappear, and with them the old landing places below the market street, today Rua 25 de Março.", "pt": "Em meados do século o baixo Tamanduateí é levado a um canal reto e parte da Várzea do Carmo é aterrada. As curvas desaparecem, e com elas os antigos portos ao pé da rua de baixo, hoje Rua 25 de Março."},
+    "since": 1848,
+    "view": [-46.629, -23.5405, 1300, -50, 38],
+    "sources": [{"title": "Parque Dom Pedro II, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Parque_Dom_Pedro_II"}],
+    "review": {"en": "The year is approximate; the old bed follows the plan of 1810 and the channel is drawn as it lies today.", "pt": "O ano é aproximado; o leito antigo segue a planta de 1810 e o canal aparece como é hoje."}
+  },
+  {
+    "show": true,
+    "year": 1858.62,
+    "title": {"en": "Consolação cemetery", "pt": "O cemitério da Consolação"},
+    "text": {"en": "Most of the dead are still buried in and beside the churches; the poor and the enslaved have had their own cemetery since 1775. In 1858 a large public cemetery opens on the high ground beyond the last houses, on the road to Pinheiros.", "pt": "A maioria dos mortos ainda é enterrada nas igrejas e ao lado delas; os pobres e os escravizados têm cemitério próprio desde 1775. Em 1858 abre um grande cemitério público, no alto, além das últimas casas, no caminho de Pinheiros."},
+    "view": [-46.6555, -23.549, 800, -20, 34],
+    "sources": [{"title": "História da cidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cidade_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1867.13,
+    "title": {"en": "The railway climbs the range", "pt": "A ferrovia sobe a serra"},
+    "text": {"en": "The São Paulo Railway, built with British capital, opens in 1867. Cables and steam engines pull the trains up the Serra do Mar, and 86.5 miles of track join the port of Santos to Jundiaí. The coffee of the interior now passes through São Paulo.", "pt": "A São Paulo Railway, construída com capital inglês, abre em 1867. Cabos e máquinas a vapor puxam os trens serra acima, e 139 quilômetros de trilhos ligam o porto de Santos a Jundiaí. O café do interior passa agora por São Paulo."},
+    "since": 1861,
+    "region": "coast",
+    "view": [-46.55, -23.62, 135, -25, 45],
+    "sources": [{"title": "San Paulo Railway, Grace’s Guide", "url": "https://www.gracesguide.co.uk/San_Paulo_Railway"}, {"title": "Estação da Luz, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_da_Luz"}],
+    "review": {"en": "The line follows today’s track; the years between the stations are spread evenly.", "pt": "A linha segue os trilhos de hoje; os anos entre as estações são distribuídos por igual."}
+  },
+  {
+    "show": true,
+    "year": 1872.75,
+    "title": {"en": "Trams pulled by mules", "pt": "Bondes puxados a burro"},
+    "text": {"en": "In 1872 the first tram runs from Rua do Carmo to the railway station at Luz. Mules pull the cars. In the same year the city gets piped water and gas light, and it begins to grow with the coffee money.", "pt": "Em 1872 o primeiro bonde vai da rua do Carmo à estação da Luz. Burros puxam os carros. No mesmo ano a cidade ganha água encanada e luz a gás, e começa a crescer com o dinheiro do café."},
+    "view": [-46.634, -23.542, 900, -25, 32],
+    "sources": [{"title": "The tram, Câmara Municipal de São Paulo", "url": "https://www.saopaulo.sp.leg.br/memoria/especial/bonde-saudoso-paulistano/"}, {"title": "São Paulo on rails, Câmara Municipal de São Paulo", "url": "https://www.saopaulo.sp.leg.br/apartes/sao-paulo-nos-trilhos"}],
+    "review": {"en": "The course of the line is approximate.", "pt": "O traçado da linha é aproximado."}
+  },
+  {
+    "show": true,
+    "year": 1877.52,
+    "title": {"en": "By train to Rio", "pt": "De trem ao Rio"},
+    "text": {"en": "A company from São Paulo builds its line down the Paraíba valley, and in July 1877 it meets the branch from Rio at Cachoeira. The two tracks have different widths, so everyone changes trains there.", "pt": "Uma companhia paulista constrói sua linha pelo vale do Paraíba, e em julho de 1877 ela encontra em Cachoeira o ramal vindo do Rio. As bitolas são diferentes, e ali todos trocam de trem."},
+    "since": 1875,
+    "region": "coast",
+    "view": [-45.8, -23.15, 200, -5, 46],
+    "sources": [{"title": "Cachoeira Paulista station, Diário do Transporte, 2026", "url": "https://diariodotransporte.com.br/2026/10/16/restauro-da-estacao-de-cachoeira-paulista-recebe-parecer-favoravel-com-exigencias-para-preservar-patrimonio-ferroviario/"}, {"title": "On the railways of São Paulo, Revista de História, USP (PDF)", "url": "https://revhistoria2.webhostusp.sti.usp.br/wp-content/uploads/revistas/013/A008N013.pdf"}],
+    "review": {"en": "The line follows today’s track; between the stations with a known date the years are spread evenly.", "pt": "A linha segue os trilhos de hoje; entre as estações com data conhecida, os anos são distribuídos por igual."}
+  },
+  {
+    "show": true,
+    "year": 1887.5,
+    "title": {"en": "The immigrants’ hostel", "pt": "A Hospedaria dos Imigrantes"},
+    "text": {"en": "The coffee planters want workers in place of the enslaved, who are freed in 1888. Trains from Santos bring Italians, and later Spaniards, Portuguese, Japanese and many others, straight to a hostel in Brás. They stay up to eight days and go on to the farms. By 1978 some 2.5 million people have passed through.", "pt": "Os cafeicultores querem trabalhadores no lugar dos escravizados, libertados em 1888. Trens vindos de Santos trazem italianos, e depois espanhóis, portugueses, japoneses e muitos outros, direto a uma hospedaria no Brás. Ficam até oito dias e seguem para as fazendas. Até 1978 passam por ali 2,5 milhões de pessoas."},
+    "since": 1886,
+    "view": [-46.6127, -23.5497, 520, -30, 30],
+    "sources": [{"title": "Museu da Imigração do Estado de São Paulo, 2020 (PDF)", "url": "https://museudaimigracao.org.br/uploads/portal/museu/imprensa/museu-da-imigracao-do-estado-de-sao-paulo-imprensa-nov2020-17-12-2020-16-09.pdf"}, {"title": "Hospedaria dos Imigrantes, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hospedaria_dos_Imigrantes"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1890.9,
+    "title": {"en": "A palace for the Independence", "pt": "Um palácio para a Independência"},
+    "text": {"en": "Between 1885 and 1890 a palace without inhabitants rises on the hill of Ipiranga, a monument to 1822. By then the empire it celebrates has fallen. On 7 September 1895 it opens as a museum.", "pt": "Entre 1885 e 1890 ergue-se na colina do Ipiranga um palácio sem moradores, monumento a 1822. Quando fica pronto, o império que ele celebra já caiu. Em 7 de setembro de 1895 abre como museu."},
+    "since": 1885,
+    "view": [-46.61, -23.5838, 560, 150, 26],
+    "sources": [{"title": "Towards the bicentenary, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/rumo-ao-bicentenario/"}, {"title": "Museu do Ipiranga, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Museu_do_Ipiranga"}]
+  },
+  {
+    "show": true,
+    "year": 1891.94,
+    "title": {"en": "Avenida Paulista", "pt": "Avenida Paulista"},
+    "text": {"en": "On 8 December 1891 a wide avenue opens on the ridge above the city, laid out by Joaquim Eugênio de Lima on farmland. Coffee barons and rich immigrants will line it with mansions.", "pt": "Em 8 de dezembro de 1891 abre-se uma avenida larga no espigão acima da cidade, traçada por Joaquim Eugênio de Lima em terras de chácaras. Barões do café e imigrantes ricos vão enchê-la de mansões."},
+    "view": [-46.6545, -23.5628, 1300, 40, 30],
+    "sources": [{"title": "Avenida Paulista, National Geographic Brasil, 2024", "url": "https://www.nationalgeographicbrasil.com/historia/2024/01/no-dia-do-aniversario-de-sao-paulo-descubra-5-fatos-surpreendentes-sobre-a-avenida-paulista"}, {"title": "Avenida Paulista, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Avenida_Paulista"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1892.85,
+    "title": {"en": "The Tea Viaduct", "pt": "O Viaduto do Chá"},
+    "text": {"en": "On 6 November 1892 a metal bridge opens over the Anhangabaú, where tea had been grown. It joins the old centre to the new streets beyond. Crossing costs three vinténs until the city buys it in 1896.", "pt": "Em 6 de novembro de 1892 abre uma ponte metálica sobre o Anhangabaú, onde se plantava chá. Ela liga o centro velho às ruas novas do outro lado. Atravessar custa três vinténs, até a cidade comprá-la em 1896."},
+    "since": 1889,
+    "view": [-46.6376, -23.5466, 460, 20, 24],
+    "sources": [{"title": "Viaduto do Chá, Assembleia Legislativa de São Paulo", "url": "https://www.al.sp.gov.br/noticia/?id=259838"}, {"title": "Viaduto do Chá, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Viaduto_do_Ch%C3%A1"}],
+    "review": {"en": "The form of the first bridge is simplified.", "pt": "A forma da primeira ponte é simplificada."}
+  },
+  {
+    "show": true,
+    "year": 1900.35,
+    "title": {"en": "Electric trams", "pt": "Bondes elétricos"},
+    "text": {"en": "On 7 May 1900 the first electric tram leaves Largo São Bento for Barra Funda, and the mayor drives part of the way. The Canadian company Light soon runs trams, lamps and power stations. The last tram of São Paulo runs on 27 March 1968.", "pt": "Em 7 de maio de 1900 o primeiro bonde elétrico parte do Largo de São Bento para a Barra Funda, e o prefeito conduz em parte do caminho. A empresa canadense Light logo controla bondes, lâmpadas e usinas. O último bonde de São Paulo circula em 27 de março de 1968."},
+    "view": [-46.637, -23.5428, 760, -65, 32],
+    "sources": [{"title": "São Paulo on rails, Câmara Municipal de São Paulo", "url": "https://www.saopaulo.sp.leg.br/apartes/sao-paulo-nos-trilhos"}, {"title": "The tram, Câmara Municipal de São Paulo", "url": "https://www.saopaulo.sp.leg.br/memoria/especial/bonde-saudoso-paulistano/"}, {"title": "São Paulo Tramway, Light and Power Company, Wikipédia", "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Paulo_Tramway,_Light_and_Power_Company"}],
+    "review": {"en": "The course of the line is approximate.", "pt": "O traçado da linha é aproximado."}
+  },
+  {
+    "show": true,
+    "year": 1901.17,
+    "title": {"en": "Luz Station", "pt": "A Estação da Luz"},
+    "text": {"en": "The British railway company builds a station of brick and iron, shipped over in parts, with a clock tower that all the city can see. It is finished at the beginning of 1901. Everything that São Paulo buys from the world and sells to it passes here.", "pt": "A companhia inglesa ergue uma estação de tijolo e ferro, trazida em peças de navio, com uma torre de relógio que toda a cidade vê. Fica pronta no começo de 1901. Tudo o que São Paulo compra do mundo e vende a ele passa por aqui."},
+    "since": 1895.5,
+    "view": [-46.6352, -23.5346, 480, -150, 26],
+    "sources": [{"title": "Estação da Luz, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_da_Luz"}],
+    "review": {"en": "The model is simplified.", "pt": "O modelo é simplificado."}
+  },
+  {
+    "show": true,
+    "year": 1911.7,
+    "title": {"en": "The Theatro Municipal", "pt": "O Theatro Municipal"},
+    "text": {"en": "On 12 September 1911 the opera house opens above the Anhangabaú, modelled on that of Paris. About 20,000 people stand outside to see the lights and the guests. In the same year the old cathedral is pulled down to make room for a large square.", "pt": "Em 12 de setembro de 1911 a casa de ópera abre acima do Anhangabaú, inspirada na de Paris. Cerca de 20 mil pessoas ficam do lado de fora para ver as luzes e os convidados. No mesmo ano a velha Sé é demolida para abrir uma grande praça."},
+    "since": 1903.5,
+    "view": [-46.6384, -23.5455, 420, -10, 26],
+    "sources": [{"title": "Theatro Municipal de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Theatro_Municipal_de_S%C3%A3o_Paulo"}, {"title": "Catedral Metropolitana de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Catedral_Metropolitana_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1917.53,
+    "title": {"en": "The general strike", "pt": "A greve geral"},
+    "text": {"en": "Workers of the textile mills stop work over hunger wages. Police shoot the shoemaker José Martinez, 21 years old. On 11 July 1917 about 10,000 people walk behind his coffin, and the whole city goes on strike. They ask for higher wages, an eight-hour day and an end to the work of children under 14.", "pt": "Operários das tecelagens param contra salários de fome. A polícia mata a tiros o sapateiro José Martinez, de 21 anos. Em 11 de julho de 1917 cerca de 10 mil pessoas seguem seu caixão, e a cidade inteira entra em greve. Pede aumento de salário, jornada de oito horas e o fim do trabalho de menores de 14 anos."},
+    "view": [-46.6315, -23.5495, 620, -35, 28],
+    "sources": [{"title": "The general strike of 1917, IHU Unisinos", "url": "https://www.ihu.unisinos.br/568240-a-greve-geral-paulista-de-1917-e-os-seus-reflexos-no-movimento-operario-brasileiro"}, {"title": "Greve geral no Brasil em 1917, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Greve_geral_no_Brasil_em_1917"}],
+    "review": {"en": "The route of the procession is approximate.", "pt": "O trajeto do cortejo é aproximado."}
+  },
+  {
+    "show": true,
+    "year": 1922.13,
+    "title": {"en": "The Modern Art Week", "pt": "A Semana de Arte Moderna"},
+    "text": {"en": "From 13 to 17 February 1922 young writers, painters and musicians take over the Theatro Municipal: Mário and Oswald de Andrade, Anita Malfatti, Villa-Lobos. Part of the audience boos. The week becomes the symbol of modern art in Brazil.", "pt": "De 13 a 17 de fevereiro de 1922 jovens escritores, pintores e músicos tomam o Theatro Municipal: Mário e Oswald de Andrade, Anita Malfatti, Villa-Lobos. Parte do público vaia. A semana vira símbolo da arte moderna no Brasil."},
+    "view": [-46.6384, -23.5455, 340, 10, 24],
+    "sources": [{"title": "The Modern Art Week, Agência Brasil, 2022", "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2022-02/centenario-conheca-os-artistas-e-o-que-queriam-os-modernistas-de-22"}, {"title": "The week of 1922, Agência Senado, 2022", "url": "https://www12.senado.leg.br/noticias/infomaterias/2022/01/22-a-semana-que-recriou-o-brasil"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1924.53,
+    "title": {"en": "Bombs on São Paulo", "pt": "Bombas sobre São Paulo"},
+    "sound": "guns",
+    "text": {"en": "On 5 July 1924 rebel army units take the city to bring down President Bernardes. The government shells it for 23 days, from cannon and from aeroplanes, above all the workers’ quarters of Brás and Mooca. The official count is 503 dead and 4,800 wounded, two thirds of them civilians. Some 300,000 people flee.", "pt": "Em 5 de julho de 1924 unidades rebeldes do Exército tomam a cidade para derrubar o presidente Bernardes. O governo a bombardeia por 23 dias, com canhões e aviões, sobretudo os bairros operários do Brás e da Mooca. A conta oficial é de 503 mortos e 4.800 feridos, dois terços deles civis. Cerca de 300 mil pessoas fogem."},
+    "view": [-46.6175, -23.5482, 1250, 55, 28],
+    "sources": [{"title": "Raining bombs, Câmara Municipal de São Paulo", "url": "https://www.saopaulo.sp.leg.br/apartes/chuva-de-bombas-em-sao-paulo"}, {"title": "Bombs over São Paulo, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/bombas-sobre-sao-paulo-a-revolucao-de-1924/"}, {"title": "Revolta Paulista de 1924, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Revolta_Paulista_de_1924"}],
+    "review": {"en": "Other counts give more dead. The places of the fires are illustrative.", "pt": "Outras contas dão mais mortos. Os lugares dos incêndios são ilustrativos."}
+  },
+  {
+    "show": true,
+    "year": 1929.8,
+    "title": {"en": "A skyscraper with a house on top", "pt": "Um arranha-céu com casa no topo"},
+    "text": {"en": "The Italian immigrant Giuseppe Martinelli builds the tallest building of the city. Neighbours fear it will fall, so he puts his own house on the roof. It opens unfinished in 1929 and is completed in 1934, with 30 floors.", "pt": "O imigrante italiano Giuseppe Martinelli constrói o prédio mais alto da cidade. Os vizinhos temem que ele caia, e por isso ele põe a própria casa na cobertura. Abre inacabado em 1929 e fica pronto em 1934, com 30 andares."},
+    "since": 1924.7,
+    "view": [-46.6352, -23.5456, 520, -60, 24],
+    "sources": [{"title": "Edifício Martinelli, Prefeitura de São Paulo", "url": "https://prefeitura.sp.gov.br/web/se/w/noticias/64340"}, {"title": "Edifício Martinelli, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Edif%C3%ADcio_Martinelli"}],
+    "review": {"en": "At the opening it had only part of its floors; it is shown complete.", "pt": "Na abertura tinha só parte dos andares; ele aparece completo."}
+  },
+  {
+    "show": true,
+    "year": 1932.52,
+    "title": {"en": "The revolution of 1932", "pt": "A Revolução de 1932"},
+    "text": {"en": "São Paulo demands a constitution from Getúlio Vargas. On 23 May 1932 four young men are shot dead in Praça da República; their initials, MMDC, become the name of the movement. On 9 July the state rises in arms. After almost three months, alone against the rest of the country, it surrenders on 2 October.", "pt": "São Paulo exige de Getúlio Vargas uma constituição. Em 23 de maio de 1932 quatro jovens são mortos a tiros na Praça da República; suas iniciais, MMDC, dão nome ao movimento. Em 9 de julho o estado pega em armas. Depois de quase três meses, sozinho contra o resto do país, rende-se em 2 de outubro."},
+    "view": [-46.63931, -23.54071, 125, -62, 24],
+    "sources": [{"title": "23 May 1932, Assembleia Legislativa de São Paulo", "url": "https://www.al.sp.gov.br/noticia/?id=328041"}, {"title": "What the revolution of 1932 was, Assembleia Legislativa de São Paulo", "url": "https://www.al.sp.gov.br/noticia/?id=455585"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1933.07,
+    "title": {"en": "The Municipal Market", "pt": "O Mercado Municipal"},
+    "text": {"en": "On 25 January 1933 the new market opens by the Tamanduateí, under domes of glass and iron and with stained windows of farm life.", "pt": "Em 25 de janeiro de 1933 o novo mercado abre às margens do Tamanduateí, sob claraboias de vidro e ferro e com vitrais da vida no campo."},
+    "since": 1928,
+    "view": [-46.6292, -23.5419, 540, -35, 30],
+    "sources": [{"title": "Mercado Municipal de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Mercado_Municipal_de_S%C3%A3o_Paulo"}]
+  },
+  {
+    "show": true,
+    "year": 1938.3,
+    "title": {"en": "A second Tea Viaduct", "pt": "O segundo Viaduto do Chá"},
+    "text": {"en": "The metal bridge shakes under the traffic. On 18 April 1938 a concrete viaduct twice as wide opens beside it, and the old one is taken apart. Mayor Prestes Maia, in office from that year, plans a ring of avenues around the centre and has the rivers put into straight channels.", "pt": "A ponte metálica treme com o trânsito. Em 18 de abril de 1938 abre ao lado um viaduto de concreto com o dobro da largura, e o antigo é desmontado. O prefeito Prestes Maia, que assume nesse ano, planeja um anel de avenidas em torno do centro e manda pôr os rios em canais retos."},
+    "view": [-46.6376, -23.5466, 460, 20, 24],
+    "sources": [{"title": "Viaduto do Chá, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Viaduto_do_Ch%C3%A1"}, {"title": "In search of the lost Tietê, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/em-busca-do-tiete-perdido/"}],
+    "review": {"en": "Both bridges are drawn at the same place.", "pt": "As duas pontes aparecem no mesmo lugar."}
+  },
+  {
+    "show": true,
+    "year": 1940.32,
+    "title": {"en": "Pacaembu stadium", "pt": "O estádio do Pacaembu"},
+    "text": {"en": "On 27 April 1940 President Vargas opens the municipal stadium, set into a narrow valley. It holds 70,000 people and is the most modern in South America.", "pt": "Em 27 de abril de 1940 o presidente Vargas inaugura o estádio municipal, encaixado num vale estreito. Cabem 70 mil pessoas, e ele é o mais moderno da América do Sul."},
+    "since": 1937,
+    "view": [-46.6652, -23.5478, 620, -160, 34],
+    "sources": [{"title": "Estádio do Pacaembu, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Pacaembu"}],
+    "review": {"en": "The model is simplified.", "pt": "O modelo é simplificado."}
+  },
+  {
+    "show": true,
+    "year": 1947.49,
+    "title": {"en": "The Banespa tower", "pt": "A torre do Banespa"},
+    "text": {"en": "On 27 June 1947 the State Bank opens its white tower, 161 metres high and inspired by the Empire State Building. For more than a decade nothing in the city is taller.", "pt": "Em 27 de junho de 1947 o Banco do Estado inaugura sua torre branca, de 161 metros, inspirada no Empire State. Por mais de uma década nada na cidade é mais alto."},
+    "since": 1939.8,
+    "view": [-46.6342, -23.5456, 760, -40, 18],
+    "sources": [{"title": "Edifício Altino Arantes, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Edif%C3%ADcio_Altino_Arantes"}]
+  },
+  {
+    "show": true,
+    "year": 1948.3,
+    "title": {"en": "Rivers in straight lines", "pt": "Rios em linha reta"},
+    "text": {"en": "From the late 1930s to the 1950s the Tietê and the Pinheiros lose their bends. Machines dig straight canals, and the old meadows become building land. The city later builds expressways along the banks, and in the rainy season the water still comes back.", "pt": "Do fim dos anos 1930 aos anos 1950 o Tietê e o Pinheiros perdem suas curvas. Máquinas abrem canais retos, e as antigas várzeas viram terreno para construir. Mais tarde a cidade faz vias expressas nas margens, e na época das chuvas a água ainda volta."},
+    "since": 1939,
+    "view": [-46.66, -23.517, 3600, -10, 40],
+    "sources": [{"title": "In search of the lost Tietê, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/em-busca-do-tiete-perdido/"}, {"title": "Between walls of concrete, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/entre-paredes-de-concreto/"}],
+    "review": {"en": "The years of each stretch are approximate. The Pinheiros flowed in bends too, but the ones drawn are invented.", "pt": "Os anos de cada trecho são aproximados. O Pinheiros também tinha curvas, mas as desenhadas são inventadas."}
+  },
+  {
+    "show": true,
+    "year": 1954.07,
+    "title": {"en": "400 years, and a cathedral", "pt": "400 anos, e uma catedral"},
+    "text": {"en": "On 25 January 1954 the city turns 400 and opens its cathedral, still without the tops of its towers. The work began in 1913. The towers are finished in 1969.", "pt": "Em 25 de janeiro de 1954 a cidade faz 400 anos e inaugura sua catedral, ainda sem a ponta das torres. A obra começara em 1913. As torres só são inauguradas em 1969."},
+    "since": 1946,
+    "view": [-46.6341, -23.5508, 430, -150, 24],
+    "sources": [{"title": "Catedral Metropolitana de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Catedral_Metropolitana_de_S%C3%A3o_Paulo"}, {"title": "História da cidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cidade_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "The towers are shown complete.", "pt": "As torres aparecem completas."}
+  },
+  {
+    "show": true,
+    "year": 1954.64,
+    "title": {"en": "Ibirapuera Park", "pt": "O Parque Ibirapuera"},
+    "text": {"en": "On 21 August 1954, for the anniversary, a park opens on wet ground south of the city. Oscar Niemeyer and his team join white halls by a curving roof on columns. The dome of the Oca lies on the lawn like an upturned bowl.", "pt": "Em 21 de agosto de 1954, para o aniversário, abre um parque em terreno alagadiço ao sul da cidade. Oscar Niemeyer e sua equipe unem pavilhões brancos por uma marquise curva sobre colunas. A cúpula da Oca pousa no gramado como uma tigela virada."},
+    "since": 1951.5,
+    "view": [-46.656, -23.5868, 1000, -20, 34],
+    "sources": [{"title": "Parque Ibirapuera, Prefeitura de São Paulo", "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/parques/regiao_sul/14062"}, {"title": "Parque Ibirapuera, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Parque_Ibirapuera"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1966.4,
+    "title": {"en": "Itália and Copan", "pt": "Itália e Copan"},
+    "text": {"en": "Two giants mark the new centre. The Edifício Itália, 1965, is an oval tower with a restaurant at the top. The Copan, designed by Niemeyer in 1951 and opened in 1966, bends like a wave and has more than a thousand flats.", "pt": "Dois gigantes marcam o novo centro. O Edifício Itália, de 1965, é uma torre oval com restaurante no topo. O Copan, projetado por Niemeyer em 1951 e aberto em 1966, curva-se como uma onda e tem mais de mil apartamentos."},
+    "since": 1958,
+    "view": [-46.644, -23.5461, 640, 20, 20],
+    "sources": [{"title": "Copan, Assembleia Legislativa de São Paulo", "url": "https://www.al.sp.gov.br/noticia/?id=313140"}, {"title": "Edifício Copan, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Edif%C3%ADcio_Copan"}, {"title": "Edifício Itália, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Edif%C3%ADcio_It%C3%A1lia"}]
+  },
+  {
+    "show": true,
+    "year": 1968.86,
+    "title": {"en": "A museum on four legs", "pt": "Um museu sobre quatro pernas"},
+    "text": {"en": "In November 1968 the Museum of Art opens on Avenida Paulista. Lina Bo Bardi hangs it from two concrete beams, so that the ground below stays free: more than 70 metres without a column. The open space becomes the place where the city meets and protests.", "pt": "Em novembro de 1968 o Museu de Arte abre na Avenida Paulista. Lina Bo Bardi o pendura em duas vigas de concreto, para que o chão fique livre: mais de 70 metros sem coluna. O vão vira o lugar onde a cidade se encontra e protesta."},
+    "since": 1960,
+    "view": [-46.6558, -23.5616, 360, 15, 18],
+    "sources": [{"title": "About MASP, MASP", "url": "https://masp.org.br/sobre"}, {"title": "Avenida Paulista, National Geographic Brasil, 2024", "url": "https://www.nationalgeographicbrasil.com/historia/2024/01/no-dia-do-aniversario-de-sao-paulo-descubra-5-fatos-surpreendentes-sobre-a-avenida-paulista"}],
+    "review": {"en": "The beams were painted red only later; they are drawn so from the start.", "pt": "As vigas só foram pintadas de vermelho mais tarde; aqui aparecem assim desde o início."}
+  },
+  {
+    "show": true,
+    "year": 1971.07,
+    "title": {"en": "The Minhocão", "pt": "O Minhocão"},
+    "text": {"en": "On 25 January 1971 Mayor Paulo Maluf opens a raised road of about three kilometres, right past the windows of the flats. People call it the Minhocão, the big earthworm. Today it closes to cars at night and at weekends, and people walk on it.", "pt": "Em 25 de janeiro de 1971 o prefeito Paulo Maluf inaugura uma via elevada de cerca de três quilômetros, rente às janelas dos apartamentos. O povo a chama de Minhocão. Hoje ela fecha para os carros à noite e nos fins de semana, e as pessoas passeiam sobre ela."},
+    "since": 1969.8,
+    "view": [-46.65, -23.537, 560, -50, 30],
+    "sources": [{"title": "The Minhocão, Câmara Municipal de São Paulo", "url": "https://www.saopaulo.sp.leg.br/especiaiscmsp/especial-minhocao"}, {"title": "The Minhocão, Assembleia Legislativa de São Paulo", "url": "https://www.al.sp.gov.br/noticia/?id=508004"}],
+    "review": {"en": "It is drawn as a road at ground level.", "pt": "Aparece como uma via no nível do chão."}
+  },
+  {
+    "show": true,
+    "year": 1972.15,
+    "title": {"en": "Fire in the Andraus", "pt": "Incêndio no Andraus"},
+    "text": {"en": "On 24 February 1972 the Andraus building on Avenida São João burns, a tower of 32 floors. A helicopter picks people up from the landing place on the roof. 16 die and more than 300 are hurt.", "pt": "Em 24 de fevereiro de 1972 queima o edifício Andraus, na Avenida São João, uma torre de 32 andares. Um helicóptero resgata pessoas no heliponto da cobertura. Morrem 16 pessoas, e mais de 300 ficam feridas."},
+    "view": [-46.6417, -23.5415, 430, -30, 18],
+    "sources": [{"title": "The fires of Andraus and Joelma, Gazeta de S. Paulo, 2022", "url": "https://www.gazetasp.com.br/estado/incendios-no-andraus-e-no-joelma-levaram-predios-a-reforcar-seguranca/"}, {"title": "Incêndio no Edifício Joelma, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Edif%C3%ADcio_Joelma"}],
+    "review": {"en": "Place and form of the building are approximate.", "pt": "O lugar e a forma do prédio são aproximados."}
+  },
+  {
+    "show": true,
+    "year": 1974.09,
+    "title": {"en": "Fire in the Joelma", "pt": "Incêndio no Joelma"},
+    "text": {"en": "On 1 February 1974 an air conditioner short-circuits on the 12th floor of the Joelma building. There is no fire escape. People climb to the roof and wait for a helicopter, as at the Andraus. At least 181 die. The building rules of the city date from 1934 and ask for no emergency stairs; after the fires they are tightened.", "pt": "Em 1º de fevereiro de 1974 um ar-condicionado entra em curto no 12º andar do edifício Joelma. Não há escada de incêndio. Pessoas sobem à cobertura e esperam um helicóptero, como no Andraus. Morrem ao menos 181. O código de obras da cidade é de 1934 e não exige escadas de emergência; depois dos incêndios as regras ficam mais duras."},
+    "view": [-46.6386, -23.5487, 430, -20, 18],
+    "sources": [{"title": "Homage to the firefighters of Joelma, Câmara Municipal de São Paulo", "url": "https://www.saopaulo.sp.leg.br/blog/camara-de-sp-fara-homenagem-aos-bombeiros-que-trabalharam-no-joelma/"}, {"title": "Incêndio no Edifício Joelma, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Edif%C3%ADcio_Joelma"}, {"title": "The fires of Andraus and Joelma, Gazeta de S. Paulo, 2022", "url": "https://www.gazetasp.com.br/estado/incendios-no-andraus-e-no-joelma-levaram-predios-a-reforcar-seguranca/"}],
+    "review": {"en": "Counts run from 181 to 189 or more. The place of the building is approximate.", "pt": "As contas vão de 181 a 189 ou mais. O lugar do prédio é aproximado."}
+  },
+  {
+    "show": true,
+    "year": 1974.7,
+    "title": {"en": "The first metro in Brazil", "pt": "O primeiro metrô do Brasil"},
+    "text": {"en": "On 14 September 1974 trains start to run for passengers between Jabaquara and Vila Mariana, seven kilometres. In 1975 the line reaches Santana, north of the Tietê, passing deep under the old centre. The hub at Sé opens in 1978.", "pt": "Em 14 de setembro de 1974 os trens começam a levar passageiros entre Jabaquara e Vila Mariana, sete quilômetros. Em 1975 a linha chega a Santana, ao norte do Tietê, por baixo do centro velho. A estação central da Sé abre em 1978."},
+    "since": 1972,
+    "view": [-46.6258, -23.511, 900, -25, 32],
+    "sources": [{"title": "The first metro in Brazil turns 50, Diário do Transporte, 2024", "url": "https://diariodotransporte.com.br/2024/09/14/primeiro-metro-do-brasil-completa-50-anos-com-mais-de-30-bilhoes-de-passageiros-transportados/?noamp=mobile"}, {"title": "The metro, Câmara Municipal de São Paulo", "url": "https://www.saopaulo.sp.leg.br/apartes/?p=8513"}, {"title": "Metrô de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Metr%C3%B4_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "Only the raised northern stretch, finished in 1975, is drawn, with an approximate course.", "pt": "Só aparece o trecho elevado do norte, concluído em 1975, com traçado aproximado."}
+  },
+  {
+    "show": true,
+    "year": 1975.83,
+    "title": {"en": "The service for Vladimir Herzog", "pt": "O culto por Vladimir Herzog"},
+    "text": {"en": "On 25 October 1975 the journalist Vladimir Herzog reports to the army’s interrogation centre and is tortured to death; the regime says suicide. On 31 October thousands fill the cathedral for a service led by a cardinal, two rabbis and a pastor.", "pt": "Em 25 de outubro de 1975 o jornalista Vladimir Herzog apresenta-se ao DOI-Codi e morre sob tortura; o regime fala em suicídio. Em 31 de outubro milhares lotam a catedral para um culto com um cardeal, dois rabinos e um pastor."},
+    "view": [-46.634, -23.5507, 360, -150, 26],
+    "sources": [{"title": "The service for Vladimir Herzog, Memorial da Resistência (PDF)", "url": "https://memorialdaresistenciasp.org.br/wp-content/uploads/2021/02/Prancha-Culto-ecumenico-Vladimir-Herzog-2014.pdf"}, {"title": "Vladimir Herzog, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Vladimir_Herzog"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1984.29,
+    "title": {"en": "Elections now!", "pt": "Diretas Já!"},
+    "text": {"en": "Brazil has not elected a president for more than twenty years. After 300,000 people at the Sé on 25 January, a crowd put at 1.5 million fills the Anhangabaú on 16 April 1984. Nine days later Congress rejects the change, 22 votes short. The dictatorship ends in the following year.", "pt": "O Brasil não elege um presidente há mais de vinte anos. Depois de 300 mil pessoas na Sé em 25 de janeiro, uma multidão calculada em 1,5 milhão enche o Anhangabaú em 16 de abril de 1984. Nove dias depois o Congresso rejeita a mudança, por 22 votos. A ditadura termina no ano seguinte."},
+    "view": [-46.6368, -23.5455, 620, -25, 30],
+    "sources": [{"title": "40 years of the Anhangabaú rally, Agência Brasil, 2024", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2024-04/comicio-das-diretas-ja-no-anhangabau-em-sao-paulo-completa-40-anos"}, {"title": "Diretas Já, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Diretas_J%C3%A1"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1991.09,
+    "title": {"en": "The Sambadrome", "pt": "O Sambódromo"},
+    "text": {"en": "On 1 February 1991 the samba schools parade for the first time on their own avenue by the Tietê, 530 metres long and designed by Oscar Niemeyer. The stands are still temporary.", "pt": "Em 1º de fevereiro de 1991 as escolas de samba desfilam pela primeira vez em sua própria avenida junto ao Tietê, com 530 metros e projeto de Oscar Niemeyer. As arquibancadas ainda são provisórias."},
+    "view": [-46.6465, -23.5162, 420, -25, 30],
+    "sources": [{"title": "Sambódromo do Anhembi, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Samb%C3%B3dromo_do_Anhembi"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 1992.75,
+    "title": {"en": "The Carandiru massacre", "pt": "O massacre do Carandiru"},
+    "text": {"en": "On 2 October 1992 a fight between prisoners breaks out in block 9 of the Casa de Detenção. The military police storm it, and 111 prisoners are killed. The prison is closed ten years later, and a park takes its place.", "pt": "Em 2 de outubro de 1992 uma briga entre presos começa no pavilhão 9 da Casa de Detenção. A Polícia Militar invade, e 111 presos são mortos. O presídio é fechado dez anos depois, e um parque ocupa o lugar."},
+    "view": [-46.624, -23.508, 620, -30, 32],
+    "sources": [{"title": "The Carandiru massacre, CNN Brasil", "url": "https://www.cnnbrasil.com.br/nacional/massacre-do-carandiru-justica-extingue-penas-de-policiais-condenados/"}, {"title": "Massacre do Carandiru, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Massacre_do_Carandiru"}],
+    "review": {"en": "Place and form of the blocks are simplified. The families waiting outside are drawn as symbols.", "pt": "O lugar e a forma dos pavilhões são simplificados. As famílias à espera do lado de fora são símbolos."}
+  },
+  {
+    "show": true,
+    "year": 1997.49,
+    "title": {"en": "The first Pride parade", "pt": "A primeira Parada do Orgulho"},
+    "text": {"en": "On 28 June 1997 about 2,000 people walk down Avenida Paulista under the motto “We are many, we are in every profession”. Within ten years the parade grows to millions and enters the Guinness book as the largest in the world.", "pt": "Em 28 de junho de 1997 cerca de 2 mil pessoas percorrem a Avenida Paulista com o lema “Somos muitos, estamos em várias profissões”. Em menos de dez anos a parada chega aos milhões e entra no Guinness como a maior do mundo."},
+    "view": [-46.6555, -23.562, 420, 20, 24],
+    "sources": [{"title": "The parade began in 1997, Fundação Perseu Abramo, 2019", "url": "https://fpabramo.org.br/parada-do-orgulho-lgbt-de-sao-paulo-comecou-em-1997-e-esta-no-guiness/"}, {"title": "Parada do Orgulho LGBT de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Parada_do_Orgulho_LGBT_de_S%C3%A3o_Paulo"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 2007.0,
+    "title": {"en": "A city without billboards", "pt": "Uma cidade sem outdoors"},
+    "text": {"en": "On 1 January 2007 the Clean City law comes into force. Billboards are banned and shop signs must shrink. Within months the façades behind them come to light, some of them for the first time in decades.", "pt": "Em 1º de janeiro de 2007 entra em vigor a Lei Cidade Limpa. Os outdoors são proibidos, e os letreiros das lojas têm de encolher. Em poucos meses reaparecem as fachadas que eles cobriam, algumas depois de décadas."},
+    "view": [-46.6395, -23.5435, 700, -40, 24],
+    "sources": [{"title": "Lei Cidade Limpa, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Lei_Cidade_Limpa"}],
+    "review": {"en": "The signs themselves are not drawn; workers stand for their removal.", "pt": "Os anúncios não aparecem; trabalhadores representam sua retirada."}
+  },
+  {
+    "show": true,
+    "year": 2008.36,
+    "title": {"en": "The cable-stayed bridge", "pt": "A Ponte Estaiada"},
+    "text": {"en": "On 10 May 2008 a bridge opens over the Pinheiros with two curved roadways hung from a single mast, 138 metres high and shaped like an X. Around it stand the glass towers of the new business district.", "pt": "Em 10 de maio de 2008 abre sobre o Pinheiros uma ponte com duas pistas curvas presas a um único mastro em X, de 138 metros. Em volta estão as torres de vidro do novo centro de negócios."},
+    "since": 2005,
+    "view": [-46.6985, -23.6125, 760, 35, 18],
+    "sources": [{"title": "Ponte Octavio Frias opens, Prefeitura de São Paulo, 2008", "url": "https://prefeitura.sp.gov.br/web/comunicacao/w/noticias/125744"}, {"title": "Ponte Octávio Frias de Oliveira, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Ponte_Oct%C3%A1vio_Frias_de_Oliveira"}],
+    "review": {"en": "The model is simplified.", "pt": "O modelo é simplificado."}
+  },
+  {
+    "show": true,
+    "year": 2013.46,
+    "title": {"en": "June 2013", "pt": "Junho de 2013"},
+    "text": {"en": "On 2 June bus and metro fares go up from 3.00 to 3.20 reais. Small protests follow. After the police fire rubber bullets on the 13th, about 65,000 people march on the 17th, and millions soon do so across the country. On the 19th the rise is withdrawn.", "pt": "Em 2 de junho a tarifa de ônibus e metrô sobe de 3,00 para 3,20 reais. Vêm protestos pequenos. Depois que a polícia atira balas de borracha no dia 13, cerca de 65 mil pessoas marcham no dia 17, e logo milhões pelo país. No dia 19 o aumento é cancelado."},
+    "view": [-46.6555, -23.562, 520, 15, 26],
+    "sources": [{"title": "June 2013 day by day, IstoÉ, 2023", "url": "https://istoe.com.br/10-anos-de-junho-de-2013-a-cronologia-do-mes-que-mudou-o-brasil/"}, {"title": "Manifestações no Brasil em 2013, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Manifesta%C3%A7%C3%B5es_no_Brasil_em_2013"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 2015.8,
+    "title": {"en": "Paulista without cars", "pt": "A Paulista sem carros"},
+    "text": {"en": "From Sunday 18 October 2015 Avenida Paulista belongs to people on foot and on bicycles, from nine to five. Musicians, dancers and food stalls take over the asphalt. It has stayed that way on Sundays since.", "pt": "A partir do domingo 18 de outubro de 2015 a Avenida Paulista é de quem anda a pé e de bicicleta, das nove às dezessete horas. Músicos, dançarinos e barracas tomam o asfalto. Desde então é assim aos domingos."},
+    "view": [-46.6555, -23.562, 460, 30, 24],
+    "sources": [{"title": "Avenida Paulista opens to people, Prefeitura de São Paulo, 2015", "url": "https://prefeitura.sp.gov.br/w/noticia/avenida-paulista-sera-aberta-para-pedestres-e"}, {"title": "Avenida Paulista, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Avenida_Paulista"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 2018.33,
+    "title": {"en": "A tower falls", "pt": "Um prédio desaba"},
+    "text": {"en": "In the small hours of 1 May 2018 fire breaks out in an empty federal building at Largo do Paissandu where homeless families live. After about 90 minutes the tower of glass and steel comes down.", "pt": "Na madrugada de 1º de maio de 2018 um incêndio começa num prédio federal desocupado no Largo do Paissandu, onde vivem famílias sem teto. Depois de uns 90 minutos a torre de vidro e aço desaba."},
+    "since": 2018.3,
+    "view": [-46.6375, -23.5428, 400, -30, 22],
+    "sources": [{"title": "22-storey building collapses after fire, ArchDaily", "url": "https://www.archdaily.com/1114192/listed-22-story-building-collapses-after-fire-in-downtown-sao-paulo"}, {"title": "Edifício Wilton Paes de Almeida, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Edif%C3%ADcio_Wilton_Paes_de_Almeida"}],
+    "review": {"en": "Place approximate. The number of families living there is given as 90 to 146.", "pt": "Lugar aproximado. O número de famílias que moravam ali varia de 90 a 146."}
+  },
+  {
+    "show": true,
+    "year": 2022.68,
+    "title": {"en": "The Ipiranga museum reopens", "pt": "O Museu do Ipiranga reabre"},
+    "text": {"en": "The museum had been closed since 2013, when its structure was found unsafe. In September 2022, for the 200 years of independence, it opens again, with new halls dug under the garden in front.", "pt": "O museu estava fechado desde 2013, quando se constatou que a estrutura estava comprometida. Em setembro de 2022, para os 200 anos da Independência, ele reabre, com novos salões escavados sob o jardim da frente."},
+    "view": [-46.61, -23.5838, 520, 150, 26],
+    "sources": [{"title": "The museum reopens, Agência FAPESP, 2022", "url": "https://agencia.fapesp.br/39512/"}, {"title": "Museu do Ipiranga, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Museu_do_Ipiranga"}],
+    "review": {"en": "The people drawn are symbols, not a count.", "pt": "As pessoas desenhadas são símbolos, não uma contagem."}
+  },
+  {
+    "show": true,
+    "year": 2026,
+    "title": {"en": "São Paulo today", "pt": "São Paulo hoje"},
+    "text": {"en": "A mission of a few huts has become the largest city in Brazil, with more than eleven million people. The hill between the two streams is still there, under the towers; so is the Anhangabaú, in a pipe under its valley.", "pt": "Uma missão de poucas cabanas virou a maior cidade do Brasil, com mais de onze milhões de habitantes. A colina entre os dois rios continua ali, debaixo dos prédios; e o Anhangabaú também, num cano sob o vale."},
+    "view": [-46.6345, -23.549, 4200, -25, 30],
+    "sources": [{"title": "História da cidade de São Paulo, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cidade_de_S%C3%A3o_Paulo"}]
+  }
+]

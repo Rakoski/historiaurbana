@@ -1,0 +1,40 @@
+# Installed and built
+node_modules
+dist
+.vite
+*.tsbuildinfo
+__pycache__
+*.pyc
+.venv
+venv
+
+# Downloaded map data: npm run city:fetch
+data/raw
+
+# Copies of the sources, which belong to their authors: python3 scripts/fetch_sources.py
+docs/sources/*
+!docs/sources/list.tsv
+
+# Your own music, and a helper for screenshots that nothing needs
+local
+tests/shoot.mjs
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+.npmrc
+.claude/settings.local.json
+
+# Editors, system and logs
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+*.swp
+*.log

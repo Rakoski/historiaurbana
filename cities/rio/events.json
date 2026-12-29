@@ -1,0 +1,893 @@
+[
+  {
+    "show": true,
+    "year": 1530,
+    "title": {"en": "Guanabara before the city", "pt": "A Guanabara antes da cidade"},
+    "text": {"en": "Tupinambá villages ring a bay of mangrove, lagoons and Atlantic forest. No Portuguese town exists here yet: the city will only be founded in 1565.", "pt": "Aldeias tupinambás cercam uma baía de mangues, lagoas e Mata Atlântica. Ainda não há povoação portuguesa aqui: a cidade só será fundada em 1565."},
+    "view": [-43.179, -22.9268, 1500, -60, 30],
+    "sources": [{"title": "Short stay, long legacy, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/en/short-stay-long-legacy/"}],
+    "review": {"en": "Village sites are placed approximately.", "pt": "A posição das aldeias é aproximada."}
+  },
+  {
+    "show": true,
+    "year": 1531.5,
+    "title": {"en": "Martim Afonso de Sousa anchors in the bay", "pt": "Martim Afonso de Sousa ancora na baía"},
+    "text": {"en": "A Portuguese fleet enters Guanabara on 30 April 1531 and stays until 1 August, then sails on south. It leaves no town behind.", "pt": "Uma armada portuguesa entra na Guanabara em 30 de abril de 1531 e fica até 1º de agosto, quando segue para o sul. Não deixa povoação."},
+    "view": [-43.164, -22.924, 2600, -70, 26],
+    "sources": [{"title": "P. R. Pereira on the Diário da Navegação of Pero Lopes de Sousa, Revista IHGB (PDF)", "url": "https://rihgb.emnuvens.com.br/revista/article/download/223/160/506"}],
+    "since": 1531.33
+  },
+  {
+    "show": true,
+    "year": 1534.7,
+    "title": {"en": "A captaincy without settlers", "pt": "Uma capitania sem povoadores"},
+    "text": {"en": "The king divides Brazil into captaincies. In 1534 the bay falls to Martim Afonso de Sousa, as part of São Vicente. He puts his effort into sugar far to the south-west. Hardly any Portuguese settle here, and the French trade freely with the Tupinambá.", "pt": "O rei divide o Brasil em capitanias. Em 1534 a baía cabe a Martim Afonso de Sousa, como parte de São Vicente. Ele se dedica ao açúcar, bem mais a sudoeste. Quase nenhum português se instala aqui, e os franceses negociam livremente com os Tupinambá."},
+    "view": [-43.168, -22.925, 3300, -35, 28],
+    "sources": [{"title": "F. Vilaça dos Santos on the royal captaincy of Rio, Cadernos do Desenvolvimento Fluminense, UERJ (PDF)", "url": "https://www.e-publicacoes.uerj.br/cdf/article/download/19707/15982/71049"}]
+  },
+  {
+    "show": true,
+    "year": 1550.75,
+    "title": {"en": "Brazilwood for France", "pt": "Pau-brasil para a França"},
+    "text": {"en": "For decades French ships have come to the bay for brazilwood, which gives a red dye. The Tupinambá cut the logs and carry them to the shore in exchange for goods. In October 1550 the city of Rouen stages this trade before King Henri II, with some performers brought from Guanabara itself.", "pt": "Há décadas navios franceses vêm à baía em busca do pau-brasil, que dá uma tinta vermelha. Os Tupinambá cortam as toras e as levam até a praia em troca de mercadorias. Em outubro de 1550 a cidade de Rouen encena esse comércio diante do rei Henrique II, com alguns participantes trazidos da própria Guanabara."},
+    "view": [-43.1727, -22.9263, 400, -65, 24],
+    "sources": [{"title": "Short stay, long legacy, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/en/short-stay-long-legacy/"}],
+    "review": {"en": "The ships, the place and the people on the beach are an illustration.", "pt": "Os navios, o lugar e as pessoas na praia são uma ilustração."}
+  },
+  {
+    "show": true,
+    "year": 1553.42,
+    "title": {"en": "“All is grace”", "pt": "“Tudo é graça”"},
+    "text": {"en": "On 1 June 1553 Tomé de Sousa, the first governor-general, writes to the king after visiting the towns of the coast. All that can be said of this bay is grace, he says; let whoever wishes paint a river as he likes, and this one has it. The king should found “an honoured and good town” here, because it is the only river on the coast that the French still enter.", "pt": "Em 1º de junho de 1553 Tomé de Sousa, primeiro governador-geral, escreve ao rei depois de visitar as vilas da costa. “Tudo é graça o que dele se pode dizer”, afirma: pinte quem quiser um rio como deseje, que isso tem este de Janeiro. O rei deveria mandar fazer aqui “uma povoação honrada e boa”, porque é o único rio da costa em que os franceses ainda entram."},
+    "view": [-43.1575, -22.926, 1250, -35, 16],
+    "sources": [{"title": "The letter of 1 June 1553, quoted in História, UNESP, 27(1), 2008, p. 30 (PDF)", "url": "https://www.redalyc.org/pdf/2210/221014796004.pdf"}],
+    "review": {"en": "The ships are an illustration.", "pt": "Os navios são uma ilustração."}
+  },
+  {
+    "show": true,
+    "year": 1555.9,
+    "title": {"en": "France Antarctique", "pt": "França Antártica"},
+    "text": {"en": "Nicolas Durand de Villegagnon occupies an island at the mouth of the bay and builds Fort Coligny, the centre of a French colony allied with Tupinambá groups.", "pt": "Nicolas Durand de Villegagnon ocupa uma ilha na entrada da baía e constrói o Forte Coligny, centro de uma colônia francesa aliada a grupos tupinambás."},
+    "view": [-43.1583, -22.9126, 480, -70, 28],
+    "sources": [{"title": "Villegagnon: herói ou vilão?, História (UNESP)", "url": "https://www.scielo.br/j/his/a/BtKzSTDnZhC5YjmV89hP3PG/?lang=pt"}, {"title": "Short stay, long legacy, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/en/short-stay-long-legacy/"}],
+    "since": 1555.2
+  },
+  {
+    "show": true,
+    "year": 1560,
+    "title": {"en": "Mem de Sá destroys Fort Coligny", "pt": "Mem de Sá destrói o Forte Coligny"},
+    "sound": "swords",
+    "text": {"en": "In March 1560 the governor-general's fleet attacks. The Jesuit Nóbrega writes that after two days the Portuguese were almost out of powder when the defenders fled. The fort is razed; the French and their allies hold out on the mainland.", "pt": "Em março de 1560 a armada do governador-geral ataca. O jesuíta Nóbrega escreve que, após dois dias, os portugueses estavam quase sem pólvora quando os defensores fugiram. O forte é arrasado; os franceses e seus aliados resistem em terra firme."},
+    "view": [-43.1583, -22.9133, 1050, -60, 28],
+    "sources": [{"title": "Mem de Sá's manuscript of 1570, transcribed by E. Almeida, Diadorim (UFRJ), 2021", "url": "https://revistas.ufrj.br/index.php/diadorim/article/view/40849", "primary": true}, {"title": "Documentos relativos a Mem de Sá, Anais da Biblioteca Nacional (1906)", "url": "http://memoria.bn.br/docreader/DocReader.aspx?bib=402630&pagfis=22606", "primary": true}, {"title": "Villegagnon: herói ou vilão?, História (UNESP)", "url": "https://www.scielo.br/j/his/a/BtKzSTDnZhC5YjmV89hP3PG/?lang=pt"}],
+    "review": {"en": "The flames are an illustration: the sources read say the fort was taken and razed, not that it burned. They give 15, 16 or 17 March.", "pt": "As chamas são ilustrativas: as fontes lidas dizem que o forte foi tomado e arrasado, não que ardeu. Elas dão 15, 16 ou 17 de março."}
+  },
+  {
+    "show": true,
+    "year": 1565.5,
+    "title": {"en": "Estácio de Sá founds the city", "pt": "Estácio de Sá funda a cidade"},
+    "text": {"en": "On 1 March 1565 São Sebastião do Rio de Janeiro is founded as a military camp at the foot of Morro Cara de Cão, beside the Sugarloaf. The Jesuits Gonçalo de Oliveira and José de Anchieta come with the fleet; huts of straw, a rampart and a chapel go up.", "pt": "Em 1º de março de 1565, São Sebastião do Rio de Janeiro é fundada como acampamento militar ao pé do Morro Cara de Cão, junto ao Pão de Açúcar. Os jesuítas Gonçalo de Oliveira e José de Anchieta vêm com a armada; erguem-se casas de palha, um baluarte e uma capela."},
+    "view": [-43.1562, -22.9441, 430, -150, 30],
+    "sources": [{"title": "Estácio de Sá e a fundação do Rio de Janeiro, História (UNESP), 2008", "url": "https://www.scielo.br/j/his/a/kD4qBYhtSL5DzwXbM3m7VhQ/?lang=pt"}, {"title": "Igreja de Santo Inácio 1912–2012, history of the Jesuit churches (PDF)", "url": "https://www.santoinacio-rio.com.br/storage/igreja/Livro_Santo_Inacio_FINAL_baixa.pdf"}, {"title": "R. P. Brandão on the founding, Unicamp (PDF)", "url": "https://www.ifch.unicamp.br/ihb/Textos/RPBrandao.pdf"}],
+    "since": 1565.17
+  },
+  {
+    "show": true,
+    "year": 1567.05,
+    "title": {"en": "The battle of Uruçumirim", "pt": "A batalha de Uruçumirim"},
+    "sound": "swords",
+    "text": {"en": "On 20 January 1567 the Portuguese and their Indigenous allies storm the fortified Tamoio village near today’s Glória. Most of its defenders are killed and the village ends in flames. Estácio de Sá is wounded and dies weeks later.", "pt": "Em 20 de janeiro de 1567 os portugueses e seus aliados indígenas atacam a aldeia tamoia fortificada perto da atual Glória. A maioria dos defensores é morta e a aldeia termina incendiada. Estácio de Sá é ferido e morre semanas depois."},
+    "view": [-43.1763, -22.9237, 820, -70, 28],
+    "sources": [{"title": "Documentos relativos a Mem de Sá, Anais da Biblioteca Nacional (1906)", "url": "http://memoria.bn.br/docreader/DocReader.aspx?bib=402630&pagfis=22606", "primary": true}, {"title": "Batalha de Uruçumirim, Impressões Rebeldes (UFF)", "url": "https://www.historia.uff.br/impressoesrebeldes/revolta/rebeldia-tamoia-contra-portugueses-batalha-de-urucumirim/"}, {"title": "Uruçumirim, Rio Memórias", "url": "https://riomemorias.com.br/memoria/urucumirim/"}],
+    "review": {"en": "One primary source is known for that day: Mem de Sá's own service record of 1570, the victor's account.", "pt": "Conhece-se uma única fonte primária sobre esse dia: o instrumento de serviços do próprio Mem de Sá, de 1570, relato do vencedor."}
+  },
+  {
+    "show": true,
+    "year": 1567.95,
+    "title": {"en": "The city moves to Morro do Castelo", "pt": "A cidade muda para o Morro do Castelo"},
+    "text": {"en": "With the French gone, Mem de Sá moves the settlers from the 1565 camp by the Sugarloaf to a defensible hill, later called Morro do Castelo. His own account lists a walled city with a church, warehouses, a council house and a jail.", "pt": "Expulsos os franceses, Mem de Sá transfere os moradores do acampamento de 1565, junto ao Pão de Açúcar, para um morro defensável, depois chamado do Castelo. Seu próprio relato cita uma cidade cercada, com sé, armazéns, casa da câmara e cadeia."},
+    "view": [-43.1716, -22.9065, 620, -60, 30],
+    "sources": [{"title": "Mem de Sá's manuscript of 1570, transcribed by E. Almeida, Diadorim (UFRJ), 2021", "url": "https://revistas.ufrj.br/index.php/diadorim/article/view/40849", "primary": true}, {"title": "Estácio de Sá e a fundação do Rio de Janeiro, História (UNESP), 2008", "url": "https://www.scielo.br/j/his/a/kD4qBYhtSL5DzwXbM3m7VhQ/?lang=pt"}],
+    "review": {"en": "The day of the move is not known; the town was there by mid-August 1567.", "pt": "O dia da mudança não é conhecido; em meados de agosto de 1567 a cidade já estava lá."},
+    "since": 1567.55
+  },
+  {
+    "show": true,
+    "year": 1573.5,
+    "title": {"en": "The Jesuits open a school", "pt": "Os jesuítas abrem uma escola"},
+    "text": {"en": "Lisbon approved a college in Rio in 1568, with Manuel da Nóbrega as its first head. In 1573 classes begin on Morro do Castelo: reading, writing and sums, taught by Brother Custódio Pires, the first schoolmaster in the city.", "pt": "Lisboa aprovou um colégio no Rio em 1568, com Manuel da Nóbrega como primeiro reitor. Em 1573 começam as aulas no Morro do Castelo: ler, escrever e contar, com o irmão Custódio Pires, o primeiro mestre-escola da cidade."},
+    "since": 1572,
+    "view": [-43.1723, -22.9073, 300, -40, 30],
+    "sources": [{"title": "Igreja de Santo Inácio 1912–2012, history of the Jesuit churches (PDF)", "url": "https://www.santoinacio-rio.com.br/storage/igreja/Livro_Santo_Inacio_FINAL_baixa.pdf"}],
+    "review": {"en": "The shape and exact place of the building are inferred.", "pt": "A forma e o lugar exato do prédio são deduzidos."}
+  },
+  {
+    "show": true,
+    "year": 1584.7,
+    "title": {"en": "Forts at the mouth of the bay", "pt": "Fortes na entrada da baía"},
+    "text": {"en": "Governor Salvador Correia de Sá strengthens the battery of Nossa Senhora da Guia, the future Santa Cruz, and in 1584 begins a small fort on the Laje rock, in the middle of the entrance. Their guns can cross fire with São João.", "pt": "O governador Salvador Correia de Sá reforça a bateria de Nossa Senhora da Guia, futura Santa Cruz, e em 1584 inicia um pequeno forte na ilha da Laje, no meio da barra. Seus canhões podem cruzar fogo com São João."},
+    "since": 1578,
+    "view": [-43.1435, -22.9352, 1550, 125, 30],
+    "sources": [{"title": "J. R. S. Armada, O sistema defensivo do Rio de Janeiro, Brazilian Army (PDF)", "url": "https://ebrevistas.eb.mil.br/IA/article/download/12589/10063"}],
+    "review": {"en": "The dates of the works at Santa Cruz are disputed; 1578 is the one most often given.", "pt": "As datas das obras em Santa Cruz são controversas; 1578 é a mais citada."}
+  },
+  {
+    "show": true,
+    "year": 1588.98,
+    "title": {"en": "A stone church for the Jesuits", "pt": "Uma igreja de pedra para os jesuítas"},
+    "text": {"en": "Begun in 1585 and opened on Christmas Day 1588, the new church of stone and lime is 25 metres long. It stands until the hill itself is taken away in the 1920s.", "pt": "Iniciada em 1585 e inaugurada no Natal de 1588, a nova igreja de pedra e cal tem 25 metros de comprimento. Ela fica de pé até o próprio morro ser arrasado, nos anos 1920."},
+    "since": 1585,
+    "view": [-43.1717, -22.907, 280, -50, 28],
+    "sources": [{"title": "Igreja de Santo Inácio 1912–2012, history of the Jesuit churches (PDF)", "url": "https://www.santoinacio-rio.com.br/storage/igreja/Livro_Santo_Inacio_FINAL_baixa.pdf"}],
+    "review": {"en": "The model is larger than the 25 metres of the source, so that it can be seen.", "pt": "O modelo é maior que os 25 metros da fonte, para que possa ser visto."}
+  },
+  {
+    "show": true,
+    "year": 1590.7,
+    "title": {"en": "The Benedictines receive their hill", "pt": "Os beneditinos recebem seu morro"},
+    "text": {"en": "Monks from Bahia, first lodged at a chapel by the shore, are given the hill at the north end of the beach on 25 March 1590. They begin with a simple house of rammed earth.", "pt": "Monges vindos da Bahia, hospedados primeiro numa ermida junto à praia, recebem em 25 de março de 1590 o morro na ponta norte da praia. Começam com uma casa simples de taipa."},
+    "since": 1590.25,
+    "view": [-43.1779, -22.8971, 330, -40, 28],
+    "sources": [{"title": "Patrimônio do Mosteiro de São Bento, Fórum Patrimônio, UFMG (PDF)", "url": "https://periodicos.ufmg.br/index.php/forumpatrimo/article/download/42354/32333/145811"}, {"title": "The Benedictines in Rio, Revista Brasileira de Geografia, IBGE (PDF)", "url": "https://rbg.ibge.gov.br/index.php/rbg/article/view/1390/1076"}]
+  },
+  {
+    "show": true,
+    "year": 1599.11,
+    "title": {"en": "Dutch ships at the entrance", "pt": "Navios holandeses na barra"},
+    "text": {"en": "In February 1599 Olivier van Noort, on the first Dutch voyage around the world, reaches Rio. After a short fight with the Portuguese garrison and the loss of a few men, he sails on.", "pt": "Em fevereiro de 1599 Olivier van Noort, na primeira volta ao mundo holandesa, chega ao Rio. Após uma breve luta com a guarnição portuguesa e a perda de alguns homens, segue viagem."},
+    "view": [-43.1476, -22.9462, 560, 165, 22],
+    "sources": [{"title": "Expedition of Olivier van Noort, Atlas of Mutual Heritage (Netherlands)", "url": "https://atlasofmutualheritage.nl/en/id/10948"}, {"title": "Engraving of 1602, Royal Museums Greenwich", "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-137314", "primary": true}],
+    "review": {"en": "Which forts fired is not stated in the sources read.", "pt": "As fontes lidas não dizem quais fortes atiraram."}
+  },
+  {
+    "show": true,
+    "year": 1608.9,
+    "title": {"en": "Rio heads the south", "pt": "O Rio à frente do sul"},
+    "text": {"en": "On 2 March 1608 the Crown splits Brazil in two. Francisco de Sousa governs Espírito Santo, Rio and São Vicente, with orders to look for mines, while Salvador keeps the north. The division ends soon after his death in 1611. Rio also headed a southern government in 1572–77 and 1658–62.", "pt": "Em 2 de março de 1608 a Coroa divide o Brasil em dois. Francisco de Sousa governa o Espírito Santo, o Rio e São Vicente, com ordem de procurar minas, e Salvador fica com o norte. A divisão acaba pouco depois da sua morte, em 1611. O Rio também foi sede de um governo do sul em 1572–77 e 1658–62."},
+    "since": 1608.05,
+    "region": "colony",
+    "view": [-41.8, -19.2, 2050, 0, 55],
+    "sources": [{"title": "F. Vilaça dos Santos on the Repartição do Sul, Cadernos do Desenvolvimento Fluminense, UERJ, 2015 (PDF)", "url": "https://www.e-publicacoes.uerj.br/cdf/article/download/19707/15982/71049"}],
+    "review": {"en": "Francisco de Sousa spent much of his time in São Paulo, where he died.", "pt": "Francisco de Sousa passou boa parte do tempo em São Paulo, onde morreu."}
+  },
+  {
+    "show": true,
+    "year": 1618,
+    "title": {"en": "São João closes the bay", "pt": "São João fecha a baía"},
+    "text": {"en": "Santa Cruz on the east and São João on the west, completed in 1618, can cross their fire over the narrow entrance.", "pt": "Santa Cruz, a leste, e São João, a oeste, concluída em 1618, podem cruzar fogo sobre a entrada estreita."},
+    "view": [-43.1545, -22.9414, 480, 50, 28],
+    "sources": [{"title": "J. R. S. Armada, O Forte de Copacabana e o sistema defensivo, Brazilian Army (PDF)", "url": "https://ebrevistas.eb.mil.br/IA/article/download/12589/10063"}, {"title": "Fortaleza de Santa Cruz da Barra, Wikipedia", "url": "https://en.wikipedia.org/wiki/Fortaleza_de_Santa_Cruz_da_Barra"}],
+    "review": {"en": "Sources disagree on when Santa Cruz began: 1555, 1567 or 1578.", "pt": "As fontes divergem sobre o início de Santa Cruz: 1555, 1567 ou 1578."},
+    "since": 1612
+  },
+  {
+    "show": true,
+    "year": 1634.5,
+    "title": {"en": "Building São Bento", "pt": "A construção de São Bento"},
+    "text": {"en": "In 1633 the Benedictines start their monastery in stone, beginning with the church, under Friar Leandro de São Bento. The order relied on the labour of enslaved people, on its farms and on its buildings.", "pt": "Em 1633 os beneditinos iniciam o mosteiro em alvenaria, começando pela igreja, sob Frei Leandro de São Bento. A ordem dependia do trabalho de pessoas escravizadas, nas fazendas e nas obras."},
+    "since": 1633,
+    "view": [-43.1779, -22.897, 330, -40, 26],
+    "sources": [{"title": "Patrimônio do Mosteiro de São Bento, Fórum Patrimônio, UFMG (PDF)", "url": "https://periodicos.ufmg.br/index.php/forumpatrimo/article/download/42354/32333/145811"}, {"title": "P. H. S. Pacheco, dissertation on slavery at São Bento, UERJ, 2010 (PDF)", "url": "https://www.bdtd.uerj.br:8443/bitstream/1/13063/2/Disserta%c3%a7%c3%a3o%20-%20Paulo%20Henrique%20Silva%20Pacheco%20-%202010%20-%20Completa.pdf"}]
+  },
+  {
+    "show": true,
+    "year": 1648.45,
+    "title": {"en": "A fleet leaves for Angola", "pt": "Uma armada parte para Angola"},
+    "text": {"en": "On 12 May 1648 Salvador Correia de Sá sails from Rio with fifteen ships, ten of them raised here, to take Luanda from the Dutch. Behind the expedition is the trade in enslaved Africans.", "pt": "Em 12 de maio de 1648 Salvador Correia de Sá parte do Rio com quinze navios, dez deles armados aqui, para tomar Luanda dos holandeses. Por trás da expedição está o tráfico de africanos escravizados."},
+    "since": 1648.25,
+    "view": [-43.1515, -22.9125, 1500, 150, 20],
+    "sources": [{"title": "Article on the retaking of Angola, África, USP (PDF)", "url": "https://revistas.usp.br/africa/article/download/96110/95333/165786"}]
+  },
+  {
+    "show": true,
+    "year": 1660.85,
+    "title": {"en": "The Cachaça Revolt", "pt": "A Revolta da Cachaça"},
+    "text": {"en": "On 8 November 1660 planters and townspeople rise against a new tax on every household and depose the governor. They hold the city until April 1661, when Salvador Correia de Sá returns with troops. The leader, Jerônimo Barbalho, is beheaded.", "pt": "Em 8 de novembro de 1660 senhores de engenho e moradores se levantam contra uma nova taxa cobrada de todos e depõem o governador. Controlam a cidade até abril de 1661, quando Salvador Correia de Sá volta com tropas. O líder, Jerônimo Barbalho, é decapitado."},
+    "view": [-43.1737, -22.9032, 380, -60, 32],
+    "sources": [{"title": "Lesson plan with documents of 1661, Impressões Rebeldes, UFF (PDF)", "url": "https://www.historia.uff.br/impressoesrebeldes/2022/wp-content/uploads/2022/06/Plano-de-aula-completo-baixar.pdf"}, {"title": "Revolta da Cachaça, Diário do Rio", "url": "https://diariodorio.com/variedades/2026/10/21/imposto-sobre-a-cachaca-provocou-revolta-no-rio-em-1660-derrubou-governo-e-terminou-com-lider-decapitado.html"}]
+  },
+  {
+    "show": true,
+    "year": 1663.95,
+    "title": {"en": "The giant galleon", "pt": "O galeão gigante"},
+    "text": {"en": "On Ilha do Governador, Salvador Correia de Sá has one of the largest ships of its time built: the Padre Eterno, 53 metres long and of 2,000 tons, with a mast from a single trunk nearly three metres around. Begun in 1659 and launched in 1663, it sails to Lisbon. The beach keeps the name Ponta do Galeão, and later the airport does too.", "pt": "Na Ilha do Governador, Salvador Correia de Sá manda construir um dos maiores navios do seu tempo: o Padre Eterno, de 53 metros e 2 mil toneladas, com um mastro de um só tronco de quase três metros de circunferência. Iniciado em 1659 e lançado em 1663, ele segue para Lisboa. A praia guarda o nome de Ponta do Galeão, e mais tarde também o aeroporto."},
+    "view": [-43.2299, -22.8236, 250, -20, 20],
+    "sources": [{"title": "Por mares sempre navegados, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/por-mares-sempre-navegados/"}, {"title": "Portuguese galleon Padre Eterno, Wikipedia", "url": "https://en.wikipedia.org/wiki/Portuguese_galleon_Padre_Eterno"}],
+    "review": {"en": "The place of the yard is approximate, and the ship is drawn larger than life.", "pt": "O lugar do estaleiro é aproximado, e o navio está maior que o real."},
+    "since": 1661
+  },
+  {
+    "show": true,
+    "year": 1676.88,
+    "title": {"en": "Rio becomes a diocese", "pt": "O Rio torna-se diocese"},
+    "text": {"en": "On 16 November 1676 Pope Innocent XI creates the bishopric of São Sebastião do Rio de Janeiro. The town, a place of sugar and of the Atlantic trade, now has its own bishop.", "pt": "Em 16 de novembro de 1676 o papa Inocêncio XI cria o bispado de São Sebastião do Rio de Janeiro. A cidade, do açúcar e do comércio atlântico, passa a ter bispo próprio."},
+    "view": [-43.172, -22.9066, 330, -60, 32],
+    "sources": [{"title": "Thesis citing the bull Romani Pontificis, PUC-Rio (PDF)", "url": "https://www.maxwell.vrac.puc-rio.br/69730/69730.PDF"}],
+    "review": {"en": "The procession is an illustration.", "pt": "A procissão é ilustrativa."}
+  },
+  {
+    "show": true,
+    "year": 1695.6,
+    "title": {"en": "Gold found in Minas Gerais", "pt": "Ouro em Minas Gerais"},
+    "text": {"en": "Around 1695 the governor of Rio receives solid reports of rich gold on the Rio das Velhas. The way there is long: by sea to Paraty, over the mountains to Taubaté and then north. One journey took 43 days of travel.", "pt": "Por volta de 1695 o governador do Rio recebe notícias seguras de muito ouro no Rio das Velhas. O caminho é longo: por mar até Paraty, serra acima até Taubaté e depois para o norte. Uma viagem levou 43 dias de marcha."},
+    "since": 1692,
+    "region": "southeast",
+    "view": [-44.3, -21.95, 510, -8, 50],
+    "sources": [{"title": "A. J. R. Russell-Wood, O ciclo do ouro, c. 1690–1750 (PDF)", "url": "https://docs.ufpr.br/~lgeraldo/textosbrasila/russelwood.pdf"}, {"title": "Controls on the roads to the gold mines, UFMG, 2016 (PDF)", "url": "https://repositorio.ufmg.br/bitstream/1843/76491/2/Controles%20setecentistas%20nos%20caminhos%20para%20as%20minas%20de%20ouro%20de%20Minas%20Gerais.pdf"}],
+    "review": {"en": "The map is a symbol: the route is approximate, and the people, animals and ships are illustrations.", "pt": "O mapa é simbólico: o traçado é aproximado, e pessoas, animais e navios são ilustrativos."}
+  },
+  {
+    "show": true,
+    "year": 1697,
+    "title": {"en": "A new fortress on Villegagnon", "pt": "Nova fortaleza em Villegagnon"},
+    "text": {"en": "Governor Sebastião de Castro Caldas builds a fortress between 1695 and 1697 on the island where Fort Coligny once stood, to defend the port.", "pt": "O governador Sebastião de Castro Caldas ergue, entre 1695 e 1697, uma fortaleza na ilha onde ficava o Forte Coligny, para defender o porto."},
+    "since": 1695,
+    "view": [-43.1588, -22.9131, 560, -60, 28],
+    "sources": [{"title": "J. R. S. Armada, O sistema defensivo do Rio de Janeiro, Brazilian Army (PDF)", "url": "https://ebrevistas.eb.mil.br/IA/article/download/12589/10063"}]
+  },
+  {
+    "show": true,
+    "year": 1699.21,
+    "title": {"en": "A mint for the gold", "pt": "Uma casa para cunhar o ouro"},
+    "text": {"en": "The mint moves from Bahia to Rio and starts work on 17 March 1699. After a spell in Pernambuco it returns, and from 1703 it turns the gold of Minas into coins. Over the century it strikes about three quarters of the national gold coins made in Brazil.", "pt": "A Casa da Moeda muda-se da Bahia para o Rio e começa a trabalhar em 17 de março de 1699. Depois de um período em Pernambuco ela volta e, a partir de 1703, transforma o ouro de Minas em moedas. Ao longo do século cunha cerca de três quartos das moedas nacionais de ouro feitas no Brasil."},
+    "since": 1698.9,
+    "view": [-43.1766, -22.9003, 330, -60, 30],
+    "sources": [{"title": "On the mints of colonial Brazil, Revista de História, USP (PDF)", "url": "https://revistas.usp.br/revhistoria/article/download/107505/105910/190698"}, {"title": "National gold coins in Brazil, 1703–1807, América Latina en la Historia Económica", "url": "https://scielo.org.mx/j/alhe/a/qxH47jsFF65chSHp5LbJc4j/?lang=en"}],
+    "review": {"en": "Where the building stood, near the hill of São Bento, and its shape are approximate.", "pt": "O lugar do prédio, perto do morro de São Bento, e sua forma são aproximados."}
+  },
+  {
+    "show": true,
+    "year": 1702.9,
+    "title": {"en": "The New Road to the mines", "pt": "O Caminho Novo para as minas"},
+    "text": {"en": "By a contract of 22 October 1698 Garcia Rodrigues Pais opens a direct road from Rio to the mines. The journey falls to 10 or 12 days, and Rio becomes the port of the gold. An easier way over the coastal mountains is finished only in 1725.", "pt": "Por contrato de 22 de outubro de 1698, Garcia Rodrigues Pais abre um caminho direto do Rio às minas. A viagem cai para 10 ou 12 dias, e o Rio torna-se o porto do ouro. Uma travessia mais fácil da serra do Mar só fica pronta em 1725."},
+    "since": 1698.8,
+    "region": "southeast",
+    "view": [-43.8, -22.05, 450, -6, 50],
+    "sources": [{"title": "Controls on the roads to the gold mines, UFMG, 2016 (PDF)", "url": "https://repositorio.ufmg.br/bitstream/1843/76491/2/Controles%20setecentistas%20nos%20caminhos%20para%20as%20minas%20de%20ouro%20de%20Minas%20Gerais.pdf"}],
+    "review": {"en": "The map is a symbol: the route is approximate, and the people, animals and ships are illustrations.", "pt": "O mapa é simbólico: o traçado é aproximado, e pessoas, animais e navios são ilustrativos."}
+  },
+  {
+    "show": true,
+    "year": 1711,
+    "title": {"en": "Duguay-Trouin takes Rio", "pt": "Duguay-Trouin toma o Rio"},
+    "music": "turcs",
+    "sound": "muskets",
+    "text": {"en": "A French squadron forces the entrance on 12 September 1711 and bombards the town, which is abandoned on the night of the 21st. The Portuguese themselves blow up stranded warships and burn frigates and waterfront warehouses. The French leave in November, after a ransom.", "pt": "Uma esquadra francesa força a barra em 12 de setembro de 1711 e bombardeia a cidade, abandonada na noite do dia 21. Os próprios portugueses explodem navios encalhados e queimam fragatas e armazéns à beira-mar. Os franceses partem em novembro, após um resgate."},
+    "view": [-43.1705, -22.9005, 3000, -105, 30],
+    "sources": [{"title": "Duguay-Trouin's Relation, Gallica (BnF)", "url": "https://gallica.bnf.fr/ark:/12148/btv1b7300042z.image", "primary": true}, {"title": "Prise de Rio de Janeiro, Infobretagne", "url": "http://www.infobretagne.com/rio-de-janeiro-ville-prise.htm"}, {"title": "Corsaires du Roi, France-Brésil (BnF)", "url": "https://heritage.bnf.fr/france-bresil/corsaires-roi-poussieres-dempire-et-ruee-vers-lor"}],
+    "review": {"en": "Where the fires stood is approximate.", "pt": "O lugar dos incêndios é aproximado."}
+  },
+  {
+    "show": true,
+    "year": 1723.5,
+    "title": {"en": "Water reaches the town", "pt": "A água chega à cidade"},
+    "text": {"en": "After a century of plans, water from the Carioca river runs in 1723 from a fountain below the Franciscan convent. Until then it was carried to town on the backs of enslaved people. The fountain has sixteen bronze spouts.", "pt": "Depois de um século de planos, a água do rio Carioca jorra em 1723 num chafariz ao pé do convento franciscano. Até então era trazida à cidade às costas de escravizados. O chafariz tem dezesseis bicas de bronze."},
+    "since": 1719,
+    "view": [-43.178, -22.9069, 260, -50, 28],
+    "sources": [{"title": "Article on the Carioca fountains, Ágora, UFES (PDF)", "url": "https://periodicos.ufes.br/agora/article/download/45123/32045/165519"}, {"title": "From Carioca to Guandu, Museu Histórico Nacional", "url": "https://artsandculture.google.com/story/VwVxFvtDP-qbKw"}, {"title": "J. Poettering, Between Roman Models and African Realities, LMU Munich (PDF)", "url": "https://epub.ub.uni-muenchen.de/39108/1/Poettering%202017%20Between%20Roman%20Models%20and%20African%20Realities.pdf"}],
+    "review": {"en": "Sources differ on whether the first aqueduct was of wood or had stone arches; it is not drawn.", "pt": "As fontes divergem se o primeiro aqueduto era de madeira ou tinha arcos de pedra; ele não aparece."}
+  },
+  {
+    "show": true,
+    "year": 1730.5,
+    "title": {"en": "Gold for Lisbon", "pt": "Ouro para Lisboa"},
+    "text": {"en": "Mule trains bring the gold down to Rio, and fleets carry it to Portugal. Between 1720 and 1807, 557 tons of it reach Lisbon. Enslaved Africans dig most of it. Much of the money passes on to England, which sells its goods to Portugal.", "pt": "Tropas de mulas trazem o ouro até o Rio, e frotas o levam a Portugal. Entre 1720 e 1807 chegam a Lisboa 557 toneladas. Quem mais o extrai são africanos escravizados. Boa parte do dinheiro segue para a Inglaterra, que vende seus produtos a Portugal."},
+    "since": 1729.6,
+    "region": "colony",
+    "view": [-41.2, -20.9, 1200, 8, 48],
+    "sources": [{"title": "National gold coins in Brazil, 1703–1807, América Latina en la Historia Económica", "url": "https://scielo.org.mx/j/alhe/a/qxH47jsFF65chSHp5LbJc4j/?lang=en"}, {"title": "A. J. R. Russell-Wood, O ciclo do ouro, c. 1690–1750 (PDF)", "url": "https://docs.ufpr.br/~lgeraldo/textosbrasila/russelwood.pdf"}],
+    "review": {"en": "The map is a symbol: the route is approximate, and the people, animals and ships are illustrations.", "pt": "O mapa é simbólico: o traçado é aproximado, e pessoas, animais e navios são ilustrativos."}
+  },
+  {
+    "show": true,
+    "year": 1743.5,
+    "title": {"en": "A house for the governors", "pt": "Uma casa para os governadores"},
+    "text": {"en": "Asked for by Gomes Freire de Andrade in 1733 and begun five years later, the governors’ house by José Fernandes Pinto Alpoim is ready in 1743. It will be the palace of viceroys, a king and two emperors: the Paço.", "pt": "Pedida por Gomes Freire de Andrade em 1733 e iniciada cinco anos depois, a Casa dos Governadores, de José Fernandes Pinto Alpoim, fica pronta em 1743. Será o palácio de vice-reis, de um rei e de dois imperadores: o Paço."},
+    "since": 1738,
+    "view": [-43.1741, -22.9036, 330, -60, 30],
+    "sources": [{"title": "História do Paço Imperial, Diário do Rio", "url": "https://diariodorio.com/historia-do-paco-imperial-2/"}, {"title": "Paço Imperial, Iphan", "url": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial"}]
+  },
+  {
+    "show": true,
+    "year": 1750,
+    "title": {"en": "The Carioca Aqueduct", "pt": "O Aqueduto da Carioca"},
+    "text": {"en": "The arches still standing in Lapa replace a failing first aqueduct and bring water from the Santa Teresa hills to the town.", "pt": "Os arcos que ainda estão de pé na Lapa substituem um primeiro aqueduto em ruína e trazem água dos morros de Santa Teresa para a cidade."},
+    "view": [-43.1797, -22.9125, 480, -60, 22],
+    "sources": [{"title": "Carioca Aqueduct, Wikipedia", "url": "https://en.wikipedia.org/wiki/Carioca_Aqueduct"}],
+    "since": 1744
+  },
+  {
+    "show": true,
+    "year": 1763.3,
+    "title": {"en": "The capital leaves Salvador", "pt": "A capital deixa Salvador"},
+    "music": "corte",
+    "text": {"en": "In 1763 Salvador, the seat of government since 1549, gives way to Rio. The Seven Years’ War has just reached Portugal: in 1762 Spain invaded it and took Colônia do Sacramento, in the far south. The Crown wants its viceroy nearer to that border, and to the port that ships the gold of Minas, whose weight had grown for decades.", "pt": "Em 1763 Salvador, sede do governo desde 1549, cede o lugar ao Rio. A Guerra dos Sete Anos acaba de atingir Portugal: em 1762 a Espanha o invadiu e tomou a Colônia do Sacramento, no extremo sul. A Coroa quer o vice-rei mais perto dessa fronteira e do porto que embarca o ouro de Minas, cujo peso crescia havia décadas."},
+    "since": 1763.0,
+    "region": "colony",
+    "view": [-41.0, -18.9, 2050, 0, 55],
+    "sources": [{"title": "M. F. Bicalho, O sonho de uma capital americana, História, UNESP, 2011 (PDF)", "url": "https://www.redalyc.org/pdf/2210/221019134003.pdf"}, {"title": "I. G. Gonçalves, O vice-reinado do Conde da Cunha, dissertation, UFF, 2010 (PDF)", "url": "https://www.historia.uff.br/stricto/td/1375.pdf"}],
+    "review": {"en": "The moving star is a symbol.", "pt": "A estrela em movimento é um símbolo."}
+  },
+  {
+    "show": true,
+    "year": 1763.5,
+    "title": {"en": "The first viceroy in Rio", "pt": "O primeiro vice-rei no Rio"},
+    "music": "corte",
+    "text": {"en": "The Count of Cunha is the first viceroy to govern from Rio. He moves into the governors’ house on the waterfront, writes home about the poor state of the defences, and the city begins to grow into its new part.", "pt": "O conde da Cunha é o primeiro vice-rei a governar do Rio. Instala-se na casa dos governadores, à beira-mar, escreve ao reino sobre o mau estado das defesas, e a cidade começa a crescer no novo papel."},
+    "view": [-43.1736, -22.9033, 380, -70, 30],
+    "sources": [{"title": "M. F. Bicalho, O sonho de uma capital americana, História, UNESP, 2011 (PDF)", "url": "https://www.redalyc.org/pdf/2210/221019134003.pdf"}, {"title": "I. G. Gonçalves, O vice-reinado do Conde da Cunha, dissertation, UFF, 2010 (PDF)", "url": "https://www.historia.uff.br/stricto/td/1375.pdf"}]
+  },
+  {
+    "show": true,
+    "year": 1774.28,
+    "title": {"en": "The slave market moves to Valongo", "pt": "O mercado de escravizados vai para o Valongo"},
+    "text": {"en": "Africans were sold in Rua Direita, in the heart of the city. On 12 April 1774 the viceroy, the Marquis of Lavradio, orders the trade moved for good to Valongo, out of sight of the wealthy. From then on those who survive the crossing are taken by boat to its warehouses and sold there. The stone wharf comes only in 1811.", "pt": "Africanos eram vendidos na Rua Direita, no coração da cidade. Em 12 de abril de 1774 o vice-rei, marquês do Lavradio, manda transferir de vez o comércio para o Valongo, longe dos olhos dos ricos. Desde então os que sobrevivem à travessia são levados de barco aos seus armazéns e vendidos ali. O cais de pedra só vem em 1811."},
+    "view": [-43.187, -22.8967, 460, -165, 27],
+    "sources": [{"title": "C. Honorato on the slave market of Valongo, dissertation, UFF, 2008, pp. 73–74 (PDF)", "url": "https://www.historia.uff.br/stricto/teses/Dissert-2008_HONORATO_Claudio_de_Paula-S.pdf"}, {"title": "Article on Valongo, Revista da UnB (PDF)", "url": "https://periodicos.unb.br/index.php/redunb/article/download/53882/41541/198628"}]
+  },
+  {
+    "show": true,
+    "year": 1783.5,
+    "title": {"en": "The Passeio Público", "pt": "O Passeio Público"},
+    "text": {"en": "Viceroy Luís de Vasconcelos has the small Morro das Mangueiras cut down to fill the unhealthy Boqueirão lagoon. On the new ground Mestre Valentim lays out the first public garden in Brazil, built from 1779 to 1783.", "pt": "O vice-rei Luís de Vasconcelos manda desmontar o pequeno Morro das Mangueiras para aterrar a insalubre lagoa do Boqueirão. No terreno novo, Mestre Valentim traça o primeiro jardim público do Brasil, construído de 1779 a 1783."},
+    "since": 1779,
+    "view": [-43.1778, -22.9134, 560, -30, 32],
+    "sources": [{"title": "J. Trindade, article on the Passeio Público, Paisagem e Ambiente, USP (PDF)", "url": "https://revistas.usp.br/paam/article/download/86575/89443/122148"}, {"title": "Article on the Passeio Público, Ciclos, UDESC (PDF)", "url": "https://periodicos.udesc.br/index.php/ciclos/article/download/4977/3928/16246"}]
+  },
+  {
+    "show": true,
+    "year": 1789.36,
+    "title": {"en": "The Inconfidência Mineira", "pt": "A Inconfidência Mineira"},
+    "text": {"en": "In Vila Rica officers, priests and poets plan to break Minas away from Portugal and make it a republic. They mean to rise when the Crown collects the overdue gold tax, the derrama. The governor never calls it, and Joaquim Silvério dos Reis, one of those in the plot, betrays them. In May 1789 the ensign Joaquim José da Silva Xavier, known as Tiradentes, is arrested in Rio.", "pt": "Em Vila Rica, militares, padres e poetas planejam separar Minas de Portugal e fazer dela uma república. Pretendem se levantar quando a Coroa cobrar o imposto atrasado do ouro, a derrama. O governador não a decreta, e Joaquim Silvério dos Reis, um dos envolvidos, os delata. Em maio de 1789 o alferes Joaquim José da Silva Xavier, o Tiradentes, é preso no Rio."},
+    "view": [-43.45, -21.05, 300, 0, 50],
+    "sources": [{"title": "A. Resende on the uses of the Conjuração Mineira, dissertation, UNESP, 2014, pp. 17, 63 (PDF)", "url": "https://repositorio.unesp.br/bitstreams/16d56019-2dfa-44e8-aba9-bbe044f7c217/download"}, {"title": "Inconfidência Mineira, Wikipedia", "url": "https://en.wikipedia.org/wiki/Inconfid%C3%AAncia_Mineira"}],
+    "region": "southeast"
+  },
+  {
+    "show": true,
+    "year": 1792.3,
+    "title": {"en": "The execution of Tiradentes", "pt": "A execução de Tiradentes"},
+    "text": {"en": "Of the condemned, only Tiradentes is not spared; the others are banished to Africa. On 21 April 1792 he is led from the jail along Rua da Cadeia to the Campo da Lampadosa, between two regiments and in a procession like a funeral, with people at every window. A friar writes that he climbed the gallows quickly and three times asked the hangman not to delay. His body is quartered and put on show.", "pt": "Dos condenados, só Tiradentes não é poupado; os outros são degredados para a África. Em 21 de abril de 1792 ele é levado da cadeia pela Rua da Cadeia até o Campo da Lampadosa, entre dois regimentos e num cortejo como o de um enterro, com gente em todas as janelas. Um frade escreve que ele subiu depressa à forca e pediu três vezes ao carrasco que não demorasse. Seu corpo é esquartejado e exposto."},
+    "view": [-43.1806, -22.9063, 560, -75, 34],
+    "sources": [{"title": "B. Gerude on the literary society of Rio, dissertation, UNIRIO pp. 76–79 (PDF)", "url": "https://www.unirio.br/cchs/ppgh/producao-academica/dissertacoes-de-mestrado-e-egressos-pasta/arquivos/DISSERTACAO_BERNARDO_GERUDE_PPGH_UNIRIO.pdf"}, {"title": "Tiradentes, for a Brazilian republic, Executed Today", "url": "https://www.executedtoday.com/2008/04/21/1792-tiradentes-for-a-brazilian-republic/"}],
+    "review": {"en": "The dissertation follows Friar Penaforte, who was there. The number of people is an illustration.", "pt": "A dissertação segue o frei Penaforte, que estava presente. O número de pessoas é uma ilustração."}
+  },
+  {
+    "show": true,
+    "year": 1794.93,
+    "title": {"en": "The poets are arrested", "pt": "A prisão dos letrados"},
+    "text": {"en": "The literary society of Rio meets in the house of the poet Silva Alvarenga in Rua do Cano. Two years after Tiradentes, and with revolution in France, its talk alarms the viceroy, the Count of Resende. In December 1794 eleven people are arrested. They stay in prison until the middle of 1797, without a trial or a formal charge.", "pt": "A Sociedade Literária do Rio se reúne na casa do poeta Silva Alvarenga, na Rua do Cano. Dois anos depois de Tiradentes, e com a revolução na França, suas conversas alarmam o vice-rei, conde de Resende. Em dezembro de 1794 onze pessoas são presas. Ficam na cadeia até meados de 1797, sem julgamento nem acusação formal."},
+    "view": [-43.1786, -22.9052, 330, -60, 34],
+    "sources": [{"title": "B. Gerude on the literary society of Rio, dissertation, UNIRIO pp. 19–22, 97 (PDF)", "url": "https://www.unirio.br/cchs/ppgh/producao-academica/dissertacoes-de-mestrado-e-egressos-pasta/arquivos/DISSERTACAO_BERNARDO_GERUDE_PPGH_UNIRIO.pdf"}],
+    "review": {"en": "Which house it was is not known here; the place in the street is approximate.", "pt": "Não se sabe aqui qual era a casa; o lugar na rua é aproximado."}
+  },
+  {
+    "show": true,
+    "year": 1808.19,
+    "title": {"en": "The court of Dom João arrives", "pt": "Chega a corte de Dom João"},
+    "music": "imperial",
+    "text": {"en": "On the morning of 7 March 1808 the forts salute the ships of Queen Maria I and the Prince Regent João, the future João VI. A colonial port becomes the seat of an empire.", "pt": "Na manhã de 7 de março de 1808 as fortalezas saúdam as naus da rainha Maria I e do príncipe regente João, futuro João VI. Um porto colonial torna-se sede de um império."},
+    "view": [-43.1685, -22.9045, 950, -80, 24],
+    "sources": [{"title": "Chapter quoting Father Luís Gonçalves dos Santos's Memórias, PUC-Rio (PDF)", "url": "https://www.maxwell.vrac.puc-rio.br/9555/9555_3.PDF"}],
+    "since": 1808.05
+  },
+  {
+    "show": true,
+    "year": 1808.45,
+    "title": {"en": "The Botanical Garden", "pt": "O Jardim Botânico"},
+    "text": {"en": "On 13 June 1808 Dom João founds a garden beside the new gunpowder factory near the lagoon, far from the town. Plants from other parts of the world are to get used to the climate here: vanilla, cinnamon, pepper and other spices of the East. It becomes the Botanical Garden, still a place of research today.", "pt": "Em 13 de junho de 1808 Dom João funda um jardim junto à nova fábrica de pólvora, perto da lagoa e longe da cidade. Plantas de outras partes do mundo devem se acostumar ao clima aqui: baunilha, canela, pimenta e outras especiarias do Oriente. Ele se torna o Jardim Botânico, até hoje um lugar de pesquisa."},
+    "view": [-43.2225, -22.9685, 900, -60, 26],
+    "sources": [{"title": "History, Jardim Botânico do Rio de Janeiro", "url": "https://www.gov.br/jbrj/en/subjects/history"}, {"title": "The Jardim Botânico and the gunpowder factory, Interfaces, UFRJ (PDF)", "url": "https://revistas.ufrj.br/index.php/interfaces/article/download/30122/17030/77310"}]
+  },
+  {
+    "show": true,
+    "year": 1811,
+    "title": {"en": "Valongo Wharf", "pt": "Cais do Valongo"},
+    "text": {"en": "A stone quay is built where enslaved Africans are landed. Hundreds of thousands arrive at Valongo, one of the largest slave-landing places in the Americas. It is now a World Heritage Site.", "pt": "Um cais de pedra é construído onde desembarcam africanos escravizados. Centenas de milhares chegam ao Valongo, um dos maiores pontos de desembarque de escravizados das Américas. Hoje é Patrimônio Mundial."},
+    "view": [-43.1872, -22.8973, 400, 20, 28],
+    "sources": [{"title": "Valongo Wharf Archaeological Site, UNESCO", "url": "https://whc.unesco.org/en/list/1548/"}, {"title": "Valongo Wharf, Wikipedia", "url": "https://en.wikipedia.org/wiki/Valongo_Wharf"}],
+    "since": 1810
+  },
+  {
+    "show": true,
+    "year": 1822.78,
+    "title": {"en": "Pedro is acclaimed emperor", "pt": "Pedro é aclamado imperador"},
+    "text": {"en": "On 12 October 1822, weeks after breaking with Portugal in São Paulo, Dom Pedro is acclaimed emperor of Brazil before a crowd at Campo de Santana. Debret later draws the scene.", "pt": "Em 12 de outubro de 1822, semanas depois do rompimento com Portugal em São Paulo, Dom Pedro é aclamado imperador do Brasil diante da multidão no Campo de Santana. Debret desenharia a cena mais tarde."},
+    "view": [-43.1889, -22.9065, 380, -60, 32],
+    "sources": [{"title": "Debret and the First Reign, Arquivo Nacional", "url": "https://www.gov.br/arquivonacional/pt-br/sites_eventos/sites-tematicos-1/brasil-oitocentista/temas-oitocentistas/iconografia-do-primeiro-reinado-2013-a-viagem-pitoresca-e-historica-de-debret"}, {"title": "D. Pedro I: aclamação, sagração e coroação, MultiRio", "url": "http://www.multirio.rj.gov.br/index.php/estude/historia-do-brasil/rio-de-janeiro/65-o-rio-de-janeiro-novamente-corte-o-imperio/2872-aclamacao-sagracao-e-coroacao-de-d-pedro-i"}]
+  },
+  {
+    "show": true,
+    "year": 1841.55,
+    "title": {"en": "The coronation of Pedro II", "pt": "A coroação de Pedro II"},
+    "text": {"en": "On Sunday 18 July 1841 the fifteen-year-old Pedro II is crowned in the Imperial Chapel, beside the Paço, in nine days of festivities. His crown, made in Rua do Ouvidor, is now in the Museu Imperial in Petrópolis.", "pt": "No domingo, 18 de julho de 1841, Pedro II, aos quinze anos, é coroado na Capela Imperial, ao lado do Paço, em nove dias de festas. Sua coroa, feita na Rua do Ouvidor, está hoje no Museu Imperial, em Petrópolis."},
+    "view": [-43.1739, -22.9033, 380, -60, 30],
+    "sources": [{"title": "The crown of Pedro II, with the maker’s label of 1841, Museu Imperial", "url": "https://dami.museuimperial.museus.gov.br/handle/acervo/10308", "primary": true}, {"title": "Coronation dress, Museu Imperial", "url": "https://museuimperial.museus.gov.br/?p=7541"}]
+  },
+  {
+    "show": true,
+    "year": 1854.4,
+    "title": {"en": "The first railway in Brazil", "pt": "A primeira ferrovia do Brasil"},
+    "text": {"en": "On 30 April 1854 Irineu Evangelista de Sousa, the future Baron of Mauá, opens 14.5 kilometres of track from the far shore of the bay towards Petrópolis. Passengers cross the water from Rio by boat and change to the train.", "pt": "Em 30 de abril de 1854 Irineu Evangelista de Sousa, futuro barão de Mauá, inaugura 14,5 quilômetros de trilhos do fundo da baía em direção a Petrópolis. Os passageiros atravessam a baía de barco e passam para o trem."},
+    "since": 1853.0,
+    "region": "southeast",
+    "view": [-43.19, -22.68, 75, -15, 42],
+    "sources": [{"title": "Railways of Rio and Minas through the maps of James Wells, UFMG (PDF)", "url": "https://repositorio.ufmg.br/bitstream/1843/58846/2/O%20desenvolvimento%20ferrovi%c3%a1rio%20nas%20prov%c3%adncias%20do%20Rio%20de%20Janeiro%20e%20Minas%20Gerais%2c%20atrav%c3%a9s%20dos%20mapas%20de%20James%20Wells.pdf"}],
+    "review": {"en": "The line follows today’s track; between the stations with a known date the years are spread evenly. People and trains are symbols.", "pt": "A linha segue os trilhos de hoje; entre as estações com data conhecida, os anos são distribuídos por igual. Pessoas e trens são símbolos."}
+  },
+  {
+    "show": true,
+    "year": 1858.24,
+    "title": {"en": "The first trains", "pt": "Os primeiros trens"},
+    "text": {"en": "On 29 March 1858 the imperial family rides the first train of the Dom Pedro II Railway, from the station at the Campo to Queimados, 48 kilometres away. The church of Santana was demolished to make room for the station.", "pt": "Em 29 de março de 1858 a família imperial viaja no primeiro trem da Estrada de Ferro D. Pedro II, da Estação do Campo a Queimados, a 48 quilômetros. A igreja de Santana foi demolida para dar lugar à estação."},
+    "view": [-43.1955, -22.9058, 560, -15, 28],
+    "sources": [{"title": "Queimados: histórico, IBGE (PDF)", "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/riodejaneiro/queimados.pdf"}, {"title": "Central do Brasil station, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/en/central-do-brasil-station-began-to-be-built-150-years-ago/"}, {"title": "Decree 1,599 of 1855, statutes of the company, Câmara dos Deputados", "url": "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-1599-9-maio-1855-558531-publicacaooriginal-79871-pe.html", "primary": true}],
+    "review": {"en": "The course of the line is approximate.", "pt": "O traçado da linha é aproximado."},
+    "since": 1857.0
+  },
+  {
+    "show": true,
+    "year": 1864.65,
+    "title": {"en": "Over the mountains", "pt": "A travessia da serra"},
+    "text": {"en": "The Dom Pedro II Railway climbs the Serra do Mar, through a series of tunnels, and reaches Barra do Piraí on 7 August 1864. The cost ruins the company, and the state takes it over in 1865. Here the line forks: one branch for Minas, one for São Paulo.", "pt": "A Estrada de Ferro D. Pedro II sobe a Serra do Mar por uma série de túneis e chega a Barra do Piraí em 7 de agosto de 1864. O custo arruína a companhia, e o Estado a assume em 1865. Ali a linha se divide: um ramal para Minas, outro para São Paulo."},
+    "since": 1858.9,
+    "region": "southeast",
+    "view": [-43.62, -22.66, 130, -18, 42],
+    "sources": [{"title": "Railways of Rio and Minas through the maps of James Wells, UFMG (PDF)", "url": "https://repositorio.ufmg.br/bitstream/1843/58846/2/O%20desenvolvimento%20ferrovi%c3%a1rio%20nas%20prov%c3%adncias%20do%20Rio%20de%20Janeiro%20e%20Minas%20Gerais%2c%20atrav%c3%a9s%20dos%20mapas%20de%20James%20Wells.pdf"}, {"title": "Railways of Rio de Janeiro state, heritage survey, INEPAC (PDF)", "url": "https://www.ipatrimonio.org/wp-content/uploads/2020/04/ipatrimonio_-transporte_ferroviario_no_est_do_rio_de_janeiro_fonte-inepac.pdf"}],
+    "review": {"en": "The line follows today’s track; between the stations with a known date the years are spread evenly. People and trains are symbols.", "pt": "A linha segue os trilhos de hoje; entre as estações com data conhecida, os anos são distribuídos por igual. Pessoas e trens são símbolos."}
+  },
+  {
+    "show": true,
+    "year": 1868.0,
+    "title": {"en": "The Tijuca Forest is planted again", "pt": "A Floresta da Tijuca é replantada"},
+    "text": {"en": "Coffee farms worked by enslaved Africans had stripped the hills, and the springs that gave the city water were failing. In December 1861 the government orders the forest replanted. From 1862 to 1874 Major Manuel Gomes Archer directs the work with a handful of labourers, among them Africans freed from the illegal slave trade. The forest above Rio today is largely the one they began.", "pt": "Fazendas de café trabalhadas por africanos escravizados tinham desnudado os morros, e as nascentes que davam água à cidade falhavam. Em dezembro de 1861 o governo manda replantar a floresta. De 1862 a 1874 o major Manuel Gomes Archer dirige o trabalho com um punhado de trabalhadores, entre eles africanos livres, resgatados do tráfico ilegal. A floresta que hoje cobre o Rio é em grande parte a que eles começaram."},
+    "since": 1864.7,
+    "view": [-43.2835, -22.955, 1300, -50, 28],
+    "sources": [{"title": "Floresta da Tijuca, guide to the papers, Arquivo Nacional (PDF)", "url": "https://www.gov.br/arquivonacional/pt-br/servicos/copy_of_instrumentos-de-pesquisa/floresta-da-tijuca-final-14-nov.pdf"}, {"title": "Thesis on water and the forest, PUC-Rio (PDF)", "url": "https://www.maxwell.vrac.puc-rio.br/55129/55129.PDF"}],
+    "review": {"en": "Sources disagree on who did the planting: wage workers, freed Africans or enslaved people. How bare the hills were is illustrative.", "pt": "As fontes divergem sobre quem plantou: assalariados, africanos livres ou escravizados. O quanto os morros estavam nus é ilustrativo."}
+  },
+  {
+    "show": true,
+    "year": 1868.77,
+    "title": {"en": "Trams change the city", "pt": "Os bondes mudam a cidade"},
+    "text": {"en": "On 9 October 1868 the American-owned Botanical Garden Rail Road opens a line of mule-drawn trams from Rua Gonçalves Dias to Largo do Machado. The city begins to spread along the rails, towards the south.", "pt": "Em 9 de outubro de 1868 a companhia norte-americana Botanical Garden Rail Road inaugura uma linha de bondes puxados por burros, da Rua Gonçalves Dias ao Largo do Machado. A cidade começa a crescer ao longo dos trilhos, rumo ao sul."},
+    "view": [-43.1775, -22.9125, 620, -50, 34],
+    "sources": [{"title": "Article on Rio’s trams, Geo UERJ (PDF)", "url": "https://www.e-publicacoes.uerj.br/geouerj/article/download/73773/47777/288007"}],
+    "review": {"en": "The course of the line between its two ends is approximate.", "pt": "O traçado entre os dois pontos é aproximado."}
+  },
+  {
+    "show": true,
+    "year": 1875.997,
+    "title": {"en": "The railway into Minas Gerais", "pt": "A ferrovia entra em Minas Gerais"},
+    "text": {"en": "From Entre Rios, today Três Rios, a first branch enters Minas at Chiador in June 1869. The main line follows the old gold road north and opens in Juiz de Fora on 30 December 1875. It now carries coffee. The Leopoldina Railway spreads from Porto Novo into the coffee country.", "pt": "De Entre Rios, hoje Três Rios, um primeiro ramal entra em Minas por Chiador, em junho de 1869. A linha principal segue para o norte o antigo caminho do ouro e chega a Juiz de Fora em 30 de dezembro de 1875. Agora leva café. A Leopoldina avança de Porto Novo pela zona cafeeira."},
+    "since": 1868.9,
+    "region": "southeast",
+    "view": [-43.25, -22.18, 190, -12, 46],
+    "sources": [{"title": "Três Rios to Juiz de Fora, with the opening day of each station, Espaço em Revista, UFCAT, 2025 (PDF)", "url": "https://periodicos.ufcat.edu.br/index.php/espaco/article/download/75075/39398"}, {"title": "Railways of Rio and Minas through the maps of James Wells, UFMG (PDF)", "url": "https://repositorio.ufmg.br/bitstream/1843/58846/2/O%20desenvolvimento%20ferrovi%c3%a1rio%20nas%20prov%c3%adncias%20do%20Rio%20de%20Janeiro%20e%20Minas%20Gerais%2c%20atrav%c3%a9s%20dos%20mapas%20de%20James%20Wells.pdf"}, {"title": "W. A. de Paula Neto on the Leopoldina Railway, dissertation, UFJF, 2019 (PDF)", "url": "https://www2.ufjf.br/ppghistoria/files/2019/12/2_ppghis_defesa_mestrado_walter-neto_04_dissertacao_vf-email_pdf.pdf"}],
+    "review": {"en": "The line follows today’s track; between the stations with a known date the years are spread evenly. People and trains are symbols.", "pt": "A linha segue os trilhos de hoje; entre as estações com data conhecida, os anos são distribuídos por igual. Pessoas e trens são símbolos."}
+  },
+  {
+    "show": true,
+    "year": 1877.52,
+    "title": {"en": "Rio and São Paulo are joined", "pt": "Rio e São Paulo se unem"},
+    "text": {"en": "The branch from Rio reached Cachoeira on 20 July 1875. A company from São Paulo builds towards it down the Paraíba valley, and the two meet in July 1877. The tracks have different widths, so everyone changes trains at Cachoeira.", "pt": "O ramal vindo do Rio chegou a Cachoeira em 20 de julho de 1875. Uma companhia paulista constrói ao seu encontro pelo vale do Paraíba, e as duas linhas se unem em julho de 1877. As bitolas são diferentes, e todos trocam de trem em Cachoeira."},
+    "since": 1876.02,
+    "region": "southeast",
+    "view": [-45.25, -23.0, 470, 0, 48],
+    "sources": [{"title": "Cachoeira Paulista station, Diário do Transporte, 2026", "url": "https://diariodotransporte.com.br/2026/10/16/restauro-da-estacao-de-cachoeira-paulista-recebe-parecer-favoravel-com-exigencias-para-preservar-patrimonio-ferroviario/"}, {"title": "On the railways of São Paulo, Revista de História, USP (PDF)", "url": "https://revhistoria2.webhostusp.sti.usp.br/wp-content/uploads/revistas/013/A008N013.pdf"}, {"title": "Estrada de Ferro Central do Brasil, Wikipedia", "url": "https://en.wikipedia.org/wiki/Estrada_de_Ferro_Central_do_Brasil"}],
+    "review": {"en": "The line follows today’s track; between the stations with a known date the years are spread evenly. People and trains are symbols.", "pt": "A linha segue os trilhos de hoje; entre as estações com data conhecida, os anos são distribuídos por igual. Pessoas e trens são símbolos."}
+  },
+  {
+    "show": true,
+    "year": 1888.37,
+    "title": {"en": "Slavery is abolished", "pt": "A abolição da escravidão"},
+    "text": {"en": "On 13 May 1888 a crowd fills Largo do Paço while Princess Isabel signs the law that ends slavery in Brazil. She comes to the window to cheers, and the celebration moves on to Rua do Ouvidor.", "pt": "Em 13 de maio de 1888 uma multidão enche o Largo do Paço enquanto a princesa Isabel assina a lei que acaba com a escravidão no Brasil. Ela vai à janela e é aclamada, e a festa segue para a Rua do Ouvidor."},
+    "view": [-43.1736, -22.9033, 360, -70, 30],
+    "sources": [{"title": "A feather-shaped gold pen for the Abolition, Revista Brasileira de História", "url": "https://www.scielo.br/j/rbh/a/4jh7XCBSbFnKqGLJhMMh3Gm/?lang=en"}]
+  },
+  {
+    "show": true,
+    "year": 1889.855,
+    "title": {"en": "The last ball of the Empire", "pt": "O último baile do Império"},
+    "text": {"en": "On 9 November 1889 the government gives a ball on Ilha Fiscal for the officers of the Chilean warship Almirante Cochrane. Between 3,000 and 4,500 guests cross to the small island, among Venetian balloons, Chinese lanterns and flags. Six days later the Empire is over.", "pt": "Em 9 de novembro de 1889 o governo oferece um baile na Ilha Fiscal aos oficiais do navio de guerra chileno Almirante Cochrane. Entre 3 mil e 4,5 mil convidados atravessam para a pequena ilha, entre balões venezianos, lanternas chinesas e bandeiras. Seis dias depois o Império acaba."},
+    "night": true,
+    "lamps": [-43.1664, -22.897, 75],
+    "view": [-43.1665, -22.897, 260, -150, 24],
+    "sources": [{"title": "Pronto para o baile, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/pronto-para-o-baile/"}]
+  },
+  {
+    "show": true,
+    "year": 1889.87,
+    "title": {"en": "Brazil becomes a republic", "pt": "O Brasil torna-se república"},
+    "text": {"en": "On the morning of 15 November 1889 rebel troops surround the ministers in the Army headquarters at Campo de Santana. The gates are opened to Marshal Deodoro da Fonseca, and the government falls. A decree that he signs in bed makes Brazil a republic, for the time being. Before dawn on the 17th the imperial family is put on a boat into exile.", "pt": "Na manhã de 15 de novembro de 1889 tropas rebeldes cercam os ministros no Quartel-General do Exército, no Campo de Santana. Os portões se abrem para o marechal Deodoro da Fonseca, e o governo cai. Um decreto que ele assina na cama faz do Brasil, provisoriamente, uma república. Antes do amanhecer do dia 17, a família imperial é embarcada para o exílio."},
+    "view": [-43.18865, -22.90375, 178, -52, 19],
+    "sources": [{"title": "A. S. Ribeiro, with the telegrams of the ministers, São Paulo state assembly", "url": "https://www.al.sp.gov.br/noticia/?id=368572"}, {"title": "E. Viotti da Costa, A proclamação da República, Anais do Museu Paulista, USP (PDF)", "url": "https://periodicos.usp.br/anaismp/article/download/216599/212600/747831"}, {"title": "Benedito Calixto, Proclamação da República, 1893, Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Proclama%C3%A7%C3%A3o_da_Rep%C3%BAblica_by_Benedito_Calixto_1893.jpg"}],
+    "review": {"en": "Historians disagree on whether Deodoro meant to end the monarchy that morning or only to replace the ministers. The troops stand as in Benedito Calixto’s painting of 1893, which is itself a solemn picture made afterwards.", "pt": "Historiadores divergem se Deodoro queria acabar com a monarquia naquela manhã ou só trocar os ministros. As tropas estão como no quadro de Benedito Calixto, de 1893, ele próprio uma imagem solene feita depois."}
+  },
+  {
+    "show": true,
+    "year": 1893.77,
+    "title": {"en": "The Naval Revolt", "pt": "A Revolta da Armada"},
+    "text": {"en": "Warships rebel against President Floriano Peixoto in September 1893 and hold the capital under their guns. Fort Villegagnon joins them on 9 October, trades fire almost daily with Santa Cruz and other loyal forts, and is badly damaged.", "pt": "Navios de guerra se rebelam contra o presidente Floriano Peixoto em setembro de 1893 e mantêm a capital sob seus canhões. A Fortaleza de Villegagnon adere em 9 de outubro, troca tiros quase diários com Santa Cruz e outras fortalezas legalistas e fica muito danificada."},
+    "view": [-43.1583, -22.9138, 1500, 140, 20],
+    "sources": [{"title": "Fortaleza de Villegagnon, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Fortaleza_de_S%C3%A3o_Francisco_Xavier_da_Ilha_de_Villegagnon"}, {"title": "J. R. S. Armada, O Forte de Copacabana e o sistema defensivo, Brazilian Army (PDF)", "url": "https://ebrevistas.eb.mil.br/IA/article/download/12589/10063"}, {"title": "Revolta da Armada, Arquivo Nacional", "url": "https://querepublicaeessa.an.gov.br/index.php/que-republica-e-essa/assuntos/temas/308-revolta-da-armada"}],
+    "review": {"en": "The rebel ships are not drawn. The fire on the island is an illustration of the damage.", "pt": "Os navios rebeldes não aparecem. O fogo na ilha ilustra os danos."}
+  },
+  {
+    "show": true,
+    "year": 1895.69,
+    "title": {"en": "Rails to a new capital of Minas", "pt": "Trilhos para a nova capital de Minas"},
+    "text": {"en": "Renamed Central do Brasil after the Republic, the railway reaches the site where Minas is building its new capital. The branch opens on 7 September 1895, two years before Belo Horizonte itself, and brings its building materials. Rio, São Paulo and Minas now share one network.", "pt": "Rebatizada Central do Brasil com a República, a ferrovia chega ao lugar onde Minas constrói sua nova capital. O ramal abre em 7 de setembro de 1895, dois anos antes da própria Belo Horizonte, e leva o material da obra. Rio, São Paulo e Minas passam a ter uma só rede."},
+    "since": 1893.95,
+    "region": "southeast",
+    "view": [-44.7, -21.9, 590, 0, 54],
+    "sources": [{"title": "On the railway in Belo Horizonte, Temporalidades, UFMG, 2025 (PDF)", "url": "https://periodicos.ufmg.br/index.php/temporalidades/article/view/52332/49276"}, {"title": "Estrada de Ferro Central do Brasil, Wikipedia", "url": "https://en.wikipedia.org/wiki/Estrada_de_Ferro_Central_do_Brasil"}],
+    "review": {"en": "The line follows today’s track; between the stations with a known date the years are spread evenly. People and trains are symbols.", "pt": "A linha segue os trilhos de hoje; entre as estações com data conhecida, os anos são distribuídos por igual. Pessoas e trens são símbolos."}
+  },
+  {
+    "show": true,
+    "year": 1897.9,
+    "title": {"en": "Providência, the first favela", "pt": "Providência, a primeira favela"},
+    "text": {"en": "In 1897 soldiers back from the war of Canudos, without the pay they were owed, settle on the hill behind the Ministry of War. They call it Morro da Favela, after a hill at Canudos, and the name passes to all the others. Workers had been building homes here for decades: the city needed their labour and gave them nowhere to live.", "pt": "Em 1897, soldados que voltam da guerra de Canudos, sem receber o soldo devido, se instalam no morro atrás do Ministério da Guerra. Chamam-no Morro da Favela, como um morro de Canudos, e o nome passa a todos os outros. Trabalhadores já erguiam casas aqui havia décadas: a cidade precisava do trabalho deles e não lhes dava onde morar."},
+    "since": 1895.75,
+    "view": [-43.1945, -22.9008, 620, 20, 30],
+    "sources": [{"title": "L. A. de Miranda Pereira, Da Providência à favela, Revista de História, USP, 2023 (PDF)", "url": "https://www.redalyc.org/journal/2850/285075421031/285075421031.pdf"}, {"title": "Histórico do Morro da Providência, Prefeitura do Rio (PDF)", "url": "https://habitacao.prefeitura.rio/wp-content/uploads/sites/16/2022/07/1-historico-morro-da-providencia.pdf"}],
+    "review": {"en": "That the soldiers founded it is the well-known story; recent research shows that workers lived on the hill long before. The houses are invented.", "pt": "Que os soldados a fundaram é a história conhecida; pesquisas recentes mostram que trabalhadores moravam no morro muito antes. As casas são inventadas."}
+  },
+  {
+    "show": true,
+    "year": 1904.88,
+    "title": {"en": "The Vaccine Revolt", "pt": "A Revolta da Vacina"},
+    "sound": "muskets",
+    "text": {"en": "In November 1904 the city rises against compulsory vaccination for smallpox. The anger is older: whole streets are being pulled down for Avenida Central, the poor lose their homes, and health officers enter houses by force. From 10 to 16 November trams are overturned and burned, street lamps smashed, and barricades hold the police off in Saúde. The government gives up the obligation, then deports hundreds to Acre. In 1908 smallpox kills almost 6,400 people in Rio.", "pt": "Em novembro de 1904 a cidade se levanta contra a vacinação obrigatória, feita contra a varíola. A revolta é mais antiga: ruas inteiras estão sendo derrubadas para a Avenida Central, os pobres perdem suas casas, e agentes de saúde entram nelas à força. De 10 a 16 de novembro bondes são virados e queimados, lampiões são quebrados, e barricadas na Saúde barram a polícia. O governo recua da obrigação e depois deporta centenas de pessoas para o Acre. Em 1908 a varíola mata quase 6.400 pessoas no Rio."},
+    "view": [-43.19125, -22.89663, 105, -48, 38],
+    "sources": [{"title": "Revolta da Vacina, Correio Braziliense / BBC", "url": "https://www.correiobraziliense.com.br/mundo/2024/10/6977596-revolta-da-vacina-como-lei-de-vacinacao-obrigatoria-provocou-caos-no-rio-de-janeiro.html"}, {"title": "A. da S. Sousa, monograph on the revolt, UnB, 2019, pp. 36–38 (PDF)", "url": "https://bdm.unb.br/bitstream/10483/26363/1/2019_AlexDaSilvaSousa_tcc.pdf"}, {"title": "The Vaccine Riots, Brown University Library", "url": "https://library.brown.edu/create/fivecenturiesofchange/?p=654"}, {"title": "Revolta da Vacina, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Revolta_da_Vacina"}],
+    "review": {"en": "Sources count 23 or 30 dead. The exact place of the barricade is approximate.", "pt": "As fontes contam 23 ou 30 mortos. O lugar exato da barricada é aproximado."}
+  },
+  {
+    "show": true,
+    "year": 1905.87,
+    "title": {"en": "Avenida Central", "pt": "Avenida Central"},
+    "text": {"en": "A boulevard is cut across sixteen old streets and opened on 15 November 1905. Two or three thousand buildings fall and thousands of people lose their homes. It is today's Avenida Rio Branco.", "pt": "Uma avenida é rasgada através de dezesseis ruas antigas e inaugurada em 15 de novembro de 1905. Dois ou três mil prédios são demolidos e milhares de pessoas perdem suas casas. É a atual Avenida Rio Branco."},
+    "view": [-43.1776, -22.9055, 2000, -25, 38],
+    "sources": [{"title": "D. C. Corrêa, Cartografia Histórica do Rio de Janeiro, thesis, UFRJ, 2008 (PDF)", "url": "http://objdig.ufrj.br/16/teses/710823.pdf"}],
+    "review": {"en": "Counts of demolished buildings vary between sources.", "pt": "O número de prédios demolidos varia entre as fontes."},
+    "since": 1904.97
+  },
+  {
+    "show": true,
+    "year": 1910,
+    "title": {"en": "The modern port", "pt": "O porto moderno"},
+    "text": {"en": "Works begun in 1904 bury the coves of Saúde and Gamboa, partly with earth from Morro do Senado, and give the city a straight quay.", "pt": "Obras iniciadas em 1904 aterram as enseadas da Saúde e da Gamboa, em parte com terra do Morro do Senado, e dão à cidade um cais reto."},
+    "view": [-43.195, -22.896, 2500, 15, 32],
+    "sources": [{"title": "Prefeito ambivalente, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/prefeito-ambivalente/"}, {"title": "The Historic Port, Google Arts & Culture", "url": "https://artsandculture.google.com/story/wwVBrYT1JQO3KQ"}]
+  },
+  {
+    "show": true,
+    "year": 1910.89,
+    "title": {"en": "The Revolt of the Lash", "pt": "A Revolta da Chibata"},
+    "text": {"en": "The navy still whips its sailors, most of them Black or mixed-race, 22 years after slavery ended. On the night of 22 November 1910, after a sailor is given 250 lashes, some 2,000 men take the new battleships and turn the guns on the capital. João Cândido commands. Congress abolishes the lash and grants an amnesty. The navy then breaks it: many are discharged, jailed or sent to the Amazon.", "pt": "A Marinha ainda açoita seus marinheiros, em maioria negros e mestiços, 22 anos depois do fim da escravidão. Na noite de 22 de novembro de 1910, depois que um marinheiro recebe 250 chibatadas, cerca de 2 mil homens tomam os novos encouraçados e apontam os canhões para a capital. João Cândido comanda. O Congresso acaba com a chibata e concede anistia. A Marinha a descumpre: muitos são expulsos, presos ou mandados para a Amazônia."},
+    "night": true,
+    "view": [-43.1615, -22.9035, 900, -75, 20],
+    "sources": [{"title": "Revolt of the Lash, Wikipedia", "url": "https://en.wikipedia.org/wiki/Revolt_of_the_Lash"}, {"title": "Marinheiros em luta e revolta, UFU (PDF)", "url": "https://repositorio.ufu.br/bitstream/123456789/12890/1/MarinheirosLutaRevolta.pdf"}],
+    "review": {"en": "Counts of the rebels run from 1,500 to 2,000, and some historians doubt the number of lashes. The place and shape of the ships are illustrative.", "pt": "As contagens dos rebeldes vão de 1.500 a 2.000, e há historiadores que duvidam do número de chibatadas. O lugar e a forma dos navios são ilustrativos."}
+  },
+  {
+    "show": true,
+    "year": 1912,
+    "title": {"en": "Sugarloaf cable car", "pt": "O bondinho do Pão de Açúcar"},
+    "text": {"en": "Opened on 27 October 1912, one of the first passenger cableways in the world.", "pt": "Inaugurado em 27 de outubro de 1912, um dos primeiros teleféricos de passageiros do mundo."},
+    "view": [-43.161, -22.951, 2300, -40, 22],
+    "sources": [{"title": "Sugarloaf Cable Car, Wikipedia", "url": "https://en.wikipedia.org/wiki/Sugarloaf_Cable_Car"}]
+  },
+  {
+    "show": true,
+    "year": 1920.69,
+    "title": {"en": "The foundation of UFRJ", "pt": "A fundação da UFRJ"},
+    "text": {"en": "On 7 September 1920 a decree joins three old schools into the University of Rio de Janeiro: the Polytechnic, here on Largo de São Francisco, the school of Medicine and the school of Law. It becomes the University of Brazil in 1937 and the Federal University, UFRJ, in 1965.", "pt": "Em 7 de setembro de 1920 um decreto reúne três escolas antigas na Universidade do Rio de Janeiro: a Politécnica, aqui no Largo de São Francisco, a Faculdade de Medicina e a de Direito. Ela passa a ser Universidade do Brasil em 1937 e Universidade Federal, a UFRJ, em 1965."},
+    "view": [-43.1811, -22.9058, 330, -30, 32],
+    "sources": [{"title": "Decree 14.343 of 7 September 1920, Câmara dos Deputados", "url": "https://www2.camara.leg.br/legin/fed/decret/1920-1929/decreto-14343-7-setembro-1920-570508-publicacaooriginal-93654-pe.html", "primary": true}, {"title": "Patrimônio centenário, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/patrimonio-centenario/"}],
+    "review": {"en": "The shape of the school is approximate.", "pt": "A forma da escola é aproximada."}
+  },
+  {
+    "show": true,
+    "year": 1922.7,
+    "title": {"en": "Morro do Castelo is removed", "pt": "O arrasamento do Morro do Castelo"},
+    "text": {"en": "The hill that held the city from 1567 is washed away with jets of water, making room for the Centenary Exhibition. Its earth pushes the shoreline into the bay.", "pt": "O morro que abrigou a cidade desde 1567 é desfeito com jatos d’água, abrindo espaço para a Exposição do Centenário. Sua terra empurra o litoral para dentro da baía."},
+    "view": [-43.1715, -22.908, 1900, -50, 32],
+    "sources": [{"title": "Mascarenhas de Jesus, Geo UERJ (PDF)", "url": "https://www.e-publicacoes.uerj.br/geouerj/article/download/49103/32815/165493"}, {"title": "D. C. Corrêa, Cartografia Histórica do Rio de Janeiro, thesis, UFRJ, 2008 (PDF)", "url": "http://objdig.ufrj.br/16/teses/710823.pdf"}, {"title": "Dismantling Morro do Castelo, Google Arts & Culture", "url": "https://artsandculture.google.com/story/BAXhF5bjIwZXgw"}],
+    "since": 1920.75
+  },
+  {
+    "show": true,
+    "year": 1923.62,
+    "title": {"en": "Copacabana Palace", "pt": "Copacabana Palace"},
+    "text": {"en": "President Epitácio Pessoa wants a grand hotel for the guests of the centenary exhibition of 1922. Octávio Guinle builds it on a beach of small houses and villas, to a design by the Frenchman Joseph Gire. Materials arrive late and it opens only on 13 August 1923, a year after the party. Around it Copacabana becomes the city's new face.", "pt": "O presidente Epitácio Pessoa quer um grande hotel para os visitantes da exposição do centenário, em 1922. Octávio Guinle o constrói numa praia de casas pequenas e mansões, com projeto do francês Joseph Gire. Os materiais atrasam e ele só abre em 13 de agosto de 1923, um ano depois da festa. Em volta dele, Copacabana vira o novo rosto da cidade."},
+    "since": 1922.75,
+    "view": [-43.1788, -22.9674, 420, -45, 24],
+    "sources": [{"title": "História do Copacabana Palace, Diário do Rio", "url": "https://diariodorio.com/historia-do-copacabana-palace/"}, {"title": "Copacabana Palace turns 100, Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/es/geral/noticia/2023-08/copacabana-palace-el-hotel-mas-famoso-de-brasil-cumple-100-anos"}],
+    "review": {"en": "The model of the hotel is simplified.", "pt": "O modelo do hotel é simplificado."}
+  },
+  {
+    "show": true,
+    "year": 1931.78,
+    "title": {"en": "Christ the Redeemer", "pt": "Cristo Redentor"},
+    "text": {"en": "After nine years of construction the statue is opened on Corcovado on 12 October 1931.", "pt": "Após nove anos de obras, a estátua é inaugurada no Corcovado em 12 de outubro de 1931."},
+    "view": [-43.21055, -22.95194, 330, -80, 5],
+    "sources": [{"title": "Christ the Redeemer, Wikipedia", "url": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)"}],
+    "since": 1923.7,
+    "timelapse": {"seconds": 12.3, "from": [300, -185, 14], "tune": "cristo"}
+  },
+  {
+    "show": true,
+    "year": 1932.1,
+    "title": {"en": "The first parade of samba schools", "pt": "O primeiro desfile das escolas de samba"},
+    "text": {"en": "In 1928 sambistas of Estácio, among them Ismael Silva, found Deixa Falar and call it a “school”. For the carnival of 1932 the newspaper Mundo Sportivo, with no football to write about, puts on a contest of samba schools at Praça Onze, in the heart of Black Rio. Mangueira wins; the group that becomes Portela is second.", "pt": "Em 1928 sambistas do Estácio, entre eles Ismael Silva, fundam a Deixa Falar e a chamam de “escola”. No carnaval de 1932 o jornal Mundo Sportivo, sem futebol para noticiar, organiza um concurso de escolas de samba na Praça Onze, no coração do Rio negro. A Mangueira vence; o grupo que vira a Portela fica em segundo."},
+    "view": [-43.1957, -22.9067, 250, -35, 28],
+    "sources": [{"title": "Quando as agremiações carnavalescas viraram escolas de samba, Diário do Rio", "url": "https://diariodorio.com/quando-as-agremiacoes-carnavalescas-viraram-escolas-de-samba/"}, {"title": "G. Turano, dissertation on the parades of the 1930s, UERJ, 2012 (PDF)", "url": "https://www.bdtd.uerj.br:8443/bitstream/1/7448/1/Gabriel%20Turano%20_Dissertacao.pdf"}],
+    "review": {"en": "The old square vanished under Avenida Presidente Vargas; its place here is approximate.", "pt": "A antiga praça sumiu sob a Avenida Presidente Vargas; o lugar aqui é aproximado."}
+  },
+  {
+    "show": true,
+    "year": 1944.68,
+    "title": {"en": "Avenida Presidente Vargas", "pt": "Avenida Presidente Vargas"},
+    "text": {"en": "Between 1941 and its opening on 7 September 1944, 525 buildings are demolished, churches among them, for an avenue running west from Candelária.", "pt": "Entre 1941 e a inauguração, em 7 de setembro de 1944, 525 prédios são demolidos, igrejas entre eles, para uma avenida que segue da Candelária para oeste."},
+    "view": [-43.184, -22.903, 2200, -70, 34],
+    "sources": [{"title": "D. C. Corrêa, Cartografia Histórica do Rio de Janeiro, thesis, UFRJ, 2008 (PDF)", "url": "http://objdig.ufrj.br/16/teses/710823.pdf"}, {"title": "On a church demolished for the avenue, Religião & Sociedade", "url": "https://www.scielo.br/j/rs/a/DFBhq5CpSJRt7WDwY7wLznd/"}],
+    "since": 1941.3
+  },
+  {
+    "show": true,
+    "year": 1950.45,
+    "title": {"en": "Maracanã", "pt": "Maracanã"},
+    "text": {"en": "Built for the World Cup. Brazil loses the deciding match 2–1 to Uruguay on 16 July 1950.", "pt": "Construído para a Copa do Mundo. O Brasil perde o jogo decisivo para o Uruguai por 2 a 1 em 16 de julho de 1950."},
+    "view": [-43.2303, -22.9124, 760, -60, 30],
+    "sources": [{"title": "Maracanã Stadium, Wikipedia", "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"}],
+    "since": 1948.5,
+    "timelapse": {"seconds": 7.6, "from": [620, -150, 24], "tune": "maracana"}
+  },
+  {
+    "show": true,
+    "year": 1954.65,
+    "title": {"en": "The death of Getúlio Vargas", "pt": "A morte de Getúlio Vargas"},
+    "text": {"en": "After a night of ministers' meetings, with the military demanding that he go, President Vargas shoots himself in his room in the Catete Palace on the morning of 24 August 1954. His farewell letter is read on the radio within the hour. Crowds attack opposition newspapers and the US embassy. Many thousands follow the coffin along Flamengo to Santos Dumont airport.", "pt": "Depois de uma noite de reunião com os ministros, com os militares exigindo sua saída, o presidente Vargas se mata com um tiro em seu quarto no Palácio do Catete, na manhã de 24 de agosto de 1954. Sua carta-testamento é lida no rádio em menos de uma hora. Multidões atacam jornais de oposição e a embaixada dos Estados Unidos. Muitos milhares seguem o caixão pelo Flamengo até o aeroporto Santos Dumont."},
+    "view": [-43.1748, -22.9247, 560, -65, 32],
+    "sources": [{"title": "Boletim, Museu da República, 2018 (PDF)", "url": "https://museudarepublica.museus.gov.br/wp-content/uploads/2018/10/BOLETIM-AGOSTO-FINAL.pdf"}, {"title": "Suicídio de Getúlio Vargas completa 60 anos, Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2014-08/suicidio-do-ex-presidente-getulio-vargas-completa-60-anos"}]
+  },
+  {
+    "show": true,
+    "year": 1955.6,
+    "title": {"en": "The Catholic university in Gávea", "pt": "A universidade católica na Gávea"},
+    "text": {"en": "Cardinal Sebastião Leme and the Jesuit Leonel Franca founded the Catholic Faculties around 1940, the first private institution of higher education in the country. They became a university in 1946 and are called PUC-Rio today. In 1955 they move to this new campus in Gávea.", "pt": "O cardeal Sebastião Leme e o jesuíta Leonel Franca fundaram as Faculdades Católicas por volta de 1940, a primeira instituição privada de ensino superior do país. Tornaram-se universidade em 1946 e hoje se chamam PUC-Rio. Em 1955 mudam-se para este novo campus, na Gávea."},
+    "view": [-43.233, -22.9797, 620, -50, 30],
+    "sources": [{"title": "History and Mission, PUC-Rio", "url": "https://dsi.puc-rio.br/english/aboutpuc/history.html"}, {"title": "Our history, Centro Técnico Científico, PUC-Rio", "url": "https://ctc.puc-rio.br/en/our-history"}],
+    "review": {"en": "Sources give 1940 or 1941 for the foundation. The model is simplified.", "pt": "As fontes dão 1940 ou 1941 para a fundação. O modelo é simplificado."}
+  },
+  {
+    "show": true,
+    "year": 1960.2,
+    "title": {"en": "Rocinha climbs the hill", "pt": "A Rocinha sobe o morro"},
+    "text": {"en": "In 1920 a bankrupt estate above Gávea is cut into lots, although people already live there. They grow vegetables and sell what they do not need at a market below; the name is said to come from these little farms, “rocinhas”. Factory workers follow, and from the 1950s many migrants from the north-east. The city now calls it a favela and threatens to remove it through the 1960s and 70s. Its people stay, and in the 1980s they win their place.", "pt": "Em 1920 uma fazenda falida acima da Gávea é loteada, embora já houvesse gente morando ali. Os moradores plantam hortaliças e vendem o excedente numa feira lá embaixo; o nome viria dessas pequenas roças, as “rocinhas”. Chegam operários das fábricas e, a partir dos anos 1950, muitos migrantes nordestinos. A cidade passa a chamá-la de favela e ameaça removê-la ao longo dos anos 1960 e 70. Os moradores ficam, e nos anos 1980 conquistam seu lugar."},
+    "view": [-43.2502, -22.9868, 1050, -35, 30],
+    "since": 1955.7,
+    "timelapse": {"seconds": 9, "from": [1150, -75, 24]},
+    "sources": [{"title": "Rocinha: história e memória, PUC-Rio, p. 8 of the file (PDF)", "url": "https://www.editora.puc-rio.br/media/07_PUC_rocinha_miolo_digital_fz.pdf"}, {"title": "História da Rocinha, Diário do Rio", "url": "https://diariodorio.com/historia-da-rocinha/"}],
+    "review": {"en": "The houses and the order in which they rose are invented; the limits are roughly those of today.", "pt": "As casas e a ordem em que surgiram são inventadas; os limites são aproximadamente os de hoje."}
+  },
+  {
+    "show": true,
+    "year": 1960.31,
+    "title": {"en": "The capital moves to Brasília", "pt": "A capital muda para Brasília"},
+    "text": {"en": "On 21 April 1960, after 197 years, Rio is no longer the capital. Government goes to Brasília, a new city in the interior. The old Federal District becomes a state of a single city: Guanabara.", "pt": "Em 21 de abril de 1960, depois de 197 anos, o Rio deixa de ser capital. O governo vai para Brasília, uma cidade nova no interior. O antigo Distrito Federal torna-se um estado de uma só cidade: a Guanabara."},
+    "view": [-44.6, -19.2, 2050, 0, 55],
+    "sources": [{"title": "Rio de Janeiro, history and administration, IBGE (PDF)", "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/riodejaneiro/riodejaneiro.pdf"}],
+    "region": "colony",
+    "since": 1960.29
+  },
+  {
+    "show": true,
+    "year": 1962.59,
+    "title": {"en": "The Girl from Ipanema", "pt": "Garota de Ipanema"},
+    "text": {"en": "Tom Jobim and Vinicius de Moraes drink at the Veloso bar, near the beach, and see Helô Pinheiro, 17, go by. Legend has the song written at their table; Jobim composed it at his piano at home. On 2 August 1962 it is heard in public for the first time, at a club in Copacabana. In 1964 a record made with Stan Getz takes bossa nova and Ipanema round the world.", "pt": "Tom Jobim e Vinicius de Moraes bebem no bar Veloso, perto da praia, e veem passar Helô Pinheiro, de 17 anos. Diz a lenda que a canção nasceu na mesa do bar; Tom a compôs ao piano, em casa. Em 2 de agosto de 1962 ela é ouvida em público pela primeira vez, numa casa de Copacabana. Em 1964 um disco com Stan Getz leva a bossa nova e Ipanema pelo mundo."},
+    "view": [-43.2025, -22.9866, 430, -55, 24],
+    "sources": [{"title": "“Garota de Ipanema”, 60 anos, O Povo / DW", "url": "https://www.opovo.com.br/vidaearte/2022/08/05/quotgarota-de-ipanema-quot-60-anos-e-ainda-quotcheia-de-graca-quot.html"}, {"title": "The Girl from Ipanema, Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Girl_from_Ipanema"}]
+  },
+  {
+    "show": true,
+    "year": 1964.25,
+    "title": {"en": "The military coup", "pt": "O golpe militar"},
+    "text": {"en": "President João Goulart is overthrown and the armed forces take power, for 21 years. In the first hours of the coup, on 1 April 1964, the headquarters of the National Union of Students on Flamengo beach is set on fire. The union is outlawed.", "pt": "O presidente João Goulart é deposto e as Forças Armadas tomam o poder, por 21 anos. Nas primeiras horas do golpe, em 1º de abril de 1964, a sede da União Nacional dos Estudantes, na Praia do Flamengo, é incendiada. A UNE é posta na ilegalidade."},
+    "view": [-43.1744, -22.9295, 330, -75, 28],
+    "sources": [{"title": "A UNE em tempos de autoritarismo, UFRJ (PDF)", "url": "https://pantheon.ufrj.br/bitstream/11422/16561/1/a-UNE-em-tempos-de-autoritarismo.pdf"}, {"title": "Líderes estudantis lembram incêndio na sede da UNE, Agência Brasil / Vermelho", "url": "https://vermelho.org.br/?p=305686"}],
+    "review": {"en": "A witness saw furniture burning in the street and nobody in uniform. The shape of the building is approximate.", "pt": "Uma testemunha viu móveis queimando na rua e ninguém fardado. A forma do prédio é aproximada."}
+  },
+  {
+    "show": true,
+    "year": 1965.79,
+    "title": {"en": "Aterro do Flamengo", "pt": "Aterro do Flamengo"},
+    "text": {"en": "A park and expressways open in October 1965 on land won from the bay, begun with earth from Morro de Santo Antônio, levelled in the 1950s.", "pt": "Um parque e pistas expressas são inaugurados em outubro de 1965 em área tomada à baía, iniciada com terra do Morro de Santo Antônio, arrasado nos anos 1950."},
+    "view": [-43.1725, -22.925, 2700, -75, 30],
+    "sources": [{"title": "Revista Brasileira de Geografia, IBGE, 1965 (PDF)", "url": "https://rbg.ibge.gov.br/index.php/rbg/article/view/2771/2145"}, {"title": "História do Parque do Flamengo, Diário do Rio", "url": "https://www.diariodorio.com/historia-do-parque-aterro-do-flamengo/"}],
+    "since": 1964.3
+  },
+  {
+    "show": true,
+    "year": 1968.95,
+    "title": {"en": "AI-5 and the DOPS", "pt": "O AI-5 e o DOPS"},
+    "text": {"en": "On 13 December 1968 Institutional Act No. 5 lets the president close Congress and suspends habeas corpus for political crimes. Congress is shut the same day. Here, in the police headquarters on Rua da Relação, the political police, DOPS, hold and torture opponents of the regime. Rio's political police lasts until 1983.", "pt": "Em 13 de dezembro de 1968 o Ato Institucional nº 5 permite ao presidente fechar o Congresso e suspende o habeas corpus para crimes políticos. O Congresso é fechado no mesmo dia. Aqui, na sede da polícia na Rua da Relação, a polícia política, o DOPS, prende e tortura opositores do regime. A polícia política do Rio dura até 1983."},
+    "view": [-43.1844, -22.9103, 330, -40, 34],
+    "sources": [{"title": "Ato Institucional nº 5 (PDF)", "url": "https://www.conjur.com.br/wp-content/uploads/2023/09/ato-institucional-n5.pdf", "primary": true}, {"title": "Boletim de dezembro, Museu da República (PDF)", "url": "https://museudarepublica.museus.gov.br/wp-content/uploads/2019/01/BOLETIM-DEZEMBRO.pdf"}, {"title": "Sede do DOPS no Rio, Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-11/iphan-vai-deliberar-sobre-tombamento-da-sede-do-dops-no-rio/"}, {"title": "Os arquivos das polícias políticas, Estudos Históricos, FGV (PDF)", "url": "https://periodicos.fgv.br/reh/article/download/2074/1213/3553"}]
+  },
+  {
+    "show": true,
+    "year": 1971.46,
+    "title": {"en": "The tunnel from Leblon to São Conrado", "pt": "O túnel do Leblon a São Conrado"},
+    "text": {"en": "In June 1971 the Dois Irmãos tunnel opens, 1,522 metres through the rock between Gávea, next to Leblon, and São Conrado. Until then the way west was the coast road or the climb past Rocinha. Barra da Tijuca is suddenly near. The tunnel now bears the name of Zuzu Angel.", "pt": "Em junho de 1971 é aberto o túnel Dois Irmãos, com 1.522 metros através da rocha, entre a Gávea, ao lado do Leblon, e São Conrado. Até então o caminho para o oeste era a avenida à beira-mar ou a subida pela Rocinha. A Barra da Tijuca fica de repente perto. O túnel hoje leva o nome de Zuzu Angel."},
+    "view": [-43.2502, -22.993, 420, 50, 20],
+    "sources": [{"title": "Túnel Zuzu Angel, Wikipédia", "url": "https://pt.wikipedia.org/wiki/T%C3%BAnel_Zuzu_Angel"}],
+    "review": {"en": "One database gives 1972 as the year of completion.", "pt": "Uma base de dados dá 1972 como ano de conclusão."},
+    "since": 1969
+  },
+  {
+    "show": true,
+    "year": 1972.69,
+    "title": {"en": "The university on Fundão", "pt": "A universidade no Fundão"},
+    "text": {"en": "The campus on the joined islands was begun under Getúlio Vargas and stood unfinished for years after the capital left. The military government takes the works up again, to a different plan, and President Médici opens it on 7 September 1972. Medicine and the Polytechnic leave the centre for it.", "pt": "O campus nas ilhas unidas foi iniciado sob Getúlio Vargas e ficou anos inacabado depois da saída da capital. O governo militar retoma as obras, com outro projeto, e o presidente Médici o inaugura em 7 de setembro de 1972. A Medicina e a Politécnica trocam o centro por ele."},
+    "view": [-43.2298, -22.859, 1000, 35, 28],
+    "sources": [{"title": "As memórias em disputa sobre a ditadura civil-militar na UFRJ, Tempo (UFF)", "url": "https://www.scielo.br/j/tem/a/4C4LQnGsWBPdGtfBSt6GfNg/?lang=pt"}, {"title": "Patrimônio centenário, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/patrimonio-centenario/"}]
+  },
+  {
+    "show": true,
+    "year": 1974,
+    "title": {"en": "Rio–Niterói Bridge", "pt": "Ponte Rio–Niterói"},
+    "text": {"en": "Opened on 4 March 1974, joining the two cities across Guanabara Bay.", "pt": "Inaugurada em 4 de março de 1974, une as duas cidades sobre a Baía de Guanabara."},
+    "view": [-43.17, -22.88, 5200, 10, 22],
+    "sources": [{"title": "Rio–Niterói Bridge, Wikipedia", "url": "https://en.wikipedia.org/wiki/Rio%E2%80%93Niter%C3%B3i_Bridge"}]
+  },
+  {
+    "show": true,
+    "year": 1975.21,
+    "title": {"en": "The end of Guanabara", "pt": "O fim da Guanabara"},
+    "text": {"en": "Guanabara lasts fifteen years. By a law of the military government, which no one voted on, it is merged with the poorer State of Rio de Janeiro around it on 15 March 1975. Niterói loses its rank as a capital. Rio becomes the capital of the new state, governed from here, the Palácio Guanabara.", "pt": "A Guanabara dura quinze anos. Por uma lei do governo militar, que ninguém votou nas urnas, ela é fundida em 15 de março de 1975 com o estado do Rio de Janeiro, mais pobre, à sua volta. Niterói perde a condição de capital. O Rio passa a ser a capital do novo estado, governado daqui, do Palácio Guanabara."},
+    "view": [-43.184, -22.9374, 420, -60, 28],
+    "sources": [{"title": "Complementary Law 20 of 1 July 1974, art. 8, Câmara dos Deputados", "url": "https://www2.camara.leg.br/legin/fed/leicom/1970-1979/leicomplementar-20-1-julho-1974-372645-publicacaooriginal-1-pl.html", "primary": true}, {"title": "Rio de Janeiro, history and administration, IBGE (PDF)", "url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/riodejaneiro/riodejaneiro.pdf"}]
+  },
+  {
+    "show": true,
+    "year": 1976.3,
+    "title": {"en": "UERJ beside the Maracanã", "pt": "A UERJ ao lado do Maracanã"},
+    "text": {"en": "Founded in 1950 by the city as the University of the Federal District, it changed its name with the city’s status: Guanabara in 1961, State of Rio de Janeiro in 1975. In 1976 its concrete campus opens where the favela do Esqueleto had stood. It was the first university to offer evening courses, for people who work by day.", "pt": "Fundada em 1950 pela cidade como Universidade do Distrito Federal, mudou de nome com a condição da cidade: Guanabara em 1961, Estado do Rio de Janeiro em 1975. Em 1976 seu campus de concreto é inaugurado onde ficava a favela do Esqueleto. Foi a primeira a oferecer cursos noturnos, para quem trabalha de dia."},
+    "view": [-43.2345, -22.9115, 760, -75, 28],
+    "sources": [{"title": "70 anos UERJ, 1950–2019 (PDF)", "url": "https://www.uerj.br/wp-content/uploads/2019/12/Book-UERJ-70-anos.pdf"}, {"title": "Rio de Janeiro State University, Wikipedia", "url": "https://en.wikipedia.org/wiki/Rio_de_Janeiro_State_University"}],
+    "review": {"en": "The model of the campus is simplified.", "pt": "O modelo do campus é simplificado."}
+  },
+  {
+    "show": true,
+    "year": 1977.06,
+    "title": {"en": "Galeão, the international airport", "pt": "Galeão, o aeroporto internacional"},
+    "text": {"en": "Naval airmen trained by Galeão beach from 1923, an air base followed in 1941, and passengers had a terminal from 1952. Concorde flies in from Paris from January 1976. On 20 January 1977 the great curved terminal opens, and all scheduled flights move there.", "pt": "Aviadores navais treinavam junto à praia do Galeão desde 1923, veio uma base aérea em 1941, e os passageiros tinham um terminal desde 1952. O Concorde chega de Paris a partir de janeiro de 1976. Em 20 de janeiro de 1977 é inaugurado o grande terminal em curva, e todos os voos regulares passam para lá."},
+    "view": [-43.2503, -22.8106, 900, -60, 26],
+    "sources": [{"title": "Galeão International Airport, Wikipedia", "url": "https://en.wikipedia.org/wiki/Rio_de_Janeiro/Gale%C3%A3o_International_Airport"}],
+    "review": {"en": "The model of the terminal is simplified.", "pt": "O modelo do terminal é simplificado."},
+    "since": 1976.4
+  },
+  {
+    "show": true,
+    "year": 1979.18,
+    "title": {"en": "The metro opens", "pt": "A abertura do metrô"},
+    "text": {"en": "Works begin on 23 June 1970 and are meant to last 30 months. They last almost nine years: streets are closed and cut open, the tunnel is cast in concrete and covered again. Around Glória and Catete houses and shops are demolished and families have to leave. On 5 March 1979 the first five stations open: Praça Onze, Central, Presidente Vargas, Cinelândia and Glória. Four trains run from 9 to 15 h, and carry half a million people in ten days.", "pt": "As obras começam em 23 de junho de 1970 e deveriam durar 30 meses. Duram quase nove anos: ruas são fechadas e rasgadas, o túnel é concretado e coberto de novo. Na região da Glória e do Catete, casas e lojas são demolidas e famílias têm de sair. Em 5 de março de 1979 abrem as cinco primeiras estações: Praça Onze, Central, Presidente Vargas, Cinelândia e Glória. Quatro trens circulam das 9 às 15 h e levam meio milhão de pessoas em dez dias."},
+    "since": 1977.15,
+    "view": [-43.1862, -22.9142, 3300, -12, 46],
+    "sources": [{"title": "E. Di Gesu Vianna da Silva, O Metropolitano e a renovação urbana do Catete, Revista Brasileira de Geografia, IBGE (PDF)", "url": "https://rbg.ibge.gov.br/index.php/rbg/article/view/606/362"}, {"title": "Qual a estação de metrô mais antiga do Rio de Janeiro?, Diário do Rio", "url": "https://diariodorio.com/historias-do-rio-de-janeiro/2026/10/13/qual-a-estacao-de-metro-mais-antiga-do-rio-de-janeiro.html"}, {"title": "Metrô do Rio de Janeiro, Wikipédia", "url": "https://pt.wikipedia.org/wiki/Metr%C3%B4_do_Rio_de_Janeiro"}],
+    "review": {"en": "The line runs underground; here it shows through the city. The order in which the trenches were dug and covered is invented.", "pt": "A linha é subterrânea; aqui ela aparece através da cidade. A ordem em que as valas foram abertas e cobertas é inventada."}
+  },
+  {
+    "show": true,
+    "year": 1984.17,
+    "title": {"en": "The Sambadrome", "pt": "O Sambódromo"},
+    "text": {"en": "Oscar Niemeyer's permanent stands for the samba schools go up in about four months, with 2,690 workers in shifts day and night. They open for the carnival of 1984, under governor Leonel Brizola, himself back from exile.", "pt": "As arquibancadas permanentes de Oscar Niemeyer para as escolas de samba são erguidas em cerca de quatro meses, com 2.690 operários trabalhando dia e noite. São abertas no carnaval de 1984, no governo de Leonel Brizola, ele próprio de volta do exílio."},
+    "view": [-43.1966, -22.912, 700, -15, 30],
+    "sources": [{"title": "40 anos de Sapucaí, Brasil de Fato", "url": "https://www.brasildefato.com.br/?p=599036"}, {"title": "História do Sambódromo, Diário do Rio", "url": "https://diariodorio.com/historia-do-sambodromo-a-politica-as-obras-e-os-desfiles-o-inicio-de-tudo-na-marques-de-sapucai/"}],
+    "since": 1983.7
+  },
+  {
+    "show": true,
+    "year": 1984.28,
+    "title": {"en": "Diretas Já", "pt": "Diretas Já"},
+    "text": {"en": "On 10 April 1984 a crowd put at a million fills the avenues around the Candelária to demand the right to elect the president. Congress votes the change down, but the military leave power in 1985. The first direct election for president comes in 1989.", "pt": "Em 10 de abril de 1984 uma multidão estimada em um milhão de pessoas ocupa as avenidas em torno da Candelária para exigir o direito de eleger o presidente. O Congresso rejeita a mudança, mas os militares deixam o poder em 1985. A primeira eleição direta para presidente vem em 1989."},
+    "view": [-43.1802, -22.9018, 560, 75, 30],
+    "sources": [{"title": "Comício da Candelária, 40 anos, Agência Brasil / Folha de Pernambuco", "url": "https://www.folhape.com.br/politica/comicio-da-candelaria-40-anos-o-legado-sociopolitico-das-diretas-ja/328584/"}],
+    "review": {"en": "Newspapers of the time wrote of 1.2 million; other counts are lower. About a thousand people are drawn.", "pt": "Jornais da época falaram em 1,2 milhão; outras contagens são menores. Cerca de mil pessoas estão desenhadas."}
+  },
+  {
+    "show": true,
+    "year": 1987.997,
+    "title": {"en": "New Year's Eve at Copacabana", "pt": "O Réveillon de Copacabana"},
+    "text": {"en": "For decades followers of Umbanda, dressed in white, have come to the beach on the last night of the year with candles and offerings for Iemanjá. In 1987 the Méridien hotel sets off fireworks, and repeats them every year. Shows follow in the 1990s and the feast grows into one of the largest in the world. The white clothes stay; many of the Umbanda groups are pushed out.", "pt": "Durante décadas, umbandistas vestidos de branco vão à praia na última noite do ano com velas e oferendas para Iemanjá. Em 1987 o hotel Méridien solta fogos, e repete a cada ano. Nos anos 1990 vêm os shows, e a festa vira uma das maiores do mundo. A roupa branca fica; muitos terreiros são empurrados para fora."},
+    "night": true,
+    "lamps": [-43.1764, -22.9674, 170],
+    "view": [-43.1757, -22.9668, 520, 30, 19],
+    "sources": [{"title": "Réveillon no Rio começou com a umbanda, Agência Brasil / Brasil de Fato", "url": "https://www.brasildefato.com.br/2023/12/29/reveillon-no-rio-saiba-a-historia-da-festa-que-comecou-com-a-umbanda/"}, {"title": "História do Réveillon em Copacabana, Diário do Rio", "url": "https://diariodorio.com/historia-do-reveillon-em-copacabana-5/"}]
+  },
+  {
+    "show": true,
+    "year": 1992.34,
+    "title": {"en": "Linha Vermelha", "pt": "Linha Vermelha"},
+    "text": {"en": "A first stretch of the expressway opened in 1978. On 30 April 1992, weeks before the Earth Summit, it is carried on from São Cristóvão along the bay to Fundão, on the way to the airport. The last 14 kilometres, to the Dutra highway, follow on 11 September 1994.", "pt": "Um primeiro trecho da via expressa foi aberto em 1978. Em 30 de abril de 1992, semanas antes da Rio-92, ela é levada de São Cristóvão, junto à baía, até o Fundão, a caminho do aeroporto. Os últimos 14 quilômetros, até a Dutra, vêm em 11 de setembro de 1994."},
+    "view": [-43.2315, -22.8755, 1500, -14, 22],
+    "sources": [{"title": "A história da Linha Vermelha, Diário do Rio", "url": "https://diariodorio.com/historia-da-linha-vermelha/"}],
+    "review": {"en": "The whole road is drawn on pillars; in fact long parts lie on the ground.", "pt": "Toda a via está desenhada sobre pilares; na verdade, longos trechos ficam no chão."},
+    "since": 1990.3
+  },
+  {
+    "show": true,
+    "year": 1992.45,
+    "title": {"en": "The Earth Summit", "pt": "A Rio-92"},
+    "text": {"en": "From 3 to 14 June 1992 the United Nations meets at Riocentro, outside this map, and opens the conventions on climate and biodiversity for signature. Thousands join the parallel Global Forum here, in Flamengo Park.", "pt": "De 3 a 14 de junho de 1992 as Nações Unidas se reúnem no Riocentro, fora deste mapa, e abrem à assinatura as convenções do clima e da biodiversidade. Milhares participam do Fórum Global paralelo, aqui no Parque do Flamengo."},
+    "view": [-43.1723, -22.9276, 440, -60, 28],
+    "sources": [{"title": "Rio 1992, Pesquisa FAPESP", "url": "https://revistapesquisa.fapesp.br/rio-1992/"}, {"title": "Eco-92, Câmara dos Deputados", "url": "https://www2.camara.leg.br/a-camara/documentos-e-pesquisa/arquivo/acervo-por-tipo/sites-tematicos/rio20/eco-92"}]
+  },
+  {
+    "show": true,
+    "year": 1997.9,
+    "title": {"en": "Linha Amarela", "pt": "Linha Amarela"},
+    "text": {"en": "Planned since the 1960s, the expressway from Fundão through the northern suburbs to Jacarepaguá and Barra is begun in December 1994, against the resistance of people whose homes are expropriated and pulled down. It opens on 24 November 1997. The Covanca tunnel takes it 2,187 metres through the hills, just beyond this map.", "pt": "Planejada desde os anos 1960, a via expressa do Fundão a Jacarepaguá e à Barra, pelos subúrbios da Zona Norte, é iniciada em dezembro de 1994, contra a resistência de moradores cujas casas são desapropriadas e demolidas. É aberta em 24 de novembro de 1997. O túnel da Covanca a leva por 2.187 metros através da serra, logo além deste mapa."},
+    "view": [-43.2705, -22.8755, 1700, -105, 24],
+    "sources": [{"title": "História da Linha Amarela, Diário do Rio", "url": "https://diariodorio.com/historia-da-linha-amarela/"}, {"title": "Yellow Line, Wikipedia", "url": "https://en.wikipedia.org/wiki/Yellow_Line_(Rio_de_Janeiro)"}],
+    "review": {"en": "The whole road is drawn on pillars; in fact long parts lie on the ground.", "pt": "Toda a via está desenhada sobre pilares; na verdade, longos trechos ficam no chão."},
+    "since": 1995
+  },
+  {
+    "show": true,
+    "year": 2007.53,
+    "title": {"en": "The Pan American Games", "pt": "Os Jogos Pan-Americanos"},
+    "text": {"en": "On 13 July 2007 some 90,000 people fill the Maracanã for the opening of the Games. It is a rehearsal for the World Cup of 2014 and the Olympic Games of 2016, which Rio will also host.", "pt": "Em 13 de julho de 2007 cerca de 90 mil pessoas lotam o Maracanã na abertura dos Jogos. É um ensaio para a Copa do Mundo de 2014 e os Jogos Olímpicos de 2016, que o Rio também receberá."},
+    "view": [-43.2303, -22.9124, 560, -60, 38],
+    "sources": [{"title": "2007 Pan American Games opening ceremony, Wikipedia", "url": "https://en.wikipedia.org/wiki/2007_Pan_American_Games_opening_ceremony"}]
+  },
+  {
+    "show": true,
+    "year": 2014.53,
+    "title": {"en": "The World Cup final", "pt": "A final da Copa do Mundo"},
+    "text": {"en": "The World Cup comes back after 64 years. On 13 July 2014 Germany beats Argentina 1–0 in the Maracanã with a goal by Mario Götze in extra time, before 74,738 people. The stadium has been rebuilt inside for it.", "pt": "A Copa do Mundo volta depois de 64 anos. Em 13 de julho de 2014 a Alemanha vence a Argentina por 1 a 0 no Maracanã, com um gol de Mario Götze na prorrogação, diante de 74.738 pessoas. O estádio foi reconstruído por dentro para isso."},
+    "view": [-43.2303, -22.9122, 620, -40, 30],
+    "sources": [{"title": "2014 FIFA World Cup final, Wikipedia", "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final"}],
+    "review": {"en": "The model still shows the stadium of 1950.", "pt": "O modelo ainda mostra o estádio de 1950."}
+  },
+  {
+    "show": true,
+    "year": 2015.95,
+    "title": {"en": "Museum of Tomorrow", "pt": "Museu do Amanhã"},
+    "text": {"en": "The renewed port opens its museum on Praça Mauá on 17 December 2015, before the 2016 Olympic Games.", "pt": "O porto renovado inaugura seu museu na Praça Mauá em 17 de dezembro de 2015, antes dos Jogos Olímpicos de 2016."},
+    "view": [-43.1797, -22.895, 950, 20, 26],
+    "sources": [{"title": "Museum of Tomorrow, Wikipedia", "url": "https://en.wikipedia.org/wiki/Museum_of_Tomorrow"}],
+    "since": 2014.7
+  },
+  {
+    "show": true,
+    "year": 2016.6,
+    "title": {"en": "The Olympic Games", "pt": "Os Jogos Olímpicos"},
+    "text": {"en": "On 5 August 2016 the first Olympic Games in South America open in the Maracanã. After the ceremony a fourteen-year-old runner, Jorge Gomes, lights a second flame here in front of the Candelária, where the crowds of the renewed port can see it. Most contests take place in Barra, beyond this map, and others in Copacabana, on the Lagoa and in the Sambadrome.", "pt": "Em 5 de agosto de 2016 os primeiros Jogos Olímpicos da América do Sul são abertos no Maracanã. Depois da cerimônia um corredor de catorze anos, Jorge Gomes, acende uma segunda chama aqui em frente à Candelária, onde o público do porto renovado pode vê-la. A maior parte das provas acontece na Barra, fora deste mapa, e outras em Copacabana, na Lagoa e no Sambódromo."},
+    "view": [-43.1788, -22.9011, 300, 70, 20],
+    "sources": [{"title": "2016 Summer Olympics opening ceremony, Wikipedia", "url": "https://en.wikipedia.org/wiki/2016_Summer_Olympics_opening_ceremony"}]
+  },
+  {
+    "show": true,
+    "year": 2018.67,
+    "title": {"en": "The National Museum burns", "pt": "O Museu Nacional em chamas"},
+    "text": {"en": "On the evening of 2 September 2018, three months after its 200th birthday, fire takes the palace of Quinta da Boa Vista, once the home of the emperors and since then a museum, part of UFRJ. It had no fire protection system. Six hours destroy most of some 20 million items. The skull of Luzia, among the oldest human remains in the Americas, is found in the ashes. Part of the museum opens again in July 2025.", "pt": "Na noite de 2 de setembro de 2018, três meses depois de completar 200 anos, o fogo toma o palácio da Quinta da Boa Vista, antiga casa dos imperadores e depois museu, ligado à UFRJ. Ele não tinha sistema de prevenção de incêndio. Seis horas destroem a maior parte de cerca de 20 milhões de itens. O crânio de Luzia, entre os restos humanos mais antigos das Américas, é achado nas cinzas. Parte do museu reabre em julho de 2025."},
+    "night": true,
+    "lamps": [-43.2262, -22.9057, 95],
+    "view": [-43.2262, -22.9055, 330, -20, 26],
+    "sources": [{"title": "Pesquisa FAPESP, October 2018 (PDF)", "url": "https://revistapesquisa.fapesp.br/wp-content/uploads/2018/10/018-021_MN_Abre_272.pdf"}, {"title": "National Museum of Brazil fire, Wikipedia", "url": "https://en.wikipedia.org/wiki/National_Museum_of_Brazil_fire"}, {"title": "Museu Nacional tem reabertura parcial, O Povo, 2025", "url": "https://mais.opovo.com.br/jornal/farol/2025/07/02/sete-anos-apos-incendio-museu-nacional-tem-reabertura-parcial.html"}],
+    "review": {"en": "Estimates of what was lost run from 80 to over 90 per cent.", "pt": "As estimativas do que se perdeu vão de 80 a mais de 90 por cento."}
+  },
+  {
+    "show": true,
+    "year": 2026,
+    "title": {"en": "Rio today", "pt": "O Rio de hoje"},
+    "text": {"en": "Buildings are today's mapped footprints, with surveyed heights where OpenStreetMap has them.", "pt": "Os edifícios são os contornos mapeados hoje, com alturas medidas onde o OpenStreetMap as tem."},
+    "view": [-43.18, -22.918, 6500, -50, 30],
+    "sources": [{"title": "Rio building import, OpenStreetMap Wiki", "url": "https://wiki.openstreetmap.org/wiki/Rio_de_Janeiro/Import_IPP_Buildings"}]
+  }
+]
