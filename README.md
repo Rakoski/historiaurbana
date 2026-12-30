@@ -81,4 +81,5 @@ To add a language, add it in `src/i18n.ts`; `npm test` then names the city texts
 - **Invented:** every person, boat, scaffold and vehicle that moves, ordinary earlier houses, trees, farms with their fields, houses and tracks, and the construction years of ordinary buildings.
 
 Data: © OpenStreetMap contributors, ODbL (the derived files in `public/cities` fall under it too); Terrain Tiles on AWS.
+The site's icon is the city at sunset from Google's [Noto Emoji](https://github.com/googlefonts/noto-emoji) (images Apache 2.0, font SIL OFL 1.1).
 imagineRio is not used: its terms allow only private, non-commercial use and no automated collection.
