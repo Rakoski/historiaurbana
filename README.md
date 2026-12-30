@@ -13,6 +13,8 @@ Without a year in the address, a city opens in 1530, where its `span` begins.
 
 Every push to `main` goes to the VPS (`.github/workflows/deploy.yml`, as in nahero-front): the site is tested and built into an image of nginx (`Dockerfile`), pushed to `ghcr.io/rakoski/historiaurbana`, and restarted over SSH on `127.0.0.1:3010`, where the web server of the VPS has to pass its domain on. The environment `historiaurbana` of the repository needs the secrets `VPS_HOST`, `VPS_USER`, `VPS_PORT` and `SERVER_SSH_KEY`.
 
+**Donations.** Pix needs no server: the code is written in the page (`src/pix.ts`, where the receiver stands). Card payments go to payment pages of Stripe, on the same account as nahero-back; `STRIPE_API_KEY=sk_live_... node scripts/stripe_links.mjs` makes them once and writes their addresses to `src/stripe.json`. The key is not kept. Until the live addresses are there, the public site offers only Pix.
+
 The built data of both cities is in `public/cities`, so the steps below are only needed after changing a definition.
 
 ## Moving through time

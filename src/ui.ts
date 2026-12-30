@@ -1,5 +1,6 @@
 import * as T from 'three'
 import type { City, CityEvent, Landmark } from './city'
+import { donation } from './donate'
 import { language, languages, say, setLanguage, word, type Lang, type Word } from './i18n'
 import type { Placed } from './landmarks'
 import { credited } from './music'
@@ -94,6 +95,7 @@ export class Interface {
     $('north').onclick = act.north
     $('events-open').onclick = () => { $('events').hidden = !$('events').hidden; this.controls() }
     $('about-open').onclick = () => $<HTMLDialogElement>('about').showModal()
+    $('donate-open').onclick = () => $<HTMLDialogElement>('donate').showModal()
     const other = $<HTMLSelectElement>('cities')
     other.hidden = cities.length < 2
     for (const { id, name } of cities) other.append(new Option(name, id, false, id === def.id))
@@ -104,7 +106,7 @@ export class Interface {
     for (const [code, name] of Object.entries(languages)) choose.append(new Option(name, code, false, code === language()))
     choose.onchange = () => { setLanguage(choose.value as Lang); this.translate() }
     addEventListener('keydown', e => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || $<HTMLDialogElement>('about').open) return
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || document.querySelector('dialog[open]')) return
       if (e.key === '[' && this.told) this.step(-1)
       if (e.key === ']' && this.told) this.step(1)
       if (e.key === '-') this.shift(-1)
@@ -176,6 +178,7 @@ export class Interface {
       return item
     }))
     this.about()
+    donation()
     this.controls()
     if (this.shown) this.show(this.shown)
     dispatchEvent(new Event('labels'))

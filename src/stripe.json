@@ -1,0 +1,11 @@
+{
+  "test": {
+    "1": "https://donate.stripe.com/test_28EcMYchWcho1Ht9xjeUU00",
+    "2": "https://donate.stripe.com/test_6oUfZa6XCbdkbi34cZeUU01",
+    "5": "https://donate.stripe.com/test_bJe7sE1Di1CKgCn38VeUU02",
+    "10": "https://donate.stripe.com/test_eVq14gbdS6X4adZ10NeUU03",
+    "20": "https://donate.stripe.com/test_6oU9AM5Ty2GO1Ht6l7eUU04",
+    "50": "https://donate.stripe.com/test_dRm3co0zebdkgCndNzeUU05"
+  },
+  "live": {}
+}

@@ -1,4 +1,4 @@
-// Uses the running page like a visitor: node tests/use.mjs OUT [story|map|small|region|lapse|plain|cities|sound]
+// Uses the running page like a visitor: node tests/use.mjs OUT [story|map|small|region|lapse|plain|cities|sound|donate]
 import { chromium } from 'playwright-core'
 import { readFileSync } from 'node:fs'
 const events = JSON.parse(readFileSync(new URL('../cities/rio/events.json', import.meta.url))).filter(e => e.show !== false).length
@@ -149,7 +149,26 @@ const sound = async () => {
   await page.reload(); await page.waitForSelector('html[data-ready]'); check('and after a reload', !await card() && !await page.locator('#show-card').isChecked())
   await page.click('#show-card'); check('and comes back', await card()); await page.close()
 }
+const donate = async () => {
+  const page = await open('year=1922&lang=pt', { width: 390, height: 844 }), code = () => page.locator('#donate textarea').inputValue(), pressed = () => page.locator('#donate [aria-pressed=true]').allTextContents()
+  await page.context().grantPermissions(['clipboard-read', 'clipboard-write'])
+  await page.click('#menu'); await page.click('#donate-open'); await page.waitForTimeout(200)
+  check('six amounts', (await page.locator('.amounts button').allTextContents()).join().replace(/\s/g, '') === 'R$1,R$2,R$5,R$10,R$20,R$50')
+  for (const reais of [1, 2, 5, 10, 20, 50]) { await page.click(`.amounts [data-value="${reais}"]`); const text = `${reais}.00`; check(`a Pix of R$ ${reais}`, (await code()).includes(`54${String(text.length).padStart(2, '0')}${text}5802BR`)); await page.locator('#donate img').screenshot({ path: `${out}/pix-${reais}.png` }) }
+  await page.click('#donate .main'); check('the code is copied', await page.locator('#donate .main').textContent() === 'Copiado' && await page.evaluate(() => navigator.clipboard.readText()) === await code())
+  check('the donation card fits a phone', await page.locator('#donate').evaluate(d => { const r = d.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth && r.top >= 0 && r.bottom <= innerHeight && d.scrollHeight <= d.clientHeight }))
+  await page.screenshot({ path: `${out}/donate-pix.png` })
+  // Pages of the test account are offered only under npm run dev, those of the live account everywhere.
+  if (await page.locator('.ways').count()) {
+    const links = new Set(); await page.click('.ways [data-value=card]')
+    for (const reais of [1, 2, 5, 10, 20, 50]) { await page.click(`.amounts [data-value="${reais}"]`); links.add(await page.locator('#donate a').getAttribute('href')) }
+    check('a page of Stripe for each amount', links.size === 6 && [...links].every(l => l.startsWith('https://donate.stripe.com/') && l.endsWith('locale=pt-BR')))
+    check('the choice stays marked', (await pressed()).length === 2, (await pressed()).join()); await page.screenshot({ path: `${out}/donate-card.png` })
+  } else console.log('     no card payment here')
+  await page.keyboard.press('Escape'); check('the donation card closes', !await page.locator('#donate').isVisible()); await page.close()
+  const wide = await open('year=1922&lang=en', { width: 1100, height: 700 }); await wide.screenshot({ path: `${out}/donate-bar.png` }); await wide.click('#donate-open'); await wide.waitForTimeout(200); check('the copy button is in sight on a low screen', await wide.locator('#donate .main').evaluate(b => b.getBoundingClientRect().bottom <= b.closest('dialog').getBoundingClientRect().bottom)); await wide.screenshot({ path: `${out}/donate-wide.png` }); await wide.close()
+}
 // Parts can be run apart: node tests/use.mjs OUT story
-for (const part of { story: [story], map: [map], small: [small], region: [region], lapse: [lapse], plain: [plain], cities: [cities], sound: [sound] }[process.argv[3]] ?? [story, map, small, region, lapse, plain, cities, sound]) await part()
+for (const part of { story: [story], map: [map], small: [small], region: [region], lapse: [lapse], plain: [plain], cities: [cities], sound: [sound], donate: [donate] }[process.argv[3]] ?? [story, map, small, region, lapse, plain, cities, sound, donate]) await part()
 check('no errors', !errors.length, errors.join(' | ').slice(0, 400))
 await browser.close()

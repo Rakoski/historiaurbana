@@ -1,6 +1,7 @@
 // Checks on every built city: npm test (after npm run city:build <id>)
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { pix } from '../src/pix.ts'
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
 
 const languages = readFileSync(new URL('../src/i18n.ts', import.meta.url), 'utf8').match(/languages = \{(.+?)\}/)[1].match(/\w+(?=:)/g)
@@ -81,3 +82,14 @@ for (const { id } of JSON.parse(readFileSync(new URL('public/cities/index.json',
   })
   test(`${id}: every raw definition is listed`, () => assert.ok(readdirSync(new URL('cities/', root)).every(d => existsSync(new URL(`public/cities/${d}/city.json`, root)))))
 }
+
+test('the Pix code is that of the Banco Central', () => {
+  // The example of its manual.
+  assert.equal(pix(undefined, { key: '123e4567-e12b-12d1-a456-426655440000', name: 'Fulano de Tal', city: 'BRASILIA' }),
+    '00020126580014br.gov.bcb.pix0136123e4567-e12b-12d1-a456-4266554400005204000053039865802BR5913Fulano de Tal6008BRASILIA62070503***63041D3D')
+  assert.match(pix(5), /^00020126410014br\.gov\.bcb\.pix0119msrakoski@gmail\.com52040000530398654045\.005802BR/)
+})
+
+test('visitors are never sent to a test payment', () => {
+  for (const url of Object.values(JSON.parse(readFileSync(new URL('src/stripe.json', root))).live)) assert.match(url, /^https:\/\/donate\.stripe\.com\/(?!test_)/)
+})
