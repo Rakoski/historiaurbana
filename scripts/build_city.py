@@ -34,7 +34,7 @@ MODERN = {'tower', 'oval', 'wave', 'station', 'arena', 'museum', 'oca', 'saucer'
 SOLID = {'church', 'palace', 'cone', 'stadium', 'calatrava', 'fort', 'terminal', 'slabs', 'blocks'} | MODERN
 LOST = {'church', 'palace', 'cone', 'stadium', 'fort', 'slabs'} | MODERN
 # Those that no house may stand in while they last.
-MARKED = SOLID | {'runway', 'sambadrome', 'stands', 'village', 'camp', 'pier', 'fountain', 'monument', 'obelisk', 'viaduct', 'aqueduct'}
+MARKED = SOLID | {'spire', 'depot', 'plant', 'runway', 'sambadrome', 'stands', 'village', 'camp', 'pier', 'fountain', 'monument', 'obelisk', 'viaduct', 'aqueduct'}
 
 
 def seeded(*key):
@@ -88,6 +88,8 @@ class Builder:
         self.n = self.city.get('points') or min(POINTS, wide * 3 // 16)
         self.high = self.city.get('high', 1)
         self.cell = 2 * self.x1 / wide  # metres to a pixel of the surface
+        # A land of forest that a company cut into lots and sold: see lots().
+        self.frontier = self.city.get('frontier')
         self.m = round(self.n * self.z1 / self.x1)
 
     # ---- places
@@ -124,6 +126,10 @@ class Builder:
         draw = ImageDraw.Draw(im)
         if 'polygon' in f:
             draw.polygon(self.pixels(self.flat(f['polygon']), size), fill=fill)
+        if 'waterways' in f:  # every mapped stream
+            for p in self.streams():
+                q = self.pixels(p, size)
+                draw.line(q, fill=fill, width=max(1, round(f['width'] / (2 * self.x1) * size[0])))
         if 'line' in f:
             p, wide = self.divide(self.flat(f['line']), 12), f['width'] / (2 * self.x1) * size[0]
             for _ in range(3):  # Bends, not corners.
@@ -153,6 +159,8 @@ class Builder:
         return im
 
     def lakes(self, name):
+        if self.frontier:  # by number too, and also those of the map of greens
+            return [self.geometry(e) for e in self.load('green.json') if name in (str(e['id']), e['tags'].get('name')) and e['tags'].get('natural') == 'water' and len(e['geometry']) > 3]
         return [ring for e in self.load('lakes.json') if (e['tags'].get('name') or '').startswith(name) for ring in self.rings(e, 'outer') if len(ring) > 3]
 
     # ---- ground
@@ -208,7 +216,7 @@ class Builder:
         land[land > 0] = 255
         mask = Image.fromarray(land)
         draw = ImageDraw.Draw(mask)
-        shores = [self.geometry(e) for e in self.load('green.json') if e['tags'].get('natural') == 'water' and 'geometry' in e]
+        shores = [self.geometry(e) for e in self.load('green.json') if e['tags'].get('natural') == 'water' and 'geometry' in e and not self.frontier]
         # Inland, only the canals named among the fills lie at the level of the water; ponds are higher up.
         inland = 'datum' in c
         lakes = [] if inland else [ring for e in self.load('lakes.json') for ring in self.rings(e, 'outer')]
@@ -288,7 +296,9 @@ class Builder:
         """For an inland city: surveyed spot heights in place of the radar, less the level of its rivers (`datum`:
         [lon, lat, metres above the sea]), so that their water lies at 0 like the sea of a coastal one."""
         total, weight = np.zeros((self.m, self.n)), np.zeros((self.m, self.n))
-        for s in self.load('spots.json'):
+        if not (self.raw / 'spots.json').exists():  # only the radar: without its roofs and trees
+            height = self.blur(self.lowest(height, 2), 3)
+        for s in self.load('spots.json') if (self.raw / 'spots.json').exists() else []:
             x, z = self.flat(s['at'])[0]
             if self.inside(x, z):
                 i, j = round((x / self.x1 + 1) / 2 * (self.n - 1)), round((z / self.z1 + 1) / 2 * (self.m - 1))
@@ -472,6 +482,8 @@ class Builder:
         # Gardens, cemeteries and small streams, each with the pixels it covers.
         self.grounds = [(g, np.asarray(self.area(g, self.surf)) > 0 if 'park' not in g else self.park(g['park'])) for g in c.get('grounds', [])]
 
+        if self.frontier:
+            self.lots()
         width = {'motorway': 20, 'trunk': 18, 'primary': 15, 'secondary': 12, 'tertiary': 10, 'pedestrian': 6}
         known = {s['name']: s for s in c['streets']}
         self.streets, drawn, avenues = [], [], {}
@@ -490,6 +502,9 @@ class Builder:
             elif s:
                 # An avenue laid out over open country is there before the town reaches it.
                 years = np.full(len(years), float(s['year'])) if s.get('ahead') else np.maximum(years, s['year'])
+            elif self.frontier and (kind == 'unclassified' or (tags.get('name') or '').startswith('Estrada')):
+                # The roads of the Company, along the ridges and down to the lots, are as old as the clearings beside them.
+                years = np.minimum(years, self.look(self.lot_year, *((p[1:] + p[:-1]) / 2).T) + 1)
             elif not old:
                 # Expressways, ramps and bridges, whose years are not in the data: each somewhere between 1950 and 1978.
                 years = np.maximum(years, 1950 + zlib.crc32((tags.get('name') or str(e['id'])).encode()) % 28)
@@ -609,6 +624,8 @@ class Builder:
             kind = 'beach' if t.get('natural') == 'beach' else 'rock' if t.get('natural') == 'bare_rock' else 'park' if t.get('leisure') or t.get('natural') == 'wood' or t.get('landuse') == 'forest' else None
             if kind and 'geometry' in e and len(e['geometry']) > 3:
                 draw.polygon(self.pixels(self.geometry(e), self.surf), fill=COVER[kind])
+        for f in c.get('groves', []):
+            draw.polygon(self.pixels(self.flat(f['polygon']), self.surf), fill=COVER['park'])
         green = np.array(cover)
         for f in c['fills']:
             if f.get('park'):
@@ -620,7 +637,12 @@ class Builder:
             if e['tags'].get('leisure') and 'geometry' in e and len(e['geometry']) > 3:
                 ImageDraw.Draw(gardens).polygon(self.pixels(self.geometry(e), self.surf), fill=1)
         self.gardens = np.asarray(gardens) > 0
-        self.farms(green)
+        if self.frontier:
+            self.gardens = self.gardens | (self.cover_map == COVER['park'])
+        if self.frontier:
+            self.sow(green)
+        else:
+            self.farms(green)
         for f in c.get('replanted', [])[:1]:
             self.felled = self.clearing(f)
             here = self.felled > .05
@@ -788,6 +810,110 @@ class Builder:
         self.field_year[on] = np.minimum(self.field_year, start)[on]
         print('farms', len(self.steads))
 
+    # ---- a land of forest sold in lots
+    def streams(self):
+        return [p for p in (self.geometry(e) for e in self.load('rivers.json') if e['tags'].get('waterway') in ('river', 'stream') and 'geometry' in e) if len(p) > 1]
+
+    def lots(self):
+        """The lots of the Company: strips some `lot` metres wide that run from the road on the ridge down to the nearest
+        stream, each with its year of clearing. Which lot was cleared when is not known: it is drawn by chance, sooner
+        near where the settlement began. Kept in self.lot (its number), self.lot_year and self.water_away."""
+        from scipy.ndimage import distance_transform_edt
+        from scipy.spatial import cKDTree
+        f, (w, h), k = self.frontier, self.surf, 2
+        points, of, along, ends = [], [], [], []
+        for i, p in enumerate(self.streams()):
+            q = self.divide(p, 12)
+            points.append(q)
+            of.append(np.full(len(q), i))
+            along.append(np.concatenate([[0], np.cumsum(np.hypot(*np.diff(q, axis=0).T))]))
+            e = np.zeros(len(q), bool)
+            e[[0, -1]] = True
+            ends.append(e)
+        points, of, along, ends = map(np.concatenate, (points, of, along, ends))
+        a = np.gradient(points, axis=0)
+        gx, gz = np.meshgrid(((np.arange(w // k) + .5) / (w // k) * 2 - 1) * self.x1, ((np.arange(h // k) + .5) / (h // k) * 2 - 1) * self.z1)
+        away, near = cKDTree(points).query(np.column_stack([gx.ravel(), gz.ravel()]), workers=-1)
+        dx, dz = gx.ravel() - points[near, 0], gz.ravel() - points[near, 1]
+        side = (a[near, 0] * dz - a[near, 1] * dx > 0).astype(int)
+        # Round the head of a stream the lots spread like a fan.
+        # Where one mapped piece goes on in the next there is no head.
+        meet = cKDTree(points)
+        ends &= np.array([len({of[j] for j in js}) == 1 for js in meet.query_ball_point(points, 25)])
+        fan = np.where(ends[near], np.floor((np.arctan2(dz, dx) + math.pi) / .35), 0).astype(int)
+        code = ((of[near] * 200 + np.floor(along[near] / f['lot'])) * 2 + side) * 20 + fan
+        names, lot = np.unique(code, return_inverse=True)
+        # Slivers go to the lot beside them.
+        small = (np.bincount(lot)[lot] * (self.cell * k) ** 2 < 7e4).reshape(gx.shape)
+        lot = lot.reshape(gx.shape)
+        lot = lot[tuple(distance_transform_edt(small, return_distances=False, return_indices=True))]
+        names, lot = np.unique(lot, return_inverse=True)
+        lot = lot.reshape(gx.shape)
+        size = np.maximum(np.bincount(lot.ravel()), 1)
+        mx, mz = np.bincount(lot.ravel(), gx.ravel()) / size, np.bincount(lot.ravel(), gz.ravel()) / size
+        x0, z0 = self.flat(f['start'])[0]
+        first, last = f['cleared']
+        year = first + (last - first) * np.clip(np.hypot(mx - x0, mz - z0) / 9500, 0, 1) ** .8 * .62 + (last - first) * .38 * dice(mx, mz, 'lot')
+        year = np.maximum(year, first)
+        for lon, lat, r, opened in f.get('opened', []):  # known places
+            x, z = self.flat([lon, lat])[0]
+            near = np.hypot(mx - x, mz - z) < r
+            near[lot[int((z / self.z1 + 1) / 2 * (h // k)), int((x / self.x1 + 1) / 2 * (w // k))]] = True
+            year[near] = np.minimum(year[near], opened)
+        # Trees fall in the wave of clearing in which the ground changes.
+        year = f['from'] + np.clip(np.round((year - f['from']) / f['step']), 0, 9) * f['step'] + .1
+        big = lambda v: np.repeat(np.repeat(v, k, 0), k, 1)[:h, :w]
+        self.lot, self.lot_year, self.water_away = big(lot), big(year[lot]).astype('f4'), big(away.reshape(gx.shape)).astype('f4')
+        self.lot_list = np.column_stack([mx, mz, year, size * (self.cell * k) ** 2])
+        print('lots', len(names), 'of', round(float(np.median(size)) * (self.cell * k) ** 2 / 1e4), 'hectares')
+
+    def sow(self, green):
+        """Coffee on the upper part of every lot, maize and beans here and there, pasture and the house of the family down by
+        the stream, where the frost settles. The numbers in blue are those of the farms, but with the waves of `frontier`."""
+        f = self.frontier
+        woods = Image.new('L', self.surf, 0)
+        for e in self.load('green.json'):
+            t = e['tags']
+            if 'geometry' in e and len(e['geometry']) > 3 and (t.get('natural') == 'wood' or t.get('landuse') == 'forest' or t.get('name') in f['woods']):
+                ImageDraw.Draw(woods).polygon(self.pixels(self.geometry(e), self.surf), fill=1)
+        for g in self.city.get('groves', []):
+            ImageDraw.Draw(woods).polygon(self.pixels(self.flat(g['polygon']), self.surf), fill=1)
+        self.woods = np.asarray(woods) > 0
+        wave = np.clip(np.round((self.lot_year - f['from']) / f['step']), 0, 9).astype(int)
+        start = f['from'] + wave * f['step']
+        edge = np.zeros(green.shape, bool)
+        edge[:, 2:] |= self.lot[:, 2:] != self.lot[:, :-2]
+        edge[2:] |= self.lot[2:] != self.lot[:-2]
+        n = len(self.lot_list)
+        luck, reach = dice(np.arange(n), np.zeros(n), 'maize')[self.lot], (90 + 90 * dice(np.arange(n), np.zeros(n), 'pasture'))[self.lot]
+        crop = np.where(self.water_away < reach, 3, np.where((luck > .55) & (self.water_away < reach + 130), 4, 1 + (luck * 7).astype(int) % 2))
+        crop[edge] = 0
+        on = ~self.woods & ((green == COVER['none']) | (green == COVER['park'])) & (self.wet == 0) & (self.settled > start + 1) & (self.taken_up > start + 1)
+        green[on] = (np.where(green == COVER['park'], COVER['park'] + 1, 30) + 5 * wave + crop)[on]
+        self.field_year = np.where(on, self.lot_year, NEVER).astype('f4')
+        # The houses of the families stand in a row along the stream, one to a lot.
+        self.steads = []
+        flat = np.nonzero((np.abs(self.water_away - reach - 12) < 7).ravel() & on.ravel() & (crop.ravel() > 0))[0]
+        middle = {}
+        order = np.random.default_rng(7).permutation(len(flat))
+        for at in flat[order]:
+            middle.setdefault(int(self.lot.ravel()[at]), []).append(at)
+        w, h = self.surf
+        for lot, spots in middle.items():
+            # In the middle of the lot: farthest from its neighbours.
+            i, j = np.array(spots[:60]) % w, np.array(spots[:60]) // w
+            x, z = ((i + .5) / w * 2 - 1) * self.x1, ((j + .5) / h * 2 - 1) * self.z1
+            b = int(np.argmin(np.hypot(x - x.mean(), z - z.mean())))
+            _, _, year, area = self.lot_list[lot]
+            if area < 60000:
+                continue
+            until = min(float(self.look(self.settled, x[b], z[b])), float(self.look(self.taken_up, x[b], z[b])))
+            luck = seeded('stead', x[b], z[b]).random()
+            # After the frost most families left the land.
+            last = min(until, NEVER if luck > .8 else 1976 + 16 * luck)
+            self.steads.append((x[b], z[b], seeded('turn', x[b], z[b]).uniform(0, 3), year + 1, last, .8 + .45 * seeded('big', x[b], z[b]).random()))
+        print('farms', len(self.steads))
+
     def farmhouses(self, since):
         """A house with a shed or two, and huts beside the larger ones, about the yard of every farm."""
         out = []
@@ -815,15 +941,16 @@ class Builder:
     def spread(self, extents):
         """The year each place was settled. An extent says how far the town reached by its year, so between two of them
         the edge of the town moves on year by year, a little ragged, and nothing appears all at once."""
-        def within(polygon):
+        def within(polygons):
             im = Image.new('L', self.surf, 0)
-            ImageDraw.Draw(im).polygon(self.pixels(self.flat(polygon), self.surf), fill=1)
+            for polygon in polygons:
+                ImageDraw.Draw(im).polygon(self.pixels(self.flat(polygon), self.surf), fill=1)
             return np.asarray(im) > 0
         years = sorted({e['year'] for e in extents})
         settled = np.full(self.surf[::-1], float(NEVER), 'f4')
         for before, year in zip([None] + years, years):
             old = settled < NEVER
-            for area, start in ((within(e['polygon']), e.get('from', before)) for e in extents if e['year'] == year):
+            for area, start in ((within(e['polygons'] if 'polygons' in e else [e['polygon']]), e.get('from', before)) for e in extents if e['year'] == year):
                 new = area & (settled > year)
                 if before is None:
                     settled[new] = year
@@ -933,6 +1060,7 @@ class Builder:
         draw = ImageDraw.Draw(since)
         for q, y in zip(m, year):
             draw.polygon(self.pixels(self.corners(*q[:5], 1.5), size), fill=float(y))
+        towers = self.towers(since, draw)
         since = np.array(since)
         invented = self.invent(since, hills)
         slopes = self.favelas(m, year, since)
@@ -941,7 +1069,7 @@ class Builder:
         kinds = np.where(has, 1, 2)
         for _, pick in slopes:
             kinds[pick] = 3
-        invented = np.vstack([invented, self.farmhouses(since), *self.crowded])
+        invented = np.vstack([invented, self.farmhouses(since), *self.crowded, *towers])
         # A landmark and the houses on its site do not stand there at the same time.
         for k in c['landmarks']:
             if k.get('size') and k['kind'] in MARKED:
@@ -971,6 +1099,8 @@ class Builder:
     def invent(self, since, hills):
         """Rows of narrow houses along both sides of every street that existed before 1915."""
         c, out, waiting = self.city, [], []
+        # `newest`: a town of the twentieth century, of detached houses with gardens, invented up to that year.
+        newest = c.get('newest')
         cell = 3.0
         taken = np.zeros((int(2 * self.z1 / cell) + 2, int(2 * self.x1 / cell) + 2), bool)
         clear = [(*self.flat(q[:2])[0], *q[2:]) for q in c['clear']]
@@ -987,10 +1117,12 @@ class Builder:
                 n = max(2, int(np.hypot(*(b - a)) / 2))
                 taken[grid(a + (b - a) * np.linspace(0, 1, n)[:, None])] = True
         # Where OpenStreetMap has streets but no buildings, invented houses stand for those of today as well.
-        bare = (self.away(since > 0) > 55) & (c.get('source') != 'geosampa')
+        bare = (self.away(since > 0) > 55) & (c.get('source') != 'geosampa') if not newest else since == 0
         for a, b, y, until, w, special in sorted(self.streets, key=lambda s: s[2]):
             length = float(np.hypot(*(b - a)))
-            if length < 6 or special or y > 1912 and not (y < 2010 and self.look(bare, *(a + b) / 2)):
+            if newest:  # beside a country road there are no rows of houses until the town comes
+                y = max(y, float(self.look(self.reached, *(a + b) / 2)))
+            if length < 6 or special or y > 1912 and not (y < (newest or 2010) and self.look(bare, *(a + b) / 2)):
                 continue
             u = (b - a) / length
             v = np.array([-u[1], u[0]])
@@ -1007,6 +1139,16 @@ class Builder:
                     while s < length - 4:
                         wide = random.uniform(5.2, 9.5)
                         deep = random.uniform(12, 19) if row == 0 else random.uniform(7, 12)
+                        if newest:
+                            if row:
+                                break
+                            wide, deep = random.uniform(8, 11.5), random.uniform(9, 14)
+                            p = a + u * (s + wide / 2 + 1) + v * side * (half + 3.4 + deep / 2)
+                            s += wide + random.uniform(2, 5)
+                            luck = random.random(7)
+                            if luck[0] < (.93 if y < 1990 else .8) and self.inside(*p):
+                                waiting.append((row, y, until, *p, angle, u, v, wide, deep, luck))
+                            continue
                         p = a + u * (s + wide / 2) + v * side * (half + (deep / 2 if row == 0 else 21 + (row - 1) * 14 + deep / 2))
                         s += wide + (.15 if y < 1870 else random.uniform(.3, 5))
                         luck = random.random(7)
@@ -1018,8 +1160,9 @@ class Builder:
         px, pz = self.spots(np.array([(h[3], h[4], h[5], h[8], h[9]) for h in waiting], float), .4)
         street = self.look(self.taken_up, px, pz).min(1)
         free = ~self.look(self.gardens, px, pz).any(1) & (self.look(self.land, px, pz).min(1) > .6) & ~np.isin(self.look(self.cover_map, px, pz), (COVER['pond'], COVER['beach'])).any(1)
-        dry = self.look(self.wet, px, pz).max(1)
-        for (row, y, until, x, z, angle, u, v, wide, deep, luck), crossed, ok, stream in zip(waiting, street, free, dry):
+        dry, later = self.look(self.wet, px, pz).max(1), self.look(since, px, pz)
+        later = np.where(later > 0, later, NEVER).min(1)  # the first mapped building or tower on any part of it
+        for (row, y, until, x, z, angle, u, v, wide, deep, luck), crossed, ok, stream, replaced in zip(waiting, street, free, dry, later):
             if not ok or crossed < y + 6:
                 continue
             p = np.array([x, z])
@@ -1029,10 +1172,10 @@ class Builder:
                 continue
             taken[g] = True
             # Street dates are rough, but nobody built here before the town itself.
-            first = max(founded, y - 10 + 26 * luck[1] + row * 12, stream + 2)
-            open_land = self.look(bare, x, z)
-            last = min(until, crossed - 1, NEVER if open_land and crossed == NEVER else self.ends(x, z, first, since, hills, luck[2]))
-            fill = int(self.look(self.number, x, z)) if self.look(self.cover, x, z) > .3 else 0
+            first = max(founded, y - 10 + 26 * luck[1] + row * 12, stream + 2) if not newest else max(founded, y + 14 * luck[1] ** 1.6)
+            open_land = newest or self.look(bare, x, z)
+            last = min(until, crossed - 1, (replaced - 1 if replaced < NEVER else NEVER) if newest else NEVER if open_land and crossed == NEVER else self.ends(x, z, first, since, hills, luck[2]))
+            fill = int(self.look(self.number, x, z)) if fills and self.look(self.cover, x, z) > .3 else 0
             if fill and self.city['fills'][fill - 1].get('dug'):
                 last = min(last, fills[fill - 1] - 1)
             elif fill and self.city['fills'][fill - 1].get('park'):  # nobody builds in a park
@@ -1040,10 +1183,39 @@ class Builder:
             elif fill:
                 first = max(first, fills[fill - 1] + 2)
             if last > first + 4 and (first < 1925 or open_land):
-                floors = 1 if row or luck[3] < (.75 if first < 1750 else .35 if first < 1880 else .3) else 2 if luck[4] < .8 else 3
+                floors = (1 if first < 1965 or luck[3] < .72 else 2) if newest else 1 if row or luck[3] < (.75 if first < 1750 else .35 if first < 1880 else .3) else 2 if luck[4] < .8 else 3
                 # The ridge runs along the street: length is across the plot.
                 out.append((x, z, angle, wide, deep, 1.1 + 3.1 * floors - .3 + .8 * luck[5], first, last, 0, int(1000 * luck[6])))
         return np.array(out, float)
+
+    def towers(self, since, draw):
+        """Blocks of flats where the map has none: `towers` lists [lon, lat, radius, share, from, to]. Along the streets there,
+        one to every plot of a block that the dice say. They are drawn on `since`, so the houses before them make way."""
+        out, have, near = [], np.array(since) > 0, []
+        for lon, lat, r, share, begin, end in self.city.get('towers', []):
+            x0, z0 = self.flat([lon, lat])[0]
+            for a, b, y, until, w, special in self.streets:
+                mid, length = (a + b) / 2, float(np.hypot(*(b - a)))
+                if until < NEVER or length < 24 or math.hypot(mid[0] - x0, mid[1] - z0) > r:
+                    continue
+                u = (b - a) / length
+                for side in (1, -1):
+                    random = seeded('tower', *mid, side)
+                    if random.random() > share:
+                        continue
+                    l, d = random.uniform(15, 24), random.uniform(14, 19)
+                    x, z = mid + np.array([-u[1], u[0]]) * side * (w / 2 + 6 + d / 2)
+                    row = (x, z, math.atan2(u[1], u[0]), l, d)
+                    px, pz = self.spots(np.array([row]), -3)
+                    if not self.inside(x, z) or self.look(have, px, pz).any() or any(math.hypot(x - i, z - j) < 27 for i, j in near) or (self.look(self.taken_up, px, pz) < NEVER).any() or self.look(self.gardens, px, pz).any() or (self.look(self.settled, px, pz) > 1995).any():
+                        continue
+                    first = begin + (end - begin) * random.random() ** .8
+                    high = 3.1 * int(random.integers(9, 13 if first < 1985 else 22 if first < 2005 else 31))
+                    draw.polygon(self.pixels(self.corners(*row, 3), self.surf), fill=float(first))
+                    near.append((x, z))
+                    out.append((*row, high, int(first), NEVER, 2, int(random.integers(0, 1000))))
+        print('towers', len(out))
+        return [np.array(out, float)] if out else []
 
     def climbed(self, f, x, z, rough=0):
         """The year in which a favela reached a place: the farther from where it began, the later."""
@@ -1103,7 +1275,68 @@ class Builder:
         return end
 
     # ---- trees
+    def forest(self, since, invented):
+        """The forest that covered everything, felled lot by lot; what is left of it; and the trees planted along the streets."""
+        step, random = 23.0, seeded('forest')
+        gx, gz = np.meshgrid(np.arange(-self.x1 + 20, self.x1 - 20, step), np.arange(-self.z1 + 20, self.z1 - 20, step))
+        x, z = gx.ravel() + random.uniform(-9, 9, gx.size), gz.ravel() + random.uniform(-9, 9, gx.size)
+        n, tall = x.size, random.uniform(13, 25, x.size)
+        homes = Image.new('F', self.surf, NEVER)
+        draw = ImageDraw.Draw(homes)
+        for q in invented[np.argsort(-invented[:, 6])]:
+            draw.polygon(self.pixels(self.corners(*q[:5], 3), self.surf), fill=float(q[6]))
+        taken = np.minimum(np.array(homes), self.taken_up)
+        built = (since > 0) & (since < NEVER)
+        taken[built] = np.minimum(taken, since)[built]
+        for k in self.city['landmarks']:
+            if k.get('size') and k['kind'] in MARKED:
+                here = self.within(k, np.column_stack([x, z, np.zeros((n, 3))]), 8) > 0
+                j, i = ((z[here] / self.z1 + 1) / 2 * self.surf[1]).astype(int), ((x[here] / self.x1 + 1) / 2 * self.surf[0]).astype(int)
+                taken[j, i] = np.minimum(taken[j, i], k['from'])
+        lot, wood = self.look(self.lot_year, x, z), self.look(self.woods, x, z)
+        ground = self.look(self.cover_map, x, z)
+        # In what the maps show as wood today the first trees still stand, or others in their places.
+        last = np.where(wood, NEVER, np.minimum(lot + random.uniform(0, 1.1, n), np.where(self.look(self.settled, x, z) < 1949, self.look(self.settled, x, z) - 1, NEVER)))
+        last = np.minimum(last, self.look(taken, x, z) - 1)
+        for lon, lat, r, start, _ in self.city.get('bare', []):
+            bx, bz = self.flat([lon, lat])[0]
+            last = np.where(np.hypot(x - bx, z - bz) < r + 5, np.minimum(last, start - 1), last)
+        ok = (ground != COVER['pond']) | ~wood
+        first = np.zeros(n)
+        out = [np.column_stack([x * 2, z * 2, tall * 10, first, last])[ok & (last > 1900) & (random.random(n) < .96)]]
+        # A few trees stay on the pastures and about the houses, and parks are planted later.
+        park = (ground == COVER['park']) & ~wood
+        new = np.where(park, np.maximum(self.look(np.where(self.settled < NEVER, self.settled, 1985), x, z) + 8, 1972) + random.uniform(0, 14, n), lot + random.uniform(4, 20, n))
+        until = np.minimum(self.look(taken, x, z) - 1, np.where(park, NEVER, self.look(self.settled, x, z) - 1))
+        keep = ~wood & (ground != COVER['pond']) & (random.random(n) < np.where(park, .5, np.where(self.look(self.water_away, x, z) < 45, .4, .012))) & (until > new + 4)
+        out.append(np.column_stack([x * 2, z * 2, random.uniform(60, 120, n), new, until])[keep])
+        # Maringá planted a tree before every plot.
+        rows = []
+        for a, b, y, end, w, _ in self.streets:
+            length = float(np.hypot(*(b - a)))
+            if end < NEVER or length < 10 or y > 2018 or self.look(self.settled, *(a + b) / 2) >= NEVER:
+                continue
+            u = (b - a) / length
+            v = np.array([-u[1], u[0]])
+            luck = seeded('shade', *a, *b)
+            for side in (1, -1):
+                for s in np.arange(luck.uniform(3, 12), length - 3, 15.0):
+                    if luck.random() < .78:
+                        rows.append((*(a + u * s + v * side * (w / 2 + .4)), luck.uniform(62, 98), max(y, 1949) + luck.uniform(2, 12), NEVER))
+        rows = np.array(rows)
+        free = (self.look(np.where(built, 0, 1), rows[:, 0], rows[:, 1]) > 0) & self.inside(rows[:, 0], rows[:, 1])
+        # Not on a crossing street.
+        free &= self.look(np.asarray(Image.fromarray((self.street_year < NEVER).astype('u1')).filter(ImageFilter.MinFilter(3))), rows[:, 0], rows[:, 1]) == 0
+        rows[:, :2] *= 2
+        out.append(rows[free])
+        t = np.concatenate(out)
+        t = t[np.lexsort((np.floor(t[:, 0] / 3000), np.floor(t[:, 1] / 3000)))]
+        t.round().clip(-32768, 32767).astype('<i2').tofile(self.out / 'trees.bin')
+        return t
+
     def trees(self, since, invented):
+        if self.frontier:
+            return self.forest(since, invented)
         # One to a cell of 20 m where there is slope or wild country, fewer in parks.
         step, random = 20.0, seeded('trees')
         gx, gz = np.meshgrid(np.arange(-self.x1 + 20, self.x1 - 20, step), np.arange(-self.z1 + 20, self.z1 - 20, step))
@@ -1183,12 +1416,15 @@ def main(name):
     for step in ('ground', 'surface', 'houses'):
         getattr(b, step)()
         print(f'{step} {time.time() - start:.0f}s', flush=True)
-    public = {k: v for k, v in b.city.items() if not k.startswith('_') and k not in ('peaks', 'favelas', 'farms', 'bare', 'level', 'drawn', 'built', 'tracks', 'airfield', 'fetchTiles', 'extract', 'extents', 'streets', 'lostStreets', 'clear', 'sea', 'datum', 'ponds', 'ages', 'smallest', 'points', 'late')}
+    public = {k: v for k, v in b.city.items() if not k.startswith('_') and k not in ('peaks', 'favelas', 'farms', 'bare', 'level', 'drawn', 'built', 'tracks', 'airfield', 'fetchTiles', 'extract', 'extents', 'streets', 'lostStreets', 'clear', 'sea', 'datum', 'ponds', 'ages', 'smallest', 'points', 'late', 'towers', 'newest', 'groves')}
     if 'datum' in b.city:
         public['inland'] = True
     if 'replanted' in b.city:
         public['replanted'] = [{k: f[k] for k in ('cut', 'from', 'by')} for f in b.city['replanted'][:1]]
     public['grounds'] = [{'kind': g['kind'], 'from': g['from'], 'until': g.get('until', 9999)} for g in b.city.get('grounds', [])]
+    if b.frontier:
+        # From which year the lots about the town are fields; the country beyond the map follows.
+        public['frontier'] = {k: b.frontier[k] for k in ('from', 'step', 'frost')}
     public['founded'] = min(e['year'] for e in b.city['extents'])
     (b.out / 'city.json').write_text(json.dumps(public, ensure_ascii=False))
 

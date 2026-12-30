@@ -1,21 +1,21 @@
 # Cities through time
 
-A bird's-eye 3D view of a city that can be moved through its history. Two so far: Rio de Janeiro and São Paulo, 1530–2026.
+A bird's-eye 3D view of a city that can be moved through its history. Three so far: Rio de Janeiro and São Paulo, 1530–2026, and Maringá, 1920–2026.
 
 ```sh
 npm install
-npm run dev        # http://localhost:5173, ?year=1711 opens a year, &view=lon,lat,distance,bearing,pitch a view, &lang=pt a language, &city=saopaulo a city
+npm run dev        # http://localhost:5173, ?year=1711 opens a year, &view=lon,lat,distance,bearing,pitch a view, &lang=pt a language, &city=saopaulo or &city=maringa a city
 npm test           # checks on the built data
 npm run build      # static site in dist/
 ```
 
-Without a year in the address, a city opens in 1530, where its `span` begins.
+Without a year in the address, a city opens where its `span` begins: 1530 for Rio and São Paulo, 1920 for Maringá.
 
 Every push to `main` goes to the VPS (`.github/workflows/deploy.yml`, as in nahero-front): the site is tested and built into an image of nginx (`Dockerfile`), pushed to `ghcr.io/rakoski/historiaurbana`, and restarted over SSH on `127.0.0.1:3010`, where the web server of the VPS has to pass its domain on. The environment `historiaurbana` of the repository needs the secrets `VPS_HOST`, `VPS_USER`, `VPS_PORT` and `SERVER_SSH_KEY`.
 
 **Donations.** Pix needs no server: the code is written in the page (`src/pix.ts`, where the receiver stands). Card payments go to payment pages of Stripe, on the same account as nahero-back; `STRIPE_API_KEY=sk_live_... node scripts/stripe_links.mjs` makes them once and writes their addresses to `src/stripe.json`. The key is not kept. Until the live addresses are there, the public site offers only Pix.
 
-The built data of both cities is in `public/cities`, so the steps below are only needed after changing a definition.
+The built data of all cities is in `public/cities`, so the steps below are only needed after changing a definition.
 
 ## Moving through time
 
@@ -34,7 +34,7 @@ The built data of both cities is in `public/cities`, so the steps below are only
 | `cities/<id>/city.json` | Everything known about a city: bounds, landfill, removed hills, extent by year, special and lost streets, landmarks, effects |
 | `cities/<id>/events.json` | The events of a city, in order. `"show": false` hides one |
 | `scripts/fetch_city.py <id>` | Downloads OpenStreetMap and elevation to `data/raw` (git-ignored); with `"source": "geosampa"` the survey of São Paulo in place of OpenStreetMap (`scripts/geosampa.py`) |
-| `scripts/build_city.py <id>` | Makes the grids, houses and trees in `public/cities/<id>` (needs Python with numpy and Pillow) |
+| `scripts/build_city.py <id>` | Makes the grids, houses and trees in `public/cities/<id>` (needs Python with numpy and Pillow, and scipy for a city with a `frontier`) |
 | `scripts/check_moves.mjs [<id>]` | Runs every scene with people or vehicles on the built city and ends with an error if they go through houses, water or land, or if cars drive where no street is drawn; with `--routes` it first leads such marches round the houses, in `along` of both city files |
 | `scripts/fetch_region.py <id>`, `scripts/build_region.py <id>` | The same for the wider maps under `regions`: relief, and railways found along the tracks of OpenStreetMap |
 | `src/region.ts` | The regional maps: railways that grow by year, gold roads, rivers and the canoes on them, sea routes, seats of government |
@@ -65,7 +65,7 @@ Put a file named after a tune in `local/music/`, such as `maracana-music.mp3`, `
 
 ## Adding a city
 
-1. Write `cities/<id>/city.json`, using Rio's as the example. Start with `bounds`, `sea` (points in open water; `[]` for an inland city) and `extents`. São Paulo's shows what an inland city needs besides: `datum` (the level of its rivers), `ponds`, and `fills` with a `line` for an old river bed and `dug` for the canal that took its place. `late` keeps a garden or farm free until its year, a street with `ahead` is there before the town reaches it, and `ages` and `smallest` say when mapped buildings went up and which are left out. `farms` names known estates (the other farms are invented), `tracks` old country roads, `grounds` gardens, graveyards and small streams with years of their own, `level` and `airfield` what must be flat, `bare` places kept free of everything, `drawn` mapped buildings that have a model, and `built` the years of mapped buildings that are known. A street with a `line` is one that OpenStreetMap lacks. The random numbers of the build belong to places, so a change moves houses only near it.
+1. Write `cities/<id>/city.json`, using Rio's as the example. Start with `bounds`, `sea` (points in open water; `[]` for an inland city) and `extents`. São Paulo's shows what an inland city needs besides: `datum` (the level of its rivers), `ponds`, and `fills` with a `line` for an old river bed and `dug` for the canal that took its place. `late` keeps a garden or farm free until its year, a street with `ahead` is there before the town reaches it, and `ages` and `smallest` say when mapped buildings went up and which are left out. `farms` names known estates (the other farms are invented), `tracks` old country roads, `grounds` gardens, graveyards and small streams with years of their own, `level` and `airfield` what must be flat, `bare` places kept free of everything, `drawn` mapped buildings that have a model, and `built` the years of mapped buildings that are known. A street with a `line` is one that OpenStreetMap lacks. For a town cut out of the forest, as Maringá was, `frontier` clears the forest lot by lot between streams and ridges, plants coffee, kills it in the year of `frost` and sows soya after it; `wooden` gives the early houses planks, `groves` are woods that the map lacks, and `towers` and `newest` say where invented blocks of flats and detached houses stand. The random numbers of the build belong to places, so a change moves houses only near it.
 2. `npm run city:fetch <id>`, then `npm run city:build <id>` (about two minutes for Rio). For a large city name a regional file of OpenStreetMap as `extract`, for example from [download.bbbike.org](https://download.bbbike.org/osm/bbbike/); without one the public Overpass servers are asked, which is slow. After every build run `npm run city:check <id>` (under a minute a city): it finds people and vehicles that now go through houses. `npm run city:check <id> -- --routes` leads the marches round them.
 3. Add it to `public/cities/index.json` and open `?city=<id>`.
 4. Add landmarks, and the events in `cities/<id>/events.json`. A new sort of building needs a builder in `src/landmarks.ts`.

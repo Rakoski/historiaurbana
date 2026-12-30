@@ -213,6 +213,36 @@ const kinds: Record<string, (m: Landmark, l: number, w: number, city: City) => P
   cone: (m, l) => [tube(l * .15, l * .5, m.height + 4, 0, -4, 0, '#a39c8f', 28), ...[0, 1].map(i => box(i ? 5 : l * .32, 1, i ? l * .32 : 5, 0, m.height, 0, '#dfe6e6')),
     // The four strips of stained glass of the cathedral.
     ...m.height > 60 ? [0, 1, 2, 3].flatMap(i => along([new T.Vector3(Math.cos((i + .5) * Math.PI / 2) * l * .485, 6, Math.sin((i + .5) * Math.PI / 2) * l * .485), new T.Vector3(Math.cos((i + .5) * Math.PI / 2) * l * .152, m.height - 1, Math.sin((i + .5) * Math.PI / 2) * l * .152)], 7, 2.4, '#3f6a86')) : []],
+  /** The cathedral of Maringá: a steep cone on a flaring foot with chapels between its ribs, and a cross on top. */
+  spire(m, l) {
+    const h = m.height, r = l / 2, pale = '#cfcabf', dark = '#7f8587', parts = [tube(1.1, r * .72, h - 5, 0, 5, 0, pale, 32), tube(r * .74, r, 13, 0, -4, 0, '#bdb7aa', 32), box(.9, 10, .9, 0, h, 0, '#e9e6dc'), box(.9, .9, 5, 0, h + 6, 0, '#e9e6dc')]
+    for (let i = 0; i < 16; i++) {
+      const a = (i + .5) / 16 * 2 * Math.PI, c = Math.cos(a), s = Math.sin(a), at = (y: number, out = 0) => { const q = y < 9 ? r - (r * .28) * y / 9 : r * .72 * (h - y) / (h - 9); return new T.Vector3(c * (q + out), y, s * (q + out)) }
+      parts.push(...along([at(-2, .8), at(9, .5), at(h * .86, .3)], 1.3, 1.3, '#dedacf'))
+      if (i % 2) parts.push(...along([at(12, .25), at(h * .62, .2)], 1.5, .5, i % 4 === 1 ? '#4f7a94' : '#8a6a56')); else parts.push(paint(new T.BoxGeometry(5.4, 7, .8).rotateY(-a + Math.PI / 2).translate(c * r * .93, 2.6, s * r * .93), dark))
+    }
+    parts.push(box(1, 8, 9, r + .2, 0, 0, '#4a3a2e'), box(7, 1.2, 16, r + 3, -.4, 0, pale))
+    return parts
+  },
+  /** A long low building with a flat canopy along both sides: a station of the 1950s. */
+  depot(m, l, w) {
+    const h = m.height, tone = m.tone ?? '#e3d3ae', parts = [box(l, h + 4, w * .5, 0, -4, 0, tone), box(l * 1.02, .8, w * .54, 0, h, 0, '#8d877b'), box(l * .2, h * 1.45, w * .56, 0, 0, 0, tone), box(l * .21, .8, w * .6, 0, h * 1.45, 0, '#8d877b')]
+    for (const s of [-1, 1]) {
+      parts.push(box(l * 1.02, .6, w * .26, 0, h * .58, s * w * .37, '#cfc8b8'))
+      for (let i = 0, n = Math.round(l / 9); i <= n; i++) parts.push(box(.5, h * .6 + 1, .5, (i / n - .5) * l, -1, s * w * .47, '#9a9384'))
+      for (let i = 0, n = Math.round(l / 6); i < n; i++) parts.push(box(2.6, h * .3, .3, ((i + .5) / n - .5) * l, h * .16, s * (w * .25 + .1), '#4a4038'))
+    }
+    return parts
+  },
+  /** An oil mill and grain store: a row of silos, sheds and a stack. */
+  plant(m, l, w) {
+    const h = m.height, parts: Part[] = []
+    for (let i = 0; i < 8; i++) for (const s of [0, 1]) parts.push(tube(l * .032, l * .032, h, l * (-.42 + i * .068), -1, w * (-.3 + s * .13), '#d5d2c8', 14), paint(new T.ConeGeometry(l * .034, 4, 14).translate(l * (-.42 + i * .068), h + 1, w * (-.3 + s * .13)), '#a9adab'))
+    parts.push(box(l * .5, 4, 5, -l * .18, h + 3, -w * .235, '#c2bfb5'), box(9, h * 1.35, 9, l * .1, -1, -w * .235, '#c9c5b9'))
+    for (const [x, z, a] of [[-.25, .12, .42], [-.25, .34, .42], [.27, .2, .4]]) parts.push(box(l * a, 11, w * .17, l * x, -2, w * z, '#d9d4c6'), gable(l * a, 4, w * .18, l * x, 9, w * z, '#9aa3a3'))
+    parts.push(tube(1.3, 2, h * 1.6, l * .3, -1, -w * .2, '#b8afa2', 10), box(l * .2, h * .7, w * .2, l * .3, -1, -w * .08, '#c8b9a0'))
+    return parts
+  },
   calatrava(m, l, w) {
     const parts = [box(l, 3, w, 0, -1, 0, '#d9d7cf'), box(l * .7, m.height * .55, w * .32, 0, 1, 0, '#f1efe8')]
     for (let i = 0; i < 18; i++) parts.push(box(2, 1.2, w * (.4 + .5 * Math.sin((i + 1) / 19 * Math.PI)), (i / 17 - .5) * l * .85, m.height * .72 + 3 * Math.sin(i / 17 * Math.PI), 0, '#ffffff'))
@@ -404,6 +434,8 @@ const kinds: Record<string, (m: Landmark, l: number, w: number, city: City) => P
   runway(m, l, w, city) {
     const a = (m.angle ?? 0) * Math.PI / 180, [x0, z0] = city.flat(m.at), base = Math.max(.8, city.ground(x0, z0)), y = (x: number, z: number) => Math.max(.8, city.ground(x0 + x * Math.cos(a) - z * Math.sin(a), z0 + x * Math.sin(a) + z * Math.cos(a))) - base
     const parts: Part[] = [], mark = (x: number, z: number, long: number, wide: number, tone = '#f0efe9', up = 1.1) => { const n = Math.ceil(long / 24); for (let i = 0; i < n; i++) { const p = x - long / 2 + (i + .5) * long / n; parts.push(sheet([[p - long / n / 2, z - wide / 2], [p + long / n / 2, z - wide / 2], [p + long / n / 2, z + wide / 2], [p - long / n / 2, z + wide / 2]], (u, v) => y(u, v) + up, tone)) } }
+    // An airstrip of trodden earth.
+    if (m.tone) { mark(0, 0, l, w, m.tone, .6); mark(0, 0, l * .97, w * .3, '#c79a80', .8); return parts }
     mark(0, 0, l, w + 12, '#6f6f69', .55); for (const s of [-1, 0, 1]) mark(0, s * w / 3, l, w / 3 + .1, '#4b4d4e', .8)
     for (let x = -l / 2 + 130; x < l / 2 - 130; x += 60) mark(x, 0, 32, 1.4)
     // Seven strokes of a figure: which of them each number has.
@@ -463,7 +495,7 @@ function spectators(m: Landmark) {
 }
 export function landmarks(city: City) {
   const group = new T.Group(), material = new T.MeshLambertMaterial({ vertexColors: true, flatShading: true, side: T.DoubleSide })
-  const placed: Placed[] = [], founded = ['fort', 'camp', 'church', 'palace', 'cone', 'fountain', 'slabs', 'tower', 'oval', 'wave', 'museum', 'station', 'monument', 'saucer', 'arena', 'control', 'blocks'], yard = city.def.landmarks.find(k => k.kind === 'shipyard')
+  const placed: Placed[] = [], founded = ['fort', 'camp', 'church', 'palace', 'cone', 'fountain', 'slabs', 'tower', 'oval', 'wave', 'museum', 'station', 'monument', 'saucer', 'arena', 'control', 'blocks', 'spire', 'depot', 'plant'], yard = city.def.landmarks.find(k => k.kind === 'shipyard')
   // What lies on the ground is drawn as if a little nearer, so that the ground does not show through.
   const ground = material.clone(); Object.assign(ground, { polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -8 })
   // Each stands on the ground of its first year.

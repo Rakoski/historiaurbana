@@ -93,3 +93,9 @@ test('the Pix code is that of the Banco Central', () => {
 test('visitors are never sent to a test payment', () => {
   for (const url of Object.values(JSON.parse(readFileSync(new URL('src/stripe.json', root))).live)) assert.match(url, /^https:\/\/donate\.stripe\.com\/(?!test_)/)
 })
+
+test('a shared link has its picture', () => {
+  const page = readFileSync(new URL('index.html', root), 'utf8'), [, file] = page.match(/og:image" content="https:\/\/historiaurbana\.com\.br\/(.+?)"/)
+  // WhatsApp leaves out pictures that are too heavy.
+  assert.ok(readFileSync(new URL(`public/${file}`, root)).length < 300_000)
+})

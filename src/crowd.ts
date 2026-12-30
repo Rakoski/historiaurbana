@@ -128,6 +128,8 @@ const hex = (list: string[]) => list.map(c => { const n = parseInt(c, 16); retur
 const lime = hex(['ece3cf', 'e6dabf', 'f0e9da', 'dcc9a4', 'd9c3b0', 'c9d0cc', 'e3cf9c'])
 const concrete = hex(['d9d5cb', 'cfcac0', 'e4e0d6', 'c2beb6', 'd6c8b4', 'b9bcbd', 'dcd3c5'])
 const tiles = hex(['a4573a', '9a4d33', 'b0654a', '8f4a35', 'a86043', '95583f'])
+/** Planks, bare or painted. */
+const planks = hex(['b48a5c', 'a87c50', 'c9b38a', '8fa9a6', 'c58f62', '9db08a', 'd6c9a2'])
 const brick = hex(['b5674a', 'a95d43', 'bf7352', 'b06a50', 'c9b9a2', '9fb0b4', 'c98b63'])
 const flatRoofs = hex(['b5b0a6', 'a5a19a', 'c4bfb4', '989691', 'aca69a'])
 const greens = hex(['6a8447', '5f7942', '748c4c', '597240', '7b8f52', '688045'])
@@ -147,12 +149,13 @@ export function houses(city: City) {
   const place = new Float32Array(n * 4), size = new Float32Array(n * 4), lives = new Float32Array(n * 2), wall = new Uint8Array(n * 3), roof = new Uint8Array(n * 3)
   for (let i = 0; i < n; i++) {
     const [x, z, turn, l, w, h, first, last, kind, tint] = d.subarray(i * 10, i * 10 + 10)
+    const wooden = kind === 0 && city.def.wooden && first >= city.def.wooden[0] && first < city.def.wooden[1]
     // Half the low buildings of today keep a tiled roof; everything high is flat.
-    const low = h < 95, pitched = kind === 0 || kind !== 3 && low && tint % 10 < 6
+    const low = h < 95, pitched = kind === 0 || kind !== 3 && low && tint % 10 < 6 && !(city.def.wooden && l * w > 60000)
     place.set([x / 2, 0, z / 2, turn / 10000], i * 4)
     size.set([l / 10, h / 10, w / 10, pitched ? Math.min(4.2, w / 10 * .24) : 0], i * 4)
     lives.set([first + moment(i), year(last, true) - moment(i + 7)], i * 2)
-    wall.set((kind === 3 ? brick : kind === 0 || low ? lime : concrete)[tint % 7], i * 3)
+    wall.set((wooden ? planks : kind === 3 ? brick : kind === 0 || low ? lime : concrete)[tint % 7], i * 3)
     roof.set(pitched ? tiles[tint % 6] : flatRoofs[tint % 5], i * 3)
   }
   settle(city, n, place, lives)

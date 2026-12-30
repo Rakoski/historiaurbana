@@ -143,6 +143,8 @@ def main(name):
     ]
     # Lakes with islands or long shores are made of several ways, which `out tags` would leave out.
     jobs.insert(0, (raw / 'lakes.json', f'relation["natural"="water"]{box};out geom;'))
+    if 'frontier' in city:  # its lots run down to the streams
+        jobs.append((raw / 'rivers.json', f'way["waterway"~"^(river|stream)$"]{box};out tags geom;'))
     # The buildings come in so many parts from west to east and from south to north.
     across, up = city.get('fetchTiles', [5, 5])
     for i in range(across):

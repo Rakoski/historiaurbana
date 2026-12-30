@@ -83,6 +83,10 @@ export interface Definition {
   grounds?: { kind: 'garden' | 'graves' | 'stream' | 'yard'; from: number; until: number }[]
   /** A wood cut down during `cut` and planted again between two years. */
   replanted?: { cut: [number, number]; from: number; by: number }[]
+  /** A land of forest cut into lots: the first of the ten waves of clearing, the years between two, and the frost that killed the coffee. */
+  frontier?: { from: number; step: number; frost: number }
+  /** Between which years the invented houses are of planks. */
+  wooden?: [number, number]
   /** n points of the ground from west to east, m from north to south. */
   grid: { n: number; m: number; far: number; reach: number; x1: number; z1: number; lon0: number; lat0: number; kx: number; kz: number }
   counts: { mapped: number; withHeight: number; invented: number; trees: number }
@@ -97,7 +101,8 @@ export class City {
   /** Ground height for the year last given to setYear, in metres. Below 0 is under water. */
   readonly current: Float32Array
   private readonly bumps: { cells: Int32Array; rise: Float32Array; gone: [number, number] }[]
-  private state = ''
+  /** What the ground was last worked out for; not yet for anything. */
+  private state?: string
 
   constructor(
     readonly def: Definition, private readonly base: Float32Array, private readonly land: Uint8Array,

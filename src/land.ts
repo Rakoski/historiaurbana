@@ -43,6 +43,7 @@ export class Land {
       uYear: clock, uSpan: { value: new T.Vector2(...city.def.span) },
       uWood: { value: wood ? new T.Vector4(...wood.cut, wood.from, wood.by) : new T.Vector4(9e3, 9e3, 9e3, 9e3) },
       uGrounds: { value: Array.from({ length: 10 }, (_, i) => { const g = city.def.grounds?.[i]; return new T.Vector3(g?.from ?? 0, g?.until ?? -1, g ? ['garden', 'graves', 'stream', 'yard'].indexOf(g.kind) : 0) }) },
+      uFront: { value: new T.Vector3(...city.def.frontier ? [city.def.frontier.from, city.def.frontier.step, city.def.frontier.frost] : [0, 0, 0]) },
       uLie: { value: new T.Vector2(city.def.high ?? 1, city.def.inland ? 0 : 1) },
     }
     const floor = this.floor(uniforms), country = this.country(), sea = this.sea(uniforms)
@@ -73,13 +74,24 @@ export class Land {
     material.onBeforeCompile = shader => {
       lift(shader)
       shader.fragmentShader = noise + /* glsl */`
-        varying vec2 vAt;varying vec3 vUp;varying float vHigh;uniform vec4 uGrid;uniform sampler2D uSurface;uniform float uYear;uniform vec2 uSpan;uniform vec2 uLie;uniform vec4 uLamps,uWood;uniform vec3 uGrounds[10];
+        varying vec2 vAt;varying vec3 vUp;varying float vHigh;uniform vec4 uGrid;uniform sampler2D uSurface;uniform float uYear;uniform vec2 uSpan;uniform vec2 uLie;uniform vec4 uLamps,uWood;uniform vec3 uFront;uniform vec3 uGrounds[10];
         vec3 paint(float r,float g,float b){return pow(vec3(r,g,b),vec3(2.2));}
         vec2 made(ivec2 k,float now){vec3 s=floor(texelFetch(uSurface,clamp(k,ivec2(0),textureSize(uSurface,0)-1),0).rgb*255.+.5);
           return vec2(step(s.r,now)*step(s.r,254.),step(s.g,now)*step(s.g,254.));}
         float blue(ivec2 k){return floor(texelFetch(uSurface,clamp(k,ivec2(0),textureSize(uSurface,0)-1),0).b*255.+.5);}
         // What a farm has on its land: yard and tracks, cane, cassava, stubble, turned earth.
         vec3 crop(float k){return k<.5?paint(.77,.68,.49):k<1.5?paint(.59,.67,.35):k<2.5?paint(.44,.55,.28):k<3.5?paint(.73,.69,.43):paint(.59,.50,.35);}
+        // Red earth, with coffee in rows until the frost; then soya and wheat in wide fields. "age" is years since the clearing.
+        vec3 planted(float k,vec2 p,float age,float year,float wide){
+          vec3 earth=paint(.55,.35,.26),burnt=paint(.33,.28,.23),grass=mix(paint(.52,.56,.34),paint(.44,.50,.29),noise(p/30.));
+          float near=clamp(1.7-wide/2.2,0.,1.),bush=smoothstep(.28,.62,abs(fract(dot(p,vec2(.09,.24))+5.*noise(p/260.))-.5)*2.)*smoothstep(.12,.4,noise(p/3.1));
+          float frost=smoothstep(-.05,0.,year-uFront.z);vec2 plot_=floor(p/vec2(310.,240.)+noise(p/900.)*2.);float gone=smoothstep(.0,1.,(year-uFront.z-1.-4.5*noise(plot_+9.))/.8);
+          vec3 leaf=mix(paint(.22,.34,.18),paint(.40,.30,.21),frost),coffee=mix(earth,leaf,mix(.86,bush*.95,near)*smoothstep(1.,5.,age));
+          float field=noise(plot_);
+          vec3 wide_=field<.55?paint(.43,.54,.29):field<.75?paint(.69,.63,.41):earth*1.05;
+          vec3 land=k<2.5?mix(coffee,wide_,gone):k<3.5?mix(grass,wide_,gone*.35):mix(paint(.53,.57,.32),wide_,gone);
+          return mix(burnt,k<.5?mix(earth,wide_*.92,gone*.8):land,smoothstep(.2,1.1,age));
+        }
         // Coffee in rows along the slope, worn-out pasture and bare red earth.
         vec3 stripped(float up,vec2 p,float wide){
           float t=cloud(p/170.+2.),row=smoothstep(.3,.7,abs(fract(up/3.2+.5*noise(p/40.))-.5)*2.)*smoothstep(.2,.5,noise(p/7.))*clamp(2.-wide/2.5,0.,1.);
@@ -96,6 +108,7 @@ export class Land {
           vec3 wild=mix(paint(.43,.52,.27),paint(.58,.62,.36),smoothstep(.35,.65,c1));
           wild=mix(wild,paint(.45,.47,.31),smoothstep(5.,2.5,h)*smoothstep(.4,.6,c1));
           wild=mix(wild,paint(.36,.45,.25),smoothstep(25.,70.,up)*.85);
+          if(uFront.x>0.)wild=mix(paint(.19,.29,.15),paint(.26,.36,.19),c1*.6+c2*.4);
           vec2 size=vec2(textureSize(uSurface,0));vec2 at=(vAt/uGrid.xy+1.)*.5*size-.5,i=floor(at),f=at-i;ivec2 k=ivec2(i);
           vec2 m=mix(mix(made(k,now),made(k+ivec2(1,0),now),f.x),mix(made(k+ivec2(0,1),now),made(k+ivec2(1,1),now),f.x),f.y);
           // What most of the four nearest pixels say, so that edges run smoothly.
@@ -111,8 +124,13 @@ export class Land {
           // Numbers as in scripts/build_city.py: 30 and 81 begin the farms, five for each of ten times in which they start; 130 the felled wood.
           float farm=had>29.&&had<80.?had-30.:had>80.&&had<131.?had-81.:-1.;
           if(farm>=0.){
-            float kind=mod(farm,5.),begun=1570.+30.*floor(farm/5.),n=kind<.5?0.:noise(vAt/70.)*18.;
-            wild=mix(wild,crop(kind)*(.9+.2*c2),.9*smoothstep(begun+n+2.,begun+n+4.,uYear)*(1.-smoothstep(1935.+n,1960.+n,uYear)));
+            float kind=mod(farm,5.);
+            if(uFront.x>0.){
+              float age=uYear-uFront.x-uFront.y*floor(farm/5.)-noise(vAt/80.)*1.2,wide=max(fwidth(vAt.x),fwidth(vAt.y));
+              wild=mix(wild,planted(kind,vAt,age,uYear,wide)*(.9+.2*c2),smoothstep(-.3,.2,age));
+            }else{
+            float begun=1570.+30.*floor(farm/5.),n=kind<.5?0.:noise(vAt/70.)*18.;
+            wild=mix(wild,crop(kind)*(.9+.2*c2),.9*smoothstep(begun+n+2.,begun+n+4.,uYear)*(1.-smoothstep(1935.+n,1960.+n,uYear)));}
           }
           if(had>130.&&had<140.){
             float n=noise(vAt/60.)*.5+noise(vAt/19.)*.2,cut=smoothstep(n,n+.3,(uYear-uWood.x)/(uWood.y-uWood.x)),grown=smoothstep(n,n+.3,(uYear-uWood.z)/(uWood.w-uWood.z+4.));
@@ -120,17 +138,19 @@ export class Land {
           }
           wild=mix(wild,paint(.60,.57,.51),smoothstep(.95,1.35,slope+c2*.2));
           vec3 yard=mix(paint(.70,.65,.49),paint(.66,.64,.58),modern)*(.88+.24*c2);
+          if(uFront.x>0.)yard=mix(paint(.62,.43,.33),mix(paint(.51,.57,.37),paint(.68,.62,.54),smoothstep(.35,.6,c2)),smoothstep(1958.,1985.,uYear))*(.88+.24*c2);
           float town=m.y*smoothstep(.75,.45,slope)*(1.-park*modern)*(1.-sand)*(1.-pond);
           vec3 tone=mix(wild,yard,town*.86);
-          tone=mix(tone,paint(.47,.57,.30)*(.85+.3*c2),park*modern*smoothstep(.5,.3,slope)*smoothstep(40.,20.,up)*.8);
+          tone=mix(tone,paint(.47,.57,.30)*(.85+.3*c2),park*smoothstep(.5,.3,slope)*.8*(uFront.x>0.?m.y:modern*smoothstep(40.,20.,up)));
           tone=mix(tone,paint(.89,.82,.64),max(sand,smoothstep(1.7,.5,h)*(1.-m.y)*smoothstep(.45,.2,slope)*.8*uLie.y));
           if(had>139.&&had<150.){
             vec3 g=uGrounds[int(had)-140];
             tone=mix(tone,g.z<.5?paint(.44,.56,.28)*(.85+.3*c2):g.z<1.5?paint(.62,.66,.50):g.z<2.5?paint(.40,.54,.52):yard,.9*smoothstep(g.x-.5,g.x+1.,uYear)*(1.-smoothstep(g.y-1.,g.y,uYear)));
           }
           // On their way from pale earth to asphalt the streets pass the tone of the yards: kerbs keep them apart.
-          tone=mix(tone,mix(paint(.84,.77,.61),paint(.44,.44,.44),smoothstep(1908.,1936.,uYear)),m.x*.9);
-          tone*=1.-1.3*m.x*(1.-m.x)*smoothstep(1890.,1912.,uYear)*smoothstep(1945.,1925.,uYear);
+          if(uFront.x>0.)tone=mix(tone,mix(paint(.66,.44,.33),paint(.44,.44,.44),smoothstep(0.,1.,(uYear-1956.-14.*c1)/6.)*step(.5,town)+smoothstep(1965.,1980.,uYear)*step(town,.5)*.45),m.x*.92);
+          else tone=mix(tone,mix(paint(.84,.77,.61),paint(.44,.44,.44),smoothstep(1908.,1936.,uYear)),m.x*.9);
+          if(uFront.x<=0.)tone*=1.-1.3*m.x*(1.-m.x)*smoothstep(1890.,1912.,uYear)*smoothstep(1945.,1925.,uYear);
           tone=mix(tone,paint(.45,.58,.55),pond);
           tone=mix(tone,paint(.40,.44,.36),step(h,0.));
           diffuseColor.rgb=tone*(.93+.14*c2);`)
@@ -177,7 +197,7 @@ export class Land {
 
   /** The mountains around, much coarser. */
   private country() {
-    const lift = this.city.def.high ?? 1, { far: n, reach, x1, z1 } = this.city.def.grid, g = new T.PlaneGeometry(reach * 2, reach * 2, n - 1, n - 1).rotateX(-Math.PI / 2)
+    const front = this.city.def.frontier, lift = this.city.def.high ?? 1, { far: n, reach, x1, z1 } = this.city.def.grid, g = new T.PlaneGeometry(reach * 2, reach * 2, n - 1, n - 1).rotateX(-Math.PI / 2)
     const p = g.attributes.position as T.BufferAttribute, color = new Float32Array(p.count * 3), low = new T.Color('#97a269'), high = new T.Color('#5c6d48'), c = new T.Color()
     for (let i = 0; i < p.count; i++) {
       const h = this.city.far[i], edge = reach * 2 / n, inside = Math.abs(p.getX(i)) < x1 - edge && Math.abs(p.getZ(i)) < z1 - edge
@@ -198,6 +218,12 @@ export class Land {
         float town=smoothstep(1900.,1965.,uYear)*smoothstep(${(75 * lift).toFixed(1)},${(35 * lift).toFixed(1)},vPlace.y)*smoothstep(26000.,9000.,length(p_))*smoothstep(.3,.45,c_);
         float t_=hash(floor(p_/26.)),wide=max(fwidth(p_.x),fwidth(p_.y));
         vec3 roofs=mix(pow(vec3(.66,.61,.53),vec3(2.2)),t_<.4?pow(vec3(.66,.40,.30),vec3(2.2)):pow(vec3(.72,.70,.66),vec3(2.2)),.6*clamp(1.6-wide/22.,0.,1.));
+        ${front ? /* glsl */`
+        // Forest until the companies cleared it, coffee until the frost, then soya, wheat and maize.
+        float cut_=smoothstep(0.,2.,uYear-${front.from.toFixed(1)}-22.*cloud(p_/2600.)+vPlace.x*.0004),bare_=smoothstep(1.,6.,uYear-${front.frost.toFixed(1)}),plot_=hash(floor(p_/vec2(420.,330.)+cloud(p_/1500.)*3.));
+        vec3 woods_=pow(vec3(.22,.34,.17),vec3(2.2))*(.8+.4*c_),coffee_=pow(vec3(.40,.38,.23),vec3(2.2)),field_=pow(plot_<.5?vec3(.47,.60,.30):plot_<.75?vec3(.72,.66,.38):vec3(.60,.40,.28),vec3(2.2));
+        diffuseColor.rgb=mix(woods_,mix(coffee_,field_,bare_)*(.85+.3*c_),cut_*smoothstep(.2,.34,noise(p_/900.)+.25));
+        town=smoothstep(1965.,2010.,uYear)*smoothstep(.62,.7,cloud(p_/1900.+4.))*smoothstep(26000.,9000.,length(p_));` : ''}
         diffuseColor.rgb=mix(diffuseColor.rgb,roofs,town*.85);`)
     }
     return new T.Mesh(g, material)

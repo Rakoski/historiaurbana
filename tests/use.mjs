@@ -113,7 +113,7 @@ const cities = async () => {
   const other = async id => { await Promise.all([page.waitForURL(u => u.searchParams.get('city') === id), page.selectOption('#cities', id)]); await ready(); await page.waitForTimeout(500) }
   for (const id of ['rio', 'saopaulo']) { await page.goto(`${url}/?city=${id}&lang=en`); await ready(); check(`${id} opens in 1530`, await text('#year') === '1530' && await page.locator('#card').isVisible(), await text('#year')) }
   await page.goto(`${url}/?year=1711&lang=en`); await ready()
-  check('two cities to choose from', await page.locator('#cities option').count() === 2 && await page.locator('#cities').inputValue() === 'rio')
+  check('three cities to choose from', await page.locator('#cities option').count() === 3 && await page.locator('#cities').inputValue() === 'rio')
   await page.fill('#slider', '1903'); await other('saopaulo')
   check('the other city opens in the same year', await text('#city') === 'São Paulo' && await text('#year') === '1903' && await page.locator('#cities').inputValue() === 'saopaulo', `${await text('#city')} ${await text('#year')}`)
   await page.screenshot({ path: `${out}/cities.png` })
@@ -121,6 +121,7 @@ const cities = async () => {
   await other('rio'); check('and back in the year reached there', await text('#city') === 'Rio de Janeiro' && await text('#year') === '1938', await text('#year'))
   await page.goBack(); await page.waitForURL(u => u.searchParams.get('city') === 'saopaulo'); await ready(); await page.waitForTimeout(500)
   check('the Back button returns to the city before', await text('#city') === 'São Paulo' && await text('#year') === '1938' && await page.locator('#cities').inputValue() === 'saopaulo', `${await text('#city')} ${await text('#year')}`)
+  await page.goto(`${url}/?city=rio&year=1711&lang=en`); await ready(); await other('maringa'); check('a younger city opens in its first year', await text('#city') === 'Maringá' && await text('#year') === '1920', await text('#year'))
   await page.goto(`${url}/?city=saopaulo&year=1974.7&lang=en`); await ready(); check('of two events in a year the right one opens', await text('#card h2') === 'The first metro in Brazil', await text('#card h2'))
   await page.selectOption('#language', 'pt'); await other('rio'); check('the language comes along', await page.evaluate(() => document.documentElement.lang) === 'pt-BR')
   await page.close()
